@@ -11,6 +11,7 @@ updates:
     open-pull-requests-limit: 10
     labels:
       - "dependencies"
+      - "automated"
     commit-message:
       prefix: "deps"
       include: "scope"
@@ -60,6 +61,8 @@ updates:
     open-pull-requests-limit: 5
     labels:
       - "dependencies"
+      - "github-actions"
+      - "automated"
     commit-message:
       prefix: "ci"
       include: "scope"
