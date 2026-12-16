@@ -28,10 +28,10 @@ Add `-g` to install it for every project instead of the current one. Or copy
 your agent's skills directory yourself.
 
 An agent without the skill can still read these docs as Markdown: this site publishes
-[`llms.txt`](https://jwcarman.github.io/who/llms.txt), an index of the guides with a line on what
-each covers, and [`llms-full.txt`](https://jwcarman.github.io/who/llms-full.txt), every guide in one
+[`llms.txt`](https://jwcarman.org/who/llms.txt), an index of the guides with a line on what
+each covers, and [`llms-full.txt`](https://jwcarman.org/who/llms-full.txt), every guide in one
 file. Each page also has a Markdown copy beside it, such as
-`https://jwcarman.github.io/who/guides/passkeys/index.md`.
+`https://jwcarman.org/who/guides/passkeys/index.md`.
 
 ## What it knows
 

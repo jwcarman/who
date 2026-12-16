@@ -25,7 +25,7 @@ that identity's permissions and lets your controllers check permission strings w
 knowing which credential the caller used. Who formats no errors of its own: it throws, and
 your application answers in its own format.
 
-**📖 Documentation: [jwcarman.github.io/who](https://jwcarman.github.io/who/) · API reference: [jwcarman.github.io/who/api](https://jwcarman.github.io/who/api/)**
+**📖 Documentation: [jwcarman.org/who](https://jwcarman.org/who/) · API reference: [jwcarman.org/who/api](https://jwcarman.org/who/api/)**
 
 ## Requirements
 
@@ -47,13 +47,13 @@ your application answers in its own format.
 
 Add each sign-in method you use beside it (`who-email-link`, `who-passkey`, `who-oidc`,
 `who-apikey`, `who-jwt`); its jar turns it on. With no `SecurityFilterChain` of your own, who's default chain
-mounts them all. See [Getting Started](https://jwcarman.github.io/who/guides/getting-started/).
+mounts them all. See [Getting Started](https://jwcarman.org/who/guides/getting-started/).
 
 ### 2. Create the tables
 
 Add `spring-boot-starter-liquibase`. who creates and upgrades its own tables with Liquibase at
 startup, before your own migrations. See
-[Database Setup](https://jwcarman.github.io/who/guides/database/).
+[Database Setup](https://jwcarman.org/who/guides/database/).
 
 ### 3. Check permissions
 
@@ -66,10 +66,10 @@ public List<Task> getTasks(@AuthenticationPrincipal WhoPrincipal principal) {
 ```
 
 Method security is on by default. Set up the credentials you accept with the
-[JWT](https://jwcarman.github.io/who/guides/jwt/) and
-[API Keys](https://jwcarman.github.io/who/guides/api-keys/) guides, and link a
+[JWT](https://jwcarman.org/who/guides/jwt/) and
+[API Keys](https://jwcarman.org/who/guides/api-keys/) guides, and link a
 user's credential to an identity with
-[Enrollment](https://jwcarman.github.io/who/guides/enrollment/).
+[Enrollment](https://jwcarman.org/who/guides/enrollment/).
 
 ### Try the examples
 
@@ -107,14 +107,14 @@ permissions to your app follows who's guides instead of guessing. In Claude Code
 
 Other agents (Codex, Cursor, Gemini CLI, Copilot and more):
 `npx skills add https://github.com/jwcarman/who/tree/main/plugins/who/skills/who`. See
-[Agent Skill](https://jwcarman.github.io/who/agent-skill/).
+[Agent Skill](https://jwcarman.org/who/agent-skill/).
 
 ## Upgrading to 0.10.0
 
 0.10.0 is a security release with breaking changes: the API-key filter is no longer
 registered globally, method security is on by default, and existing databases need a
 foreign key and revoked pending enrollment tokens. See
-[Upgrading to 0.10.0](https://jwcarman.github.io/who/guides/upgrading/).
+[Upgrading to 0.10.0](https://jwcarman.org/who/guides/upgrading/).
 
 ## Modules
 
@@ -130,14 +130,14 @@ foreign key and revoked pending enrollment tokens. See
 | `who-enrollment` | `WhoEnrollmentService`, for issuing and redeeming enrollment tokens |
 | `who-admin` | Admin endpoints for identities, roles and invitations, guarded by `who.identities.read` and `who.identities.manage`; brings `who-rbac` |
 | `who-email-link` | Email sign-in with a link or a typed code: `EmailCredentialService`, `EmailLinkMessage`, and the hooks for Spring's one-time-token login. Needs `who-email` and a sender |
-| `who-email` | Renders who's emails from Mustache templates an application can override; subjects from its messages. See [Email](https://jwcarman.github.io/who/guides/email/) |
+| `who-email` | Renders who's emails from Mustache templates an application can override; subjects from its messages. See [Email](https://jwcarman.org/who/guides/email/) |
 | `who-email-smtp` | Delivers who's emails over SMTP through Spring's `JavaMailSender` (`who.email.from`) |
 | `who-turnstile` | Cloudflare Turnstile as the human check on who's email endpoints: `TurnstileHumanCheck` |
 | `who-passkey` | Passkey sign-in: `PasskeyService`, `PasskeyAddedNotifier`, and the hooks for Spring's WebAuthn login |
 | `who-spring-security` | `@RequiresPermission`, `WhoSecurity.all()`, `WhoWebSecurity.passwordless()`, `WhoHumanCheck`, `GET /who/me` and `GET /who/sign-in` |
 | `who-autoconfigure` | Spring Boot autoconfiguration for all modules |
 | `who-spring-boot-starter` | Starter with the base: `who-core`, `who-spring-security`, `who-jdbc`, `who-rbac` and the autoconfiguration. Add each sign-in module you use; its jar turns it on |
-| `who-client` | `@jwcarman/who-client` on npm: a typed TypeScript client for the browser endpoints. See [TypeScript Client](https://jwcarman.github.io/who/guides/client/) |
+| `who-client` | `@jwcarman/who-client` on npm: a typed TypeScript client for the browser endpoints. See [TypeScript Client](https://jwcarman.org/who/guides/client/) |
 
 ## Building
 

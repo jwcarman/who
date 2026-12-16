@@ -14,7 +14,7 @@
 - Passkey storage is PostgreSQL only
 
 who keeps its data in PostgreSQL (14+) and creates and upgrades its own tables with Liquibase at
-startup, through [migratory](https://jwcarman.github.io/migratory/). Add Spring Boot's Liquibase starter beside who:
+startup, through [migratory](https://jwcarman.org/migratory/). Add Spring Boot's Liquibase starter beside who:
 
 ```xml
 <dependency>
@@ -27,7 +27,7 @@ Nothing else is needed for who's tables.
 
 ## How who migrates its tables
 
-who's tables are created by [migratory](https://jwcarman.github.io/migratory/), which the starter
+who's tables are created by [migratory](https://jwcarman.org/migratory/), which the starter
 brings. Each who module that has tables declares its changelog in its jar's
 `META-INF/migratory.properties`:
 
@@ -54,7 +54,7 @@ who's tables come first. Every `SpringLiquibase` bean waits for them, whether Sp
 or you declared your own, so your changesets can reference who's tables, for example with a
 foreign key to `who_identity`. JPA and every bean that depends on database initialization wait
 too. The run happens at startup even with `spring.main.lazy-initialization=true`, and in native
-images. migratory's [guides](https://jwcarman.github.io/migratory/) have the details.
+images. migratory's [guides](https://jwcarman.org/migratory/) have the details.
 
 `spring.liquibase.enabled=false` turns off only Spring Boot's run of your changelog; who's tables
 are still created. `migratory.enabled=false` turns who's run off (see
@@ -133,7 +133,7 @@ fails startup when it is set. Set `migratory.drop-first=true` instead, in a deve
 only: migratory's run drops the default schema first, the application's tables and the history
 table included, then builds who's tables, and Spring Boot's run builds the application's. See
 migratory's
-[Rebuilding the schema on every start](https://jwcarman.github.io/migratory/guides/changelog-rules/#rebuilding-the-schema-on-every-start).
+[Rebuilding the schema on every start](https://jwcarman.org/migratory/guides/changelog-rules/#rebuilding-the-schema-on-every-start).
 
 ## Rules for who's changelogs
 
@@ -169,7 +169,7 @@ after=who-jdbc
 
 migratory runs it after `who-jdbc` and before the application's changelog, on the same data source.
 A library that references roles names `who-rbac` instead (`after=who-rbac`). See migratory's
-[ordering guide](https://jwcarman.github.io/migratory/guides/ordering/).
+[ordering guide](https://jwcarman.org/migratory/guides/ordering/).
 
 ## Transactions and locks
 

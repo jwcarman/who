@@ -265,5 +265,5 @@ sections you need.
 - `upgrading.md`: moving a project from one who version to another.
 - `CHANGELOG.md`: what changed in which version; check it before using anything, as above.
 
-The published site is https://jwcarman.github.io/who/ and the API reference
-https://jwcarman.github.io/who/api/latest/.
+The published site is https://jwcarman.org/who/ and the API reference
+https://jwcarman.org/who/api/latest/.

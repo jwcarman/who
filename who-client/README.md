@@ -46,7 +46,7 @@ Removing your last way in (a passkey, an email address or a linked account) fail
 `"last-credential"`, so an identity can always sign in.
 
 Every call, its results and the options are in the
-[TypeScript Client guide](https://jwcarman.github.io/who/guides/client/). Each release has the same
+[TypeScript Client guide](https://jwcarman.org/who/guides/client/). Each release has the same
 version as who's.
 
 ## Building
