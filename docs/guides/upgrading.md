@@ -24,7 +24,7 @@ WhoEmailTemplatesContributor acmeEmailTemplates() {
 ### who migrates its own tables with Liquibase
 
 who now creates and upgrades its tables itself, with Liquibase through
-[migratory](https://jwcarman.github.io/migratory/), at startup and before your own migrations. The
+[migratory](https://jwcarman.org/migratory/), at startup and before your own migrations. The
 bundled `schema.sql` scripts and `who.initialize-schema` are gone, and who supports
 PostgreSQL only. See [Database Setup](database.md).
 

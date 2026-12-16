@@ -25,7 +25,7 @@ needs.
 - Where people disagree, the maintainer decides and writes down why in the issue or design
   document.
 - Security decisions favor the safer default, even at some cost to convenience; see the
-  [security model](https://jwcarman.github.io/who/guides/security-model/).
+  [security model](https://jwcarman.org/who/guides/security-model/).
 
 ## Becoming a maintainer
 

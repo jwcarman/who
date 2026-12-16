@@ -32,7 +32,7 @@ who is maintained by one person, so these are commitments made in good faith, no
 
 Until 1.0, only the latest minor release gets security fixes, as a patch release (for example
 0.15.1). Upgrading to the latest minor is the supported way to get a fix; the
-[upgrading guide](https://jwcarman.github.io/who/guides/upgrading/) covers each step.
+[upgrading guide](https://jwcarman.org/who/guides/upgrading/) covers each step.
 
 | Version        | Security fixes |
 |----------------|----------------|
@@ -51,7 +51,7 @@ Out of scope:
 - problems in Spring Security, Spring Boot or other dependencies, which should go to those
   projects (tell us too if who uses them in a way that makes it worse);
 - missing defenses that who documents as the application's job, such as rate limits at the
-  ingress and TLS. See the [security model](https://jwcarman.github.io/who/guides/security-model/).
+  ingress and TLS. See the [security model](https://jwcarman.org/who/guides/security-model/).
 
 ## Advisories
 

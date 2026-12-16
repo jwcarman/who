@@ -16,7 +16,7 @@
 
 site_name: Who
 site_description: Identity and permissions for Spring Boot applications.
-site_url: https://jwcarman.github.io/who/
+site_url: https://jwcarman.org/who/
 repo_url: https://github.com/jwcarman/who
 repo_name: jwcarman/who
 edit_uri: edit/main/docs/
@@ -88,7 +88,7 @@ plugins:
         by `@RequiresPermission`. Maven coordinates: `org.jwcarman.who`; import `who-bom` and add
         `who-spring-boot-starter` plus the modules you want. The changelog says what each version
         has: https://github.com/jwcarman/who/blob/main/CHANGELOG.md. API reference (Javadoc):
-        https://jwcarman.github.io/who/api/latest/. An Agent Skill packages these guides for coding
+        https://jwcarman.org/who/api/latest/. An Agent Skill packages these guides for coding
         agents: see the Agent Skill page.
       sections:
         Start here:
@@ -152,5 +152,5 @@ nav:
       - Upgrading: guides/upgrading.md
   - Agent Skill: agent-skill.md
   - Reference:
-      - API (Javadoc): https://jwcarman.github.io/who/api/latest/
+      - API (Javadoc): https://jwcarman.org/who/api/latest/
       - Changelog: https://github.com/jwcarman/who/blob/main/CHANGELOG.md
