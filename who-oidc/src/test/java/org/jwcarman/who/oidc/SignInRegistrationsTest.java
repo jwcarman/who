@@ -92,6 +92,9 @@ class SignInRegistrationsTest {
               e -> {
                 assertThat(e.registrationId()).isEqualTo("acme");
                 assertThat(e.property()).isEqualTo("who.oidc.providers.acme.issuer");
+                assertThat(e.problem()).startsWith("is not set");
+                assertThat(e)
+                    .hasMessage(e.property() + " " + e.problem() + " (client registration 'acme')");
               });
     }
 

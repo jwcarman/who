@@ -158,4 +158,17 @@ class WhoOAuth2UserServiceTest {
     assertThat(user.getAttributes()).doesNotContainKey(WhoOAuth2UserService.VERIFIED_EMAIL);
     assertThat(gitHub.emailRequests()).isZero();
   }
+
+  @Test
+  void another_provider_s_emails_are_not_asked_for() {
+    SignInRegistration plain =
+        new SignInRegistration(
+            "github", "https://plain.example.com", SignInRegistration.Kind.OAUTH2, "id", true);
+    service = new WhoOAuth2UserService(_ -> Optional.of(plain));
+
+    OAuth2User user = load(Set.of("user:email"));
+
+    assertThat(user.getAttributes()).doesNotContainKey(WhoOAuth2UserService.VERIFIED_EMAIL);
+    assertThat(gitHub.emailRequests()).isZero();
+  }
 }

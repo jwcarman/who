@@ -140,6 +140,16 @@ class OidcLoginMethodTest {
   }
 
   @Test
+  void signed_out_paths_are_the_sign_in_and_its_confirmation_but_not_the_link() {
+    assertThat(method(SignInRegistrations.of(List.of(ACME), Map.of())).publicPaths())
+        .containsExactlyInAnyOrder(
+            "/who/oidc/authorize/**",
+            "/who/oidc/callback/**",
+            "/who/oidc/pending",
+            "/who/oidc/pending/sign-up");
+  }
+
+  @Test
   void without_providers_is_named_oidc() {
     assertThat(method(SignInRegistrations.of(List.of(), Map.of())).name()).isEqualTo("oidc");
   }
