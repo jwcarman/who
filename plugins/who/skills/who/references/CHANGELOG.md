@@ -27,6 +27,10 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Releases carry their CycloneDX SBOM as JSON only; the XML copy is no longer published.
+
 ### Fixed
 
 - The provenance attached to each release now covers the CycloneDX SBOMs as well as the jars. The

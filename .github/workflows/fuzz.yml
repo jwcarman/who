@@ -18,6 +18,16 @@ on:
 permissions:
   contents: read
 
+env:
+  # Maven Central throttles GitHub's runners (HTTP 429): retry ten times, as the shared workflows do.
+  MAVEN_ARGS: >-
+    -Daether.connector.http.retryHandler.count=10
+    -Daether.connector.http.retryHandler.interval=10000
+    -Daether.connector.http.retryHandler.intervalMax=60000
+    -Daether.transport.http.retryHandler.count=10
+    -Daether.transport.http.retryHandler.interval=10000
+    -Daether.transport.http.retryHandler.intervalMax=60000
+
 jobs:
   fuzz:
     runs-on: ubuntu-latest
@@ -33,7 +43,7 @@ jobs:
           - module: who-email-link
             test: SignInRequestFuzzTest#generate_body_becomes_an_address_or_the_no_address_marker
           - module: who-apikey
-            test: ApiKeyHeaderFuzzTest#any_header_is_looked_up_by_its_hash_and_never_throws
+            test: ApiKeyHeaderFuzzTest#any_header_is_refused_and_only_a_well_formed_one_is_looked_up
     steps:
       - name: Checkout Code
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -42,7 +52,20 @@ jobs:
         with:
           java-version: '25'
           distribution: 'liberica'
-          cache: maven
+      - name: Retry the Maven wrapper's download
+        run: printf '%s\n' 'tries = 15' 'waitretry = 30' 'retry_on_http_error = 429,500,502,503,504' >> ~/.wgetrc
+      # The newest cache, so a pom change downloads only the difference.
+      - name: Restore the Maven cache
+        id: maven-cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.m2/repository
+            ~/.m2/wrapper
+          key: maven-v1-${{ runner.os }}-fuzz-${{ hashFiles('**/pom.xml') }}
+          restore-keys: |
+            maven-v1-${{ runner.os }}-fuzz-
+            maven-v1-${{ runner.os }}-
       # The corpus Jazzer grows between runs, so each week starts where the last one stopped.
       - name: Restore corpus
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -56,9 +79,15 @@ jobs:
           JAZZER_MAX_DURATION: ${{ inputs.duration || '10m' }}
           FUZZ_MODULE: ${{ matrix.module }}
           FUZZ_TEST: ${{ matrix.test }}
-        run: >-
-          mvn -B test -pl "$FUZZ_MODULE" -am
-          -Dtest="$FUZZ_TEST" -Dsurefire.failIfNoSpecifiedTests=false
+        # Surefire passes a module in which no test matches, which a renamed test would hide; so
+        # the report must show that the one test ran.
+        run: |
+          ./mvnw -B test -pl "$FUZZ_MODULE" -am \
+            -Dtest="$FUZZ_TEST" -Dsurefire.failIfNoSpecifiedTests=false
+          if ! grep -qs '<testcase ' "$FUZZ_MODULE"/target/surefire-reports/TEST-*.xml; then
+            echo "::error::$FUZZ_TEST did not run: no such test in $FUZZ_MODULE"
+            exit 1
+          fi
       - name: Upload crashing inputs
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
@@ -66,3 +95,21 @@ jobs:
           name: crash-${{ strategy.job-index }}
           path: ${{ matrix.module }}/src/test/resources/**/crash-*
           if-no-files-found: ignore
+      # Saved by one leg of the matrix, from the default branch only, without snapshots.
+      - name: Leave snapshots out of the Maven cache
+        if: >-
+          steps.maven-cache.outputs.cache-hit != 'true' &&
+          github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+          strategy.job-index == 0
+        run: find ~/.m2/repository -type d -name '*-SNAPSHOT' -prune -exec rm -rf {} +
+      - name: Save the Maven cache
+        if: >-
+          steps.maven-cache.outputs.cache-hit != 'true' &&
+          github.ref == format('refs/heads/{0}', github.event.repository.default_branch) &&
+          strategy.job-index == 0
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: |
+            ~/.m2/repository
+            ~/.m2/wrapper
+          key: ${{ steps.maven-cache.outputs.cache-primary-key }}

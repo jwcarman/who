@@ -145,12 +145,12 @@ foreign key and revoked pending enrollment tokens. See
 # Compile and run tests
 ./mvnw clean verify
 
-# Tests with code coverage
+# As CI runs it: with code coverage, dependency and license-header checks
 ./mvnw clean verify -Pci
 
-# Mutation testing (not part of CI; run it now and then to check test quality).
+# Mutation testing (on a pull request, CI runs it for the changed lines).
 # Reports: <module>/target/pit-reports/index.html
-./mvnw clean verify -Ppit
+./mvnw test-compile org.pitest:pitest-maven:mutationCoverage
 
 # Apply code formatting
 ./mvnw spotless:apply
