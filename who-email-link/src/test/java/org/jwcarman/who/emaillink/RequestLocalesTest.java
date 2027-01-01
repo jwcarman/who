@@ -18,6 +18,7 @@ package org.jwcarman.who.emaillink;
 import static org.assertj.core.api.Assertions.assertThat;
 
 import java.util.Locale;
+import java.util.TimeZone;
 import java.util.concurrent.Callable;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -30,6 +31,7 @@ import org.junit.jupiter.api.DisplayNameGeneration;
 import org.junit.jupiter.api.DisplayNameGenerator;
 import org.junit.jupiter.api.Test;
 import org.springframework.context.i18n.LocaleContextHolder;
+import org.springframework.context.i18n.SimpleTimeZoneAwareLocaleContext;
 import org.springframework.mock.web.MockHttpServletRequest;
 
 @DisplayNameGeneration(DisplayNameGenerator.ReplaceUnderscores.class)
@@ -107,5 +109,25 @@ class RequestLocalesTest {
 
     Callable<Locale> current = LocaleContextHolder::getLocale;
     assertThat(executor.submit(current).get()).isEqualTo(Locale.ITALIAN);
+  }
+
+  @Test
+  void the_time_zone_spring_bound_for_the_request_reaches_the_other_thread() throws Exception {
+    TimeZone tokyo = TimeZone.getTimeZone("Asia/Tokyo");
+    LocaleContextHolder.setLocaleContext(
+        new SimpleTimeZoneAwareLocaleContext(Locale.FRENCH, tokyo));
+    AtomicReference<Locale> seen = new AtomicReference<>();
+    AtomicReference<TimeZone> seenZone = new AtomicReference<>();
+
+    Runnable carried =
+        RequestLocales.carrying(
+            new MockHttpServletRequest(),
+            () -> {
+              seen.set(LocaleContextHolder.getLocale());
+              seenZone.set(LocaleContextHolder.getTimeZone());
+            });
+
+    assertThat(localeSeenOnAnotherThread(carried, seen)).isEqualTo(Locale.FRENCH);
+    assertThat(seenZone.get()).isEqualTo(tokyo);
   }
 }

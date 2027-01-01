@@ -15,6 +15,7 @@
  */
 package org.jwcarman.who.email;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import org.junit.jupiter.api.DisplayNameGeneration;
@@ -29,5 +30,14 @@ class WhoEmailTemplatesContributorTest {
     assertThatThrownBy(() -> new WhoEmailTemplatesContributor(null, null))
         .isInstanceOf(NullPointerException.class)
         .hasMessage("location must not be null");
+  }
+
+  @Test
+  void a_library_may_bring_templates_without_messages() {
+    WhoEmailTemplatesContributor contributor =
+        new WhoEmailTemplatesContributor("classpath:/com/acme/email/", null);
+
+    assertThat(contributor.location()).isEqualTo("classpath:/com/acme/email/");
+    assertThat(contributor.messages()).isNull();
   }
 }

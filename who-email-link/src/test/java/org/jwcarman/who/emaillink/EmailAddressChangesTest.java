@@ -423,4 +423,14 @@ class EmailAddressChangesTest extends AbstractEmailLinkTest {
     assertThatThrownBy(() -> changes.confirmToken(alice, token))
         .isInstanceOf(InvalidEmailAddressConfirmationException.class);
   }
+
+  @Test
+  void only_the_identitys_own_address_is_theirs_to_change() {
+    Identity bob = identityRepository.save(Identity.create());
+    EmailCredential alices = credentials.register(alice, "alice@example.com");
+
+    assertThat(changes().ownsAddress(alice.id(), alices.id())).isTrue();
+    assertThat(changes().ownsAddress(bob.id(), alices.id())).isFalse();
+    assertThat(changes().ownsAddress(alice.id(), UUID.randomUUID())).isFalse();
+  }
 }

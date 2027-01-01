@@ -40,6 +40,9 @@ import org.jwcarman.who.core.domain.Identity;
 import org.jwcarman.who.core.domain.IdentityStatus;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.TransactionDefinition;
+import org.springframework.transaction.TransactionStatus;
 import org.springframework.transaction.annotation.Propagation;
 import org.springframework.transaction.annotation.Transactional;
 
@@ -319,6 +322,59 @@ class JdbcIdentityRepositoryTest extends AbstractJdbcTest {
                   Optional.empty(), Optional.empty(), Optional.empty(), 0, (int) before + 1))
           .extracting(Identity::id)
           .contains(identity.id());
+    }
+  }
+
+  @Nested
+  class Locking {
+
+    @Autowired private PlatformTransactionManager transactionManager;
+
+    @Test
+    void returns_the_identity() {
+      Identity identity = Identity.create(IdentityStatus.SUSPENDED);
+      repository.save(identity);
+      repository.save(Identity.create());
+
+      Identity locked = repository.lockById(identity.id()).orElseThrow();
+
+      assertThat(locked.id()).isEqualTo(identity.id());
+      assertThat(locked.status()).isEqualTo(IdentityStatus.SUSPENDED);
+    }
+
+    @Test
+    void an_unknown_id_is_empty() {
+      assertThat(repository.lockById(UUID.randomUUID())).isEmpty();
+    }
+
+    @Test
+    @Transactional(propagation = Propagation.NOT_SUPPORTED)
+    void holds_the_row_until_the_transaction_ends() throws Exception {
+      Identity identity = repository.save(Identity.create());
+      Callable<Boolean> lockableElsewhere =
+          () ->
+              jdbcClient
+                  .sql("SELECT id FROM who_identity WHERE id = :id FOR UPDATE SKIP LOCKED")
+                  .param("id", identity.id())
+                  .query(UUID.class)
+                  .optional()
+                  .isPresent();
+      ExecutorService executor = Executors.newSingleThreadExecutor();
+      try {
+        TransactionStatus holding =
+            transactionManager.getTransaction(TransactionDefinition.withDefaults());
+        try {
+          repository.lockById(identity.id());
+
+          assertThat(executor.submit(lockableElsewhere).get(10, TimeUnit.SECONDS)).isFalse();
+        } finally {
+          transactionManager.rollback(holding);
+        }
+        assertThat(executor.submit(lockableElsewhere).get(10, TimeUnit.SECONDS)).isTrue();
+      } finally {
+        executor.shutdownNow();
+        repository.deleteById(identity.id());
+      }
     }
   }
 }

@@ -25,14 +25,18 @@ import java.net.http.HttpRequest;
 import java.net.http.HttpResponse;
 import java.nio.charset.StandardCharsets;
 import java.text.ParseException;
+import java.time.Duration;
 import java.util.Base64;
 import java.util.List;
 import java.util.Map;
+import java.util.concurrent.CompletableFuture;
+import java.util.concurrent.ExecutionException;
 
 import org.junit.jupiter.api.DisplayNameGeneration;
 import org.junit.jupiter.api.DisplayNameGenerator;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.api.Timeout;
 
 import com.nimbusds.jose.crypto.RSASSAVerifier;
 import com.nimbusds.jose.jwk.JWKSet;
@@ -285,6 +289,68 @@ class StubOidcProviderTest {
             .asInstanceOf(LIST)
             .hasSize(1);
       }
+    }
+
+    @Test
+    void user_emails_answers_with_the_error_status_it_was_told_to() throws Exception {
+      try (StubOidcProvider provider = StubOidcProvider.startGitHub()) {
+        provider.nextEmails(List.of(Map.of("email", "octocat@github.com")));
+        provider.failEmails(503);
+
+        HttpResponse<String> response = get(provider.issuer() + "/user/emails");
+
+        assertThat(response.statusCode()).isEqualTo(503);
+        assertThat(JSONObjectUtils.parse(response.body())).containsOnlyKeys("message");
+      }
+    }
+
+    @Test
+    void user_emails_calls_are_counted_failed_ones_too() throws Exception {
+      try (StubOidcProvider provider = StubOidcProvider.startGitHub()) {
+        assertThat(provider.emailRequests()).isZero();
+
+        get(provider.issuer() + "/user/emails");
+        provider.failEmails(500);
+        get(provider.issuer() + "/user/emails");
+        get(provider.issuer() + "/user");
+
+        assertThat(provider.emailRequests()).isEqualTo(2);
+      }
+    }
+
+    @Test
+    void user_emails_waits_before_it_answers() throws Exception {
+      try (StubOidcProvider provider = StubOidcProvider.startGitHub()) {
+        Duration delay = Duration.ofMillis(200);
+        provider.delayEmails(delay);
+        long start = System.nanoTime();
+
+        HttpResponse<String> response = get(provider.issuer() + "/user/emails");
+
+        assertThat(Duration.ofNanos(System.nanoTime() - start)).isGreaterThanOrEqualTo(delay);
+        assertThat(response.statusCode()).isEqualTo(200);
+      }
+    }
+
+    @Test
+    @Timeout(30)
+    void closing_the_provider_ends_a_delayed_call_unanswered() {
+      CompletableFuture<HttpResponse<String>> call;
+      try (StubOidcProvider provider = StubOidcProvider.startGitHub()) {
+        provider.delayEmails(Duration.ofMinutes(5));
+        call =
+            HTTP.sendAsync(
+                HttpRequest.newBuilder(URI.create(provider.issuer() + "/user/emails")).build(),
+                HttpResponse.BodyHandlers.ofString());
+        while (provider.emailRequests() == 0) {
+          Thread.onSpinWait();
+        }
+      }
+
+      assertThat(call)
+          .failsWithin(Duration.ofSeconds(10))
+          .withThrowableOfType(ExecutionException.class)
+          .withCauseInstanceOf(IOException.class);
     }
   }
 }

@@ -91,6 +91,12 @@ class ApiKeyChainTest extends AbstractApiKeyTest {
   }
 
   @Test
+  void theLoginMethodSignsItsOwnFiltersKeysIn() throws Exception {
+    mvc.perform(get("/method/ping").header(OTHER_HEADER, key)).andExpect(status().isOk());
+    mvc.perform(get("/method/ping").header(HEADER, key)).andExpect(status().isUnauthorized());
+  }
+
+  @Test
   void applyingItTwiceRegistersTheFilterOnce() {
     SecurityFilterChain twice =
         springSecurityFilterChain.getFilterChains().stream()
@@ -159,6 +165,20 @@ class ApiKeyChainTest extends AbstractApiKeyTest {
     }
 
     @Bean
+    @Order(5)
+    SecurityFilterChain loginMethod(
+        HttpSecurity http, ApiKeyCredentialRepository repository, WhoService whoService) {
+      http.securityMatcher("/method/**")
+          .authorizeHttpRequests(a -> a.anyRequest().authenticated())
+          .httpBasic(withDefaults())
+          .csrf(c -> c.disable());
+      new ApiKeyLoginMethod(
+              new ApiKeyAuthenticationFilter(repository, whoService, OTHER_HEADER), OTHER_HEADER)
+          .configure(http);
+      return http.build();
+    }
+
+    @Bean
     @Order(2)
     SecurityFilterChain plain(HttpSecurity http) {
       return http.securityMatcher("/plain/**")
@@ -174,7 +194,8 @@ class ApiKeyChainTest extends AbstractApiKeyTest {
     @org.springframework.web.bind.annotation.GetMapping({
       "/keyed/ping",
       "/plain/ping",
-      "/explicit/ping"
+      "/explicit/ping",
+      "/method/ping"
     })
     String ping() {
       return "pong";

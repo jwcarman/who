@@ -16,7 +16,12 @@
 package org.jwcarman.who.emaillink;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import static org.mockito.Mockito.doThrow;
 import static org.mockito.Mockito.mock;
+import static org.mockito.Mockito.verify;
+import static org.mockito.Mockito.verifyNoInteractions;
+import static org.mockito.Mockito.verifyNoMoreInteractions;
 import static org.mockito.Mockito.when;
 
 import java.util.List;
@@ -25,9 +30,12 @@ import java.util.UUID;
 
 import org.junit.jupiter.api.DisplayNameGeneration;
 import org.junit.jupiter.api.DisplayNameGenerator;
+import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
+import org.jwcarman.who.core.domain.Identity;
 import org.jwcarman.who.rbac.RbacService;
 import org.jwcarman.who.rbac.Role;
+import org.jwcarman.who.rbac.RoleNotFoundException;
 
 @DisplayNameGeneration(DisplayNameGenerator.ReplaceUnderscores.class)
 class InvitationRolesTest {
@@ -49,5 +57,48 @@ class InvitationRolesTest {
     InvitationRoles assignOnly = (identity, roleNames) -> {};
 
     assertThat(assignOnly.namesOf(dana)).isEqualTo(Set.of());
+  }
+
+  @Nested
+  class Assigning {
+
+    private final RbacService rbac = mock(RbacService.class);
+    private final RbacInvitationRoles roles = new RbacInvitationRoles(rbac);
+    private final Identity invited = Identity.create();
+
+    @Test
+    void every_named_role_is_assigned_to_the_identity() {
+      roles.assign(invited, Set.of("editor", "member"));
+
+      verify(rbac).assignRoleByName(invited, "editor");
+      verify(rbac).assignRoleByName(invited, "member");
+      verifyNoMoreInteractions(rbac);
+    }
+
+    @Test
+    void no_roles_assign_nothing() {
+      roles.assign(invited, Set.of());
+
+      verifyNoInteractions(rbac);
+    }
+
+    @Test
+    void a_name_that_names_no_role_is_an_invalid_invitation() {
+      doThrow(new RoleNotFoundException("nope")).when(rbac).assignRoleByName(invited, "nope");
+      Set<String> nope = Set.of("nope");
+
+      assertThatThrownBy(() -> roles.assign(invited, nope))
+          .isInstanceOf(InvalidInvitationException.class)
+          .hasMessage("No such role");
+    }
+
+    @Test
+    void any_other_failure_is_passed_on() {
+      IllegalStateException down = new IllegalStateException("database down");
+      doThrow(down).when(rbac).assignRoleByName(invited, "editor");
+      Set<String> editor = Set.of("editor");
+
+      assertThatThrownBy(() -> roles.assign(invited, editor)).isSameAs(down);
+    }
   }
 }

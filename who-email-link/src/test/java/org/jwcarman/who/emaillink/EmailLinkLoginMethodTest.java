@@ -38,7 +38,7 @@ import tools.jackson.databind.json.JsonMapper;
 class EmailLinkLoginMethodTest {
 
   @Test
-  void isNamedEmailLink() {
+  void isNamedEmailLinkAndOffersEmailSignIn() {
     JsonMapper mapper = JsonMapper.builder().build();
     EmailLinkLoginMethod method =
         new EmailLinkLoginMethod(
@@ -52,6 +52,7 @@ class EmailLinkLoginMethodTest {
             mock(AuthenticationFailureHandler.class));
 
     assertThat(method.name()).isEqualTo("email-link");
+    assertThat(method.signInOptions()).isEqualTo(Map.of("email", true));
   }
 
   @Test

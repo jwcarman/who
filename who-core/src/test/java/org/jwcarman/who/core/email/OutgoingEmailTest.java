@@ -55,6 +55,15 @@ class OutgoingEmailTest {
   class ToString {
 
     @Test
+    void to_string_says_whether_there_is_html() {
+      OutgoingEmail plain = new OutgoingEmail("ann@example.com", "Hi", "text", null, HELLO);
+      OutgoingEmail rich = new OutgoingEmail("ann@example.com", "Hi", "text", "<b>hi</b>", HELLO);
+
+      assertThat(plain.toString()).contains("html=false");
+      assertThat(rich.toString()).contains("html=true");
+    }
+
+    @Test
     void to_string_hides_the_text_and_html() {
       String shown =
           new OutgoingEmail("ann@example.com", "Hi", "secret-link", "<b>secret</b>", HELLO)

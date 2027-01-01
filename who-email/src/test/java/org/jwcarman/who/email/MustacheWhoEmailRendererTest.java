@@ -18,6 +18,9 @@ package org.jwcarman.who.email;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
+import java.io.IOException;
+import java.io.InputStream;
+import java.io.UncheckedIOException;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -30,7 +33,10 @@ import org.junit.jupiter.api.Test;
 import org.jwcarman.who.core.email.OutgoingEmail;
 import org.jwcarman.who.core.email.WhoEmail;
 import org.springframework.context.support.StaticMessageSource;
+import org.springframework.core.io.ByteArrayResource;
+import org.springframework.core.io.Resource;
 import org.springframework.core.io.support.PathMatchingResourcePatternResolver;
+import org.springframework.core.io.support.ResourcePatternResolver;
 
 @DisplayNameGeneration(DisplayNameGenerator.ReplaceUnderscores.class)
 class MustacheWhoEmailRendererTest {
@@ -57,6 +63,7 @@ class MustacheWhoEmailRendererTest {
             "partial",
             "extra",
             "absent",
+            "orphan",
             "withfooter")) {
       source.addMessage("who.email." + template + ".subject", Locale.ENGLISH, "About " + template);
     }
@@ -146,6 +153,16 @@ class MustacheWhoEmailRendererTest {
           .isEqualTo("Body app footer");
       assertThat(renderer(EMPTY_LOCATION).render(email("partial"), Locale.ENGLISH).text())
           .isEqualTo("Body built-in footer");
+    }
+
+    @Test
+    void a_partial_found_nowhere_fails_with_its_file_name() {
+      MustacheWhoEmailRenderer renderer = renderer("classpath:/orphan-templates/");
+      WhoEmail orphan = email("orphan");
+
+      assertThatThrownBy(() -> renderer.render(orphan, Locale.ENGLISH))
+          .isInstanceOf(IllegalStateException.class)
+          .hasMessageContaining("nowhere.txt");
     }
 
     @Test
@@ -287,6 +304,30 @@ class MustacheWhoEmailRendererTest {
     }
 
     @Test
+    void a_unicode_line_or_paragraph_separator_becomes_a_space() {
+      TestEmail email =
+          new TestEmail("ann@example.com", "greeting", "Ann\u2028\u2029Lee\u2029Bo", LINK);
+
+      assertThat(render(email, "Hi {{email.name}}", List.of()).subject())
+          .isEqualTo("Hi Ann Lee Bo");
+    }
+
+    @Test
+    void a_root_subject_that_compiles_is_used() {
+      StaticMessageSource source = new StaticMessageSource();
+      source.addMessage("who.email.greeting.subject", Locale.ROOT, "Hi {{email.name}}");
+      MustacheWhoEmailRenderer renderer =
+          new MustacheWhoEmailRenderer(
+              new PathMatchingResourcePatternResolver(),
+              List.of(EMPTY_LOCATION),
+              source,
+              Map.of("name", "Roux"),
+              List.of());
+
+      assertThat(renderer.render(email("greeting"), Locale.ROOT).subject()).isEqualTo("Hi Ann");
+    }
+
+    @Test
     void a_subject_naming_a_missing_value_fails_the_render() {
       TestEmail email = email("greeting");
 
@@ -342,6 +383,68 @@ class MustacheWhoEmailRendererTest {
       assertThat(
               renderer(EMPTY_LOCATION, contributors).render(email("extra"), Locale.ENGLISH).text())
           .isEqualTo("Annie blue");
+    }
+  }
+
+  @Nested
+  class Unreadable_templates {
+
+    private static final String LOCKED = "file:/locked/";
+
+    private MustacheWhoEmailRenderer renderer(ResourcePatternResolver resources) {
+      return new MustacheWhoEmailRenderer(
+          resources, List.of(LOCKED), messages, Map.of(), List.of());
+    }
+
+    @Test
+    void a_location_that_cannot_be_listed_fails_creation_and_is_named() {
+      IOException denied = new IOException("Permission denied");
+      ResourcePatternResolver resources =
+          new PathMatchingResourcePatternResolver() {
+            @Override
+            public Resource[] getResources(String pattern) throws IOException {
+              if (pattern.startsWith(LOCKED)) {
+                throw denied;
+              }
+              return super.getResources(pattern);
+            }
+          };
+
+      assertThatThrownBy(() -> renderer(resources))
+          .isInstanceOf(UncheckedIOException.class)
+          .hasMessageContaining(LOCKED)
+          .hasCause(denied);
+    }
+
+    @Test
+    void a_template_that_cannot_be_read_fails_creation_and_is_named() {
+      IOException denied = new IOException("Permission denied");
+      Resource locked =
+          new ByteArrayResource(new byte[0], "locked.txt") {
+            @Override
+            public String getFilename() {
+              return "locked.txt";
+            }
+
+            @Override
+            public InputStream getInputStream() throws IOException {
+              throw denied;
+            }
+          };
+      ResourcePatternResolver resources =
+          new PathMatchingResourcePatternResolver() {
+            @Override
+            public Resource[] getResources(String pattern) throws IOException {
+              return pattern.startsWith(LOCKED)
+                  ? new Resource[] {locked}
+                  : super.getResources(pattern);
+            }
+          };
+
+      assertThatThrownBy(() -> renderer(resources))
+          .isInstanceOf(UncheckedIOException.class)
+          .hasMessageContaining("locked.txt")
+          .hasCause(denied);
     }
   }
 }
