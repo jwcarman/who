@@ -1,0 +1,397 @@
+{
+  "groups": [
+    {
+      "name": "who",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties"
+    },
+    {
+      "name": "who.admin",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Admin",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getAdmin()"
+    },
+    {
+      "name": "who.api-key",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$ApiKey",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getApiKey()"
+    },
+    {
+      "name": "who.email",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Email",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getEmail()"
+    },
+    {
+      "name": "who.email-link",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getEmailLink()"
+    },
+    {
+      "name": "who.enrollment",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Enrollment",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getEnrollment()"
+    },
+    {
+      "name": "who.jwt",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Jwt",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getJwt()"
+    },
+    {
+      "name": "who.method-security",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$MethodSecurity",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getMethodSecurity()"
+    },
+    {
+      "name": "who.oidc",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getOidc()"
+    },
+    {
+      "name": "who.passkey",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Passkey",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getPasskey()"
+    },
+    {
+      "name": "who.security",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Security",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getSecurity()"
+    },
+    {
+      "name": "who.security.last-sign-in-cookie",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Security$LastSignInCookie",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Security",
+      "sourceMethod": "getLastSignInCookie()"
+    },
+    {
+      "name": "who.sessions",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Sessions",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getSessions()"
+    },
+    {
+      "name": "who.turnstile",
+      "type": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "sourceMethod": "getTurnstile()"
+    }
+  ],
+  "properties": [
+    {
+      "name": "who.admin.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether the admin endpoints are on. They are on whenever their module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Admin",
+      "defaultValue": true
+    },
+    {
+      "name": "who.api-key.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether API-key sign-in is on. It is on whenever its module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$ApiKey",
+      "defaultValue": true
+    },
+    {
+      "name": "who.api-key.header-name",
+      "type": "java.lang.String",
+      "description": "HTTP header name that carries the API key.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$ApiKey",
+      "defaultValue": "X-API-Key"
+    },
+    {
+      "name": "who.api-key.last-used-interval",
+      "type": "java.time.Duration",
+      "description": "How often, at most, an API key's last use is written: a busy key costs one write each.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$ApiKey",
+      "defaultValue": "5m"
+    },
+    {
+      "name": "who.api-key.max-lifetime",
+      "type": "java.time.Duration",
+      "description": "The longest lifetime a new API key may be given.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$ApiKey",
+      "defaultValue": "365d"
+    },
+    {
+      "name": "who.api-key.prefix",
+      "type": "java.lang.String",
+      "description": "Starts every new API key, so a secret scanner can recognize a leaked one: letters, digits and {@code _}, 2 to 20 characters, ending in {@code _}. Keys made under an earlier prefix keep working.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$ApiKey",
+      "defaultValue": "who_"
+    },
+    {
+      "name": "who.base-path",
+      "type": "java.lang.String",
+      "description": "The root every who endpoint lives under, such as {@code \/who} (the default) or {@code \/auth}.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties",
+      "defaultValue": "\/who"
+    },
+    {
+      "name": "who.email-link.address-confirmation-url",
+      "type": "java.lang.String",
+      "description": "Page of the application that receives the link confirming an address being added or changed; the token is appended as a {@code #confirm-address=...} fragment. Defaults to {@code link-base-url}.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink"
+    },
+    {
+      "name": "who.email-link.code-length",
+      "type": "java.lang.Integer",
+      "description": "Number of characters in the typed sign-in code; at least 6.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink",
+      "defaultValue": 6
+    },
+    {
+      "name": "who.email-link.code-max-attempts",
+      "type": "java.lang.Integer",
+      "description": "How many wrong guesses a sign-in code survives before it is burnt; at least 1.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink",
+      "defaultValue": 5
+    },
+    {
+      "name": "who.email-link.code-secret",
+      "type": "java.lang.String",
+      "description": "Secret keying the sign-in code hash; required when email-link sign-in is on, at least 32 characters.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink"
+    },
+    {
+      "name": "who.email-link.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether email-link sign-in is on. It is on whenever its module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink",
+      "defaultValue": true
+    },
+    {
+      "name": "who.email-link.link-base-url",
+      "type": "java.lang.String",
+      "description": "Page of the application that receives sign-in links; the token is appended as a {@code #token=...} fragment. Required when {@code who-email-link} is on the classpath; startup fails without it.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink"
+    },
+    {
+      "name": "who.email-link.resend-interval",
+      "type": "java.time.Duration",
+      "description": "Minimum time between two sign-in links for the same address; must not exceed the token TTL.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink",
+      "defaultValue": "60s"
+    },
+    {
+      "name": "who.email-link.token-ttl",
+      "type": "java.time.Duration",
+      "description": "How long a sign-in link stays valid.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$EmailLink",
+      "defaultValue": "5m"
+    },
+    {
+      "name": "who.email.from",
+      "type": "java.lang.String",
+      "description": "The address every who email comes from; required by {@code who-email-smtp}.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Email"
+    },
+    {
+      "name": "who.email.locale",
+      "type": "java.util.Locale",
+      "description": "The locale emails are rendered in when no request's locale is known; the JVM's if unset.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Email"
+    },
+    {
+      "name": "who.email.model",
+      "type": "java.util.Map<java.lang.String,java.lang.String>",
+      "description": "Application-wide template values, seen as {@code {{app.<name>}}}.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Email"
+    },
+    {
+      "name": "who.email.templates",
+      "type": "java.util.List<java.lang.String>",
+      "description": "Where the application's email templates are, searched in order before any library's and who's own: a file named {@code sign-in.txt} there replaces who's sign-in text, and {@code sign-in.html} adds HTML.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Email",
+      "defaultValue": [
+        "classpath:/templates/who/email/"
+      ]
+    },
+    {
+      "name": "who.enrollment.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether enrollment is on. It is on whenever its module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Enrollment",
+      "defaultValue": true
+    },
+    {
+      "name": "who.enrollment.token-expiration",
+      "type": "java.time.Duration",
+      "description": "Duration after which a newly created enrollment token expires.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Enrollment",
+      "defaultValue": "24h"
+    },
+    {
+      "name": "who.jwt.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether JWT sign-in is on. It is on whenever its module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Jwt",
+      "defaultValue": true
+    },
+    {
+      "name": "who.method-security.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether Who enables method security so {@code @RequiresPermission} is enforced.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$MethodSecurity",
+      "defaultValue": true
+    },
+    {
+      "name": "who.oidc.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether provider sign-in is on; it is whenever {@code who-oidc} is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc",
+      "defaultValue": true
+    },
+    {
+      "name": "who.oidc.failure-url",
+      "type": "java.lang.String",
+      "description": "Where a pending sign-up ({@code pending=sign-up}) and every failed provider sign-in ({@code error=<code>}) land: a path on this site, such as the sign-in page.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc",
+      "defaultValue": "\/"
+    },
+    {
+      "name": "who.oidc.link-url",
+      "type": "java.lang.String",
+      "description": "Where a link the signed-in person asked for lands: {@code pending=link} to confirm it, or {@code error=already-linked}. A path on this site, such as the account settings page; defaults to {@code success-url}.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc"
+    },
+    {
+      "name": "who.oidc.providers",
+      "type": "java.util.Map<java.lang.String,org.jwcarman.who.autoconfigure.WhoProperties$Oidc$Provider>",
+      "description": "Per client registration settings, by registration id.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc"
+    },
+    {
+      "name": "who.oidc.sign-up-window",
+      "type": "java.time.Duration",
+      "description": "How long a pending sign-up waits for the person to confirm it.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc",
+      "defaultValue": "10m"
+    },
+    {
+      "name": "who.oidc.success-url",
+      "type": "java.lang.String",
+      "description": "Where a provider sign-in lands: a path on this site.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Oidc",
+      "defaultValue": "\/"
+    },
+    {
+      "name": "who.passkey.allowed-origins",
+      "type": "java.util.Set<java.lang.String>",
+      "description": "Origins a registration or sign-in response may come from, each a scheme ({@code http} or {@code https}), a host and an optional port, with no path, such as {@code http:\/\/localhost:8080}; defaults to {@code https:\/\/<rp-id>}.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Passkey"
+    },
+    {
+      "name": "who.passkey.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether passkey sign-in is on. It is on whenever its module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Passkey",
+      "defaultValue": true
+    },
+    {
+      "name": "who.passkey.rp-id",
+      "type": "java.lang.String",
+      "description": "Relying party id: the application's own host, such as {@code app.example.com}. Required when {@code who-passkey} is on the classpath; startup fails without it.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Passkey"
+    },
+    {
+      "name": "who.passkey.rp-name",
+      "type": "java.lang.String",
+      "description": "Relying party name that authenticators show.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Passkey",
+      "defaultValue": "who"
+    },
+    {
+      "name": "who.security.last-sign-in-cookie.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether who sets the cookie after a browser sign-in.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Security$LastSignInCookie",
+      "defaultValue": true
+    },
+    {
+      "name": "who.security.public-paths",
+      "type": "java.util.List<java.lang.String>",
+      "description": "Paths of the application a signed-out request may reach, such as its sign-in page and the assets that page loads ({@code \/signin}, {@code \/assets\/**}). who's own sign-in endpoints and {@code \/error} are public already.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Security"
+    },
+    {
+      "name": "who.security.recent-sign-in",
+      "type": "java.time.Duration",
+      "description": "How recently the browser session must have signed in to add a way to sign in: registering a passkey, linking a provider account, or adding or changing an email address. Checked when the request starts and when it is confirmed.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Security",
+      "defaultValue": "10m"
+    },
+    {
+      "name": "who.sessions.auto-purge",
+      "type": "java.lang.Boolean",
+      "description": "Whether each sign-in also deletes one batch of ended or abandoned session records. Turn it off to call {@code WhoSessions.purgeEndedSessions()} on a schedule of your own instead.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Sessions",
+      "defaultValue": true
+    },
+    {
+      "name": "who.sessions.last-seen-interval",
+      "type": "java.time.Duration",
+      "description": "How often a busy session's last-seen time is written: at most once per interval, so a session making many requests costs one write every few minutes, not one per request.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Sessions",
+      "defaultValue": "5m"
+    },
+    {
+      "name": "who.sessions.purge-batch-size",
+      "type": "java.lang.Integer",
+      "description": "The most session records one purge deletes.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Sessions",
+      "defaultValue": 100
+    },
+    {
+      "name": "who.turnstile.enabled",
+      "type": "java.lang.Boolean",
+      "description": "Whether the Turnstile check is on. It is on whenever its module is on the classpath.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile",
+      "defaultValue": true
+    },
+    {
+      "name": "who.turnstile.fail-open",
+      "type": "java.lang.Boolean",
+      "description": "Whether to let requests through when Cloudflare cannot be reached or answers an error.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile",
+      "defaultValue": false
+    },
+    {
+      "name": "who.turnstile.hostnames",
+      "type": "java.util.Set<java.lang.String>",
+      "description": "The hostnames a token may be made on; empty accepts any.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile"
+    },
+    {
+      "name": "who.turnstile.secret-key",
+      "type": "java.lang.String",
+      "description": "The widget's secret key, from the Cloudflare dashboard. Required.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile"
+    },
+    {
+      "name": "who.turnstile.timeout",
+      "type": "java.time.Duration",
+      "description": "How long to wait for Cloudflare, to connect and to answer.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile",
+      "defaultValue": "3s"
+    },
+    {
+      "name": "who.turnstile.verify-url",
+      "type": "java.lang.String",
+      "description": "Where to verify tokens: Cloudflare's siteverify, or a stand-in such as WireMock in tests.",
+      "sourceType": "org.jwcarman.who.autoconfigure.WhoProperties$Turnstile",
+      "defaultValue": "https:\/\/challenges.cloudflare.com\/turnstile\/v0\/siteverify"
+    }
+  ],
+  "hints": [],
+  "ignored": {
+    "properties": []
+  }
+}

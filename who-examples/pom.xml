@@ -35,8 +35,15 @@
     <description>Runnable example applications, one for each kind of app built on Who</description>
 
     <properties>
-        <!-- Sample apps, not library code: leave them out of mutation testing (-Ppit). -->
+        <!-- Sample apps, not library code: leave them out of mutation testing, of releases and of
+             the ci profile's check for unused dependencies. -->
         <skipPitest>true</skipPitest>
+        <skipPublishing>true</skipPublishing>
+        <maven.deploy.skip>true</maven.deploy.skip>
+        <maven.javadoc.skip>true</maven.javadoc.skip>
+        <maven.source.skip>true</maven.source.skip>
+        <cyclonedx.skip>true</cyclonedx.skip>
+        <mdep.analyze.skip>true</mdep.analyze.skip>
     </properties>
 
     <modules>
@@ -46,6 +53,23 @@
         <module>web-and-api</module>
         <module>observability</module>
     </modules>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- Liquibase and its own opencsv ask for different versions of these two. Pinned to the
+                 ones Maven picks anyway, the newer, so the ci profile's convergence check passes. -->
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-text</artifactId>
+                <version>1.15.0</version>
+            </dependency>
+            <dependency>
+                <groupId>org.apache.commons</groupId>
+                <artifactId>commons-collections4</artifactId>
+                <version>4.6.0</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
 
     <build>
         <plugins>
