@@ -414,6 +414,17 @@
                 </configuration>
             </plugin>
             <plugin>
+                <groupId>org.pitest</groupId>
+                <artifactId>pitest-maven</artifactId>
+                <configuration>
+                    <!-- PIT doesn't read Surefire's systemPropertyVariables: the same two, for its runs -->
+                    <jvmArgs combine.children="append">
+                        <value>-Dwho.oidc.enabled=false</value>
+                        <value>-Dwho.turnstile.enabled=false</value>
+                    </jvmArgs>
+                </configuration>
+            </plugin>
+            <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-dependency-plugin</artifactId>
                 <executions>
