@@ -162,6 +162,14 @@
                     <groupId>org.pitest</groupId>
                     <artifactId>pitest-maven</artifactId>
                     <configuration>
+                        <!-- Only test classes, with their @Nested ones. oss-parent's package pattern also
+                             matches the other modules' main classes, which PIT then tries to run as tests. -->
+                        <targetTests combine.self="override">
+                            <param>org.jwcarman.who.*Test</param>
+                            <param>org.jwcarman.who.*Test$*</param>
+                            <param>org.jwcarman.who.*IT</param>
+                            <param>org.jwcarman.who.*IT$*</param>
+                        </targetTests>
                         <jvmArgs>
                             <value>-javaagent:${org.mockito:mockito-core:jar}</value>
                             <value>-javaagent:${net.bytebuddy:byte-buddy-agent:jar}</value>
