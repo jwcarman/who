@@ -160,6 +160,12 @@ pip install --require-hashes -r docs/requirements.txt
 mkdocs serve
 ```
 
+## Acknowledgements
+
+Mutation testing runs on [PIT](https://pitest.org) with [Arcmutate](https://www.arcmutate.com),
+which reports surviving mutants on every pull request. Arcmutate provides Who's licence free
+of charge. Thank you.
+
 ## License
 
 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0)
