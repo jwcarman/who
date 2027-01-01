@@ -19,6 +19,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.within;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.delete;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.request;
 
 import java.time.Clock;
@@ -26,10 +27,13 @@ import java.time.Duration;
 import java.time.Instant;
 import java.time.ZoneId;
 import java.time.ZoneOffset;
+import java.util.ArrayList;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
+import java.util.concurrent.Executor;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpSession;
@@ -42,6 +46,7 @@ import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
 import org.jwcarman.who.core.domain.Identity;
 import org.jwcarman.who.core.domain.WhoPrincipal;
+import org.jwcarman.who.core.email.WhoEmail;
 import org.jwcarman.who.core.event.SignInMethod;
 import org.jwcarman.who.core.event.WhoEventPublisher;
 import org.jwcarman.who.core.repository.CredentialIdentityRepository;
@@ -55,7 +60,9 @@ import org.jwcarman.who.spring.security.web.WhoErrorResolver;
 import org.jwcarman.who.spring.security.web.WhoExceptionHandoff;
 import org.jwcarman.who.test.InMemorySessionRecordRepository;
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.i18n.LocaleContextHolder;
 import org.springframework.http.HttpMethod;
+import org.springframework.http.MediaType;
 import org.springframework.jdbc.core.simple.JdbcClient;
 import org.springframework.mock.web.MockHttpServletRequest;
 import org.springframework.mock.web.MockHttpServletResponse;
@@ -67,6 +74,8 @@ import org.springframework.test.web.servlet.MockMvc;
 import org.springframework.test.web.servlet.request.MockHttpServletRequestBuilder;
 import org.springframework.test.web.servlet.setup.MockMvcBuilders;
 import org.springframework.transaction.PlatformTransactionManager;
+import org.springframework.transaction.annotation.Propagation;
+import org.springframework.transaction.annotation.Transactional;
 
 import tools.jackson.databind.json.JsonMapper;
 
@@ -78,6 +87,7 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
       "{\"type\":\"urn:who:error:email-address-not-found\",\"title\":\"Not Found\",\"status\":404,\"detail\":\"No such email address\",\"code\":\"email-address-not-found\"}";
 
   private static final Instant NOW = Instant.parse("2026-11-17T10:00:00Z");
+  private static final String ADDRESSES = "/who/me/email-addresses";
   private static final Duration RECENT = Duration.ofMinutes(10);
 
   private static final EmailLinkSettings SETTINGS =
@@ -123,6 +133,9 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
 
   private final MutableClock clock = new MutableClock();
   private final JsonMapper json = JsonMapper.builder().build();
+  private final List<WhoEmail> sent = new ArrayList<>();
+  private final List<Locale> sentIn = new ArrayList<>();
+  private Executor executor = Runnable::run;
   private WhoSessionSecurityContextRepository sessionRepository;
   private MockMvc mvc;
   private Identity alice;
@@ -142,7 +155,7 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
             new EmailAddressChanges(
                 credentials,
                 requests,
-                TestEmails.delivering(email -> {}),
+                TestEmails.delivering(this::deliver),
                 SETTINGS,
                 "https://app.test/profile",
                 clock,
@@ -153,7 +166,7 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
                 List.of(new EmailSignInCredentialCounter(jdbcClient)),
                 transactionManager),
             sessionRepository,
-            Runnable::run,
+            task -> executor.execute(task),
             json,
             clock,
             RECENT);
@@ -168,6 +181,29 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
   @AfterEach
   void clear() {
     SecurityContextHolder.clearContext();
+  }
+
+  private void deliver(WhoEmail email) {
+    sent.add(email);
+    sentIn.add(LocaleContextHolder.getLocale());
+  }
+
+  private EmailAddressConfirmationMessage confirmation() {
+    assertThat(sent).hasSize(1);
+    return (EmailAddressConfirmationMessage) sent.getFirst();
+  }
+
+  private List<String> addressesOf(Identity identity) {
+    return credentials.findAllFor(identity.id()).stream().map(EmailCredential::address).toList();
+  }
+
+  /** Removes what a test outside a transaction committed. */
+  private void truncate() {
+    jdbcClient
+        .sql(
+            "TRUNCATE who_email_address_request, who_email_link_token, who_email_credential,"
+                + " who_credential_identity, who_identity CASCADE")
+        .update();
   }
 
   private EmailCredential address(Identity identity, String address) {
@@ -190,19 +226,29 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
   /** Sends a request from {@code session}, authenticated as the session loads. */
   private MockHttpServletResponse send(String method, String uri, HttpSession session)
       throws Exception {
+    return send(method, uri, null, session);
+  }
+
+  private MockHttpServletResponse send(String method, String uri, String body, HttpSession session)
+      throws Exception {
     MockHttpServletRequestBuilder request = request(HttpMethod.valueOf(method), uri);
-    if (session != null) {
-      // loaded on the request itself, as the chain's SecurityContextHolderFilter does
-      request
-          .session((MockHttpSession) session)
-          .with(
-              loading -> {
-                SecurityContextHolder.setContext(
-                    sessionRepository.loadDeferredContext(loading).get());
-                return loading;
-              });
+    if (body != null) {
+      request.contentType(MediaType.APPLICATION_JSON).content(body);
     }
-    return perform(request);
+    return perform(session == null ? request : as(session, request));
+  }
+
+  private MockHttpServletRequestBuilder as(
+      HttpSession session, MockHttpServletRequestBuilder request) {
+    // loaded on the request itself, as the chain's SecurityContextHolderFilter does
+    return request
+        .session((MockHttpSession) session)
+        .with(
+            loading -> {
+              SecurityContextHolder.setContext(
+                  sessionRepository.loadDeferredContext(loading).get());
+              return loading;
+            });
   }
 
   private MockHttpServletResponse perform(MockHttpServletRequestBuilder request) throws Exception {
@@ -398,6 +444,264 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
       assertThat(
               EmailAddressesController.class.getMethod("list").getGenericReturnType().getTypeName())
           .isEqualTo("java.util.List<" + EmailAddressView.class.getName() + ">");
+    }
+  }
+
+  /** Asking for an address; outside a transaction, as who sends no email while one is open. */
+  @Nested
+  @Transactional(propagation = Propagation.NOT_SUPPORTED)
+  class Requesting {
+
+    private EmailCredential mine;
+    private HttpSession session;
+
+    @BeforeEach
+    void signIn() {
+      mine = address(alice, "alice@example.com");
+      session = browser(alice, mine.id(), NOW);
+    }
+
+    @AfterEach
+    void clearTables() {
+      truncate();
+    }
+
+    @Test
+    void sends_a_confirmation_to_the_new_address_and_adds_nothing_yet() throws Exception {
+      MockHttpServletResponse response =
+          send("POST", ADDRESSES, "{\"address\":\"new@example.com\"}", session);
+
+      assertThat(response.getStatus()).isEqualTo(202);
+      assertThat(response.getContentAsString()).isEmpty();
+      assertThat(confirmation().address()).isEqualTo("new@example.com");
+      assertThat(confirmation().change()).isFalse();
+      assertThat(addressesOf(alice)).containsExactly("alice@example.com");
+    }
+
+    @Test
+    void a_taken_address_is_answered_alike_and_sent_nothing() throws Exception {
+      address(bob, "bob@example.com");
+
+      MockHttpServletResponse response =
+          send("POST", ADDRESSES, "{\"address\":\"bob@example.com\"}", session);
+
+      assertThat(response.getStatus()).isEqualTo(202);
+      assertThat(response.getContentAsString()).isEmpty();
+      assertThat(sent).isEmpty();
+    }
+
+    @Test
+    void a_body_without_an_address_is_answered_alike_and_sent_nothing() throws Exception {
+      assertThat(send("POST", ADDRESSES, "{}", session).getStatus()).isEqualTo(202);
+      assertThat(sent).isEmpty();
+    }
+
+    @Test
+    void naming_one_of_the_callers_addresses_asks_to_change_it() throws Exception {
+      MockHttpServletResponse response =
+          send("POST", ADDRESSES, replacing(mine.id().toString()), session);
+
+      assertThat(response.getStatus()).isEqualTo(202);
+      assertThat(confirmation().address()).isEqualTo("new@example.com");
+      assertThat(confirmation().change()).isTrue();
+    }
+
+    @Test
+    void replacing_an_address_that_is_not_the_callers_is_not_found() throws Exception {
+      EmailCredential theirs = address(bob, "bob@example.com");
+
+      for (String id : List.of(theirs.id().toString(), UUID.randomUUID().toString(), "not-an-id")) {
+        MockHttpServletResponse response = send("POST", ADDRESSES, replacing(id), session);
+
+        assertThat(response.getStatus()).as(id).isEqualTo(404);
+        assertThat(response.getContentAsString()).as(id).isEqualTo(NOT_FOUND);
+      }
+      assertThat(sent).isEmpty();
+    }
+
+    @Test
+    void answers_before_the_address_is_looked_up_and_keeps_the_requests_language()
+        throws Exception {
+      List<Runnable> held = new ArrayList<>();
+      executor = held::add;
+      MockHttpServletRequestBuilder asking =
+          as(session, post(ADDRESSES))
+              .locale(Locale.GERMAN)
+              .contentType(MediaType.APPLICATION_JSON)
+              .content("{\"address\":\"new@example.com\"}");
+
+      assertThat(perform(asking).getStatus()).isEqualTo(202);
+      assertThat(sent).isEmpty();
+      assertThat(held).hasSize(1);
+
+      held.getFirst().run();
+
+      assertThat(confirmation().address()).isEqualTo("new@example.com");
+      assertThat(sentIn).containsExactly(Locale.GERMAN);
+    }
+
+    @Test
+    void stale_sign_in_must_reauthenticate_before_the_body_is_looked_at() throws Exception {
+      HttpSession stale = browser(alice, mine.id(), NOW.minus(RECENT).minusSeconds(1));
+
+      for (String body : List.of("{\"address\":\"new@example.com\"}", replacing("not-an-id"))) {
+        MockHttpServletResponse response = send("POST", ADDRESSES, body, stale);
+
+        assertThat(response.getStatus()).isEqualTo(401);
+        assertThat(response.getHeader(WhoExceptionHandoff.HEADER))
+            .isEqualTo("reauthentication-required");
+      }
+      assertThat(sent).isEmpty();
+    }
+
+    @Test
+    void an_api_key_is_forbidden() throws Exception {
+      authenticateWithApiKey(alice);
+
+      MockHttpServletResponse response =
+          send("POST", ADDRESSES, "{\"address\":\"new@example.com\"}", null);
+
+      assertThat(response.getStatus()).isEqualTo(403);
+      assertThat(response.getHeader(WhoExceptionHandoff.HEADER))
+          .isEqualTo("browser-session-required");
+      assertThat(sent).isEmpty();
+    }
+
+    @Test
+    void signed_out_is_unauthorized() throws Exception {
+      assertThat(send("POST", ADDRESSES, "{\"address\":\"new@example.com\"}", null).getStatus())
+          .isEqualTo(401);
+      assertThat(sent).isEmpty();
+    }
+
+    private String replacing(String id) {
+      return "{\"address\":\"new@example.com\",\"replaces\":\"" + id + "\"}";
+    }
+  }
+
+  /** Confirming an address; outside a transaction, as the requests it confirms are. */
+  @Nested
+  @Transactional(propagation = Propagation.NOT_SUPPORTED)
+  class Confirming {
+
+    private static final String PATH = ADDRESSES + "/confirmations";
+
+    private EmailCredential mine;
+    private HttpSession session;
+
+    @BeforeEach
+    void ask() throws Exception {
+      mine = address(alice, "alice@example.com");
+      session = browser(alice, mine.id(), NOW);
+      send("POST", ADDRESSES, "{\"address\":\"new@example.com\"}", session);
+    }
+
+    @AfterEach
+    void clearTables() {
+      truncate();
+    }
+
+    @Test
+    void the_links_token_adds_the_address_and_answers_its_id() throws Exception {
+      assertConfirmed(send("POST", PATH, tokenBody(), session));
+    }
+
+    @Test
+    void the_code_adds_the_address_and_answers_its_id() throws Exception {
+      assertConfirmed(send("POST", PATH, "{\"code\":\"" + confirmation().code() + "\"}", session));
+    }
+
+    private void assertConfirmed(MockHttpServletResponse response) throws Exception {
+      assertThat(response.getStatus()).isEqualTo(200);
+      EmailCredential added = credentials.findByAddress("new@example.com").orElseThrow();
+      assertThat(credentials.isOwnedBy(added.id(), alice.id())).isTrue();
+      assertThat(response.getContentAsString())
+          .isEqualTo("{\"credentialId\":\"" + added.id() + "\"}");
+      assertThat(addressesOf(alice)).containsExactly("alice@example.com", "new@example.com");
+    }
+
+    @Test
+    void neither_or_both_proofs_confirm_nothing() throws Exception {
+      String both = "{\"token\":\"" + token() + "\",\"code\":\"" + confirmation().code() + "\"}";
+
+      assertRefused(send("POST", PATH, "{}", session));
+      assertRefused(send("POST", PATH, both, session));
+
+      // refused before either was looked at, so the link still works
+      assertThat(send("POST", PATH, tokenBody(), session).getStatus()).isEqualTo(200);
+    }
+
+    @Test
+    void a_wrong_token_confirms_nothing() throws Exception {
+      assertRefused(send("POST", PATH, "{\"token\":\"nope\"}", session));
+    }
+
+    @Test
+    void another_identitys_token_confirms_nothing() throws Exception {
+      EmailCredential theirs = address(bob, "bob@example.com");
+
+      assertRefused(send("POST", PATH, tokenBody(), browser(bob, theirs.id(), NOW)));
+    }
+
+    private void assertRefused(MockHttpServletResponse response) {
+      assertThat(response.getStatus()).isEqualTo(400);
+      assertThat(response.getHeader(WhoExceptionHandoff.HEADER)).isEqualTo("invalid-confirmation");
+      assertThat(credentials.findByAddress("new@example.com")).isEmpty();
+    }
+
+    @Test
+    void an_address_taken_since_is_conflict() throws Exception {
+      address(bob, "new@example.com");
+
+      MockHttpServletResponse response = send("POST", PATH, tokenBody(), session);
+
+      assertThat(response.getStatus()).isEqualTo(409);
+      assertThat(response.getHeader(WhoExceptionHandoff.HEADER)).isEqualTo("email-address-taken");
+      assertThat(addressesOf(alice)).containsExactly("alice@example.com");
+    }
+
+    @Test
+    void stale_sign_in_must_reauthenticate_and_leaves_the_link_working() throws Exception {
+      HttpSession stale = browser(alice, mine.id(), NOW.minus(RECENT).minusSeconds(1));
+
+      MockHttpServletResponse response = send("POST", PATH, tokenBody(), stale);
+
+      assertThat(response.getStatus()).isEqualTo(401);
+      assertThat(response.getHeader(WhoExceptionHandoff.HEADER))
+          .isEqualTo("reauthentication-required");
+      assertThat(send("POST", PATH, tokenBody(), session).getStatus()).isEqualTo(200);
+    }
+
+    @Test
+    void an_api_key_is_forbidden() throws Exception {
+      authenticateWithApiKey(alice);
+
+      MockHttpServletResponse response = send("POST", PATH, tokenBody(), null);
+
+      assertThat(response.getStatus()).isEqualTo(403);
+      assertThat(response.getHeader(WhoExceptionHandoff.HEADER))
+          .isEqualTo("browser-session-required");
+      assertThat(credentials.findByAddress("new@example.com")).isEmpty();
+    }
+
+    @Test
+    void signed_out_is_unauthorized() throws Exception {
+      // the session the request in ask() loaded is still in the context
+      SecurityContextHolder.clearContext();
+
+      assertThat(send("POST", PATH, tokenBody(), null).getStatus()).isEqualTo(401);
+      assertThat(credentials.findByAddress("new@example.com")).isEmpty();
+    }
+
+    private String token() {
+      String link = confirmation().link();
+      return link.substring(
+          link.indexOf(EmailAddressChanges.TOKEN_FRAGMENT)
+              + EmailAddressChanges.TOKEN_FRAGMENT.length());
+    }
+
+    private String tokenBody() {
+      return "{\"token\":\"" + token() + "\"}";
     }
   }
 }

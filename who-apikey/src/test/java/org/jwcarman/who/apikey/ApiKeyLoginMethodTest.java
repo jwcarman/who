@@ -61,6 +61,24 @@ class ApiKeyLoginMethodTest {
     }
 
     @Test
+    void a_signed_out_request_with_a_key_presents_it_and_is_carried_by_it() {
+      MockHttpServletRequest request = new MockHttpServletRequest();
+      request.addHeader("X-API-Key", "who_anything");
+
+      assertThat(method.presentsCredential().matches(request)).isTrue();
+      assertThat(method.carriesCredential().matches(request)).isTrue();
+    }
+
+    @Test
+    void a_request_without_the_header_presents_nothing() {
+      MockHttpServletRequest request = new MockHttpServletRequest();
+      request.addHeader("X-Other-Key", "who_anything");
+
+      assertThat(method.presentsCredential().matches(request)).isFalse();
+      assertThat(method.carriesCredential().matches(request)).isFalse();
+    }
+
+    @Test
     void a_blank_header_presents_nothing() {
       MockHttpServletRequest request = new MockHttpServletRequest();
       request.addHeader("X-API-Key", " ");

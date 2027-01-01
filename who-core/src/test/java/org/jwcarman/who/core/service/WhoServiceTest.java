@@ -16,6 +16,7 @@
 package org.jwcarman.who.core.service;
 
 import static org.assertj.core.api.Assertions.assertThat;
+import static org.assertj.core.api.Assertions.assertThatThrownBy;
 import static org.mockito.ArgumentMatchers.any;
 import static org.mockito.Mockito.inOrder;
 import static org.mockito.Mockito.never;
@@ -23,6 +24,7 @@ import static org.mockito.Mockito.verify;
 import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 
+import java.util.HashSet;
 import java.util.List;
 import java.util.Optional;
 import java.util.Set;
@@ -214,6 +216,37 @@ class WhoServiceTest {
         new WhoService(identityRepository, credentialIdentityRepository, permissionsResolver);
 
     assertThat(service.purgeOrphanedCredentials()).isZero();
+  }
+
+  @Test
+  void permissionsOfAnIdentityAreResolvedWhateverItsStatus() {
+    Identity disabled = Identity.create(IdentityStatus.DISABLED);
+    when(permissionsResolver.resolve(disabled)).thenReturn(Set.of("read", "write"));
+
+    assertThat(serviceWithRemovers().permissionsOf(disabled))
+        .containsExactlyInAnyOrder("read", "write");
+  }
+
+  @Test
+  void permissionsOfAnIdentityDoNotChangeWithTheResolversSet() {
+    Identity identity = Identity.create();
+    Set<String> resolved = new HashSet<>(Set.of("read"));
+    when(permissionsResolver.resolve(identity)).thenReturn(resolved);
+
+    Set<String> permissions = serviceWithRemovers().permissionsOf(identity);
+    resolved.add("write");
+
+    assertThat(permissions).containsExactly("read");
+  }
+
+  @Test
+  void permissionsOfNoIdentityAreRefused() {
+    WhoService service = serviceWithRemovers();
+
+    assertThatThrownBy(() -> service.permissionsOf(null))
+        .isInstanceOf(NullPointerException.class)
+        .hasMessage("identity must not be null");
+    verifyNoInteractions(permissionsResolver);
   }
 
   private WhoService serviceWithRemovers() {

@@ -220,7 +220,7 @@ class ApiKeysControllerTest {
             InMemorySessionRecordRepository.whoSessions(clock, WhoEventPublisher.NOOP),
             clock,
             WhoEventPublisher.NOOP,
-            _ -> false);
+            request -> request.getHeader("X-API-Key") != null);
     mvc =
         MockMvcBuilders.standaloneSetup(
                 new ApiKeysController(service, sessionRepository, JSON, clock, RECENT))
@@ -763,6 +763,45 @@ class ApiKeysControllerTest {
 
       assertThat(response.getStatus()).isEqualTo(403);
       assertThat(response.getHeader("Who-Error")).isEqualTo("api-key-cannot-manage-keys");
+    }
+
+    @Test
+    void a_session_with_an_ignored_key_beside_it_cannot_manage_keys() throws Exception {
+      NewApiKey own = key(alice, "Own");
+      HttpSession session = recentBrowser(alice);
+
+      for (MockHttpServletRequest request :
+          List.of(
+              request("GET", KEYS, null),
+              request("POST", KEYS, createBody("Minted", "P1D", READ)),
+              request("DELETE", KEYS + "/" + own.id(), null))) {
+        request.addHeader("X-API-Key", own.key());
+        request.setSession(session);
+        SecurityContextHolder.setContext(sessionRepository.loadDeferredContext(request).get());
+
+        assertBrowserSessionRequired(filter(request));
+      }
+      assertThat(service.findByIdentity(alice.id())).hasSize(1);
+    }
+
+    @Test
+    void a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys() throws Exception {
+      assertBrowserSessionRequired(
+          sendAs(SignInMethod.EMAIL_LINK, UUID.randomUUID(), alice, "GET", KEYS, null));
+      assertBrowserSessionRequired(
+          sendAs(
+              SignInMethod.EMAIL_LINK,
+              UUID.randomUUID(),
+              alice,
+              "POST",
+              KEYS,
+              createBody("Minted", "P1D", READ)));
+      assertThat(service.findByIdentity(alice.id())).isEmpty();
+    }
+
+    private void assertBrowserSessionRequired(MockHttpServletResponse response) {
+      assertThat(response.getStatus()).isEqualTo(403);
+      assertThat(response.getHeader("Who-Error")).isEqualTo("browser-session-required");
     }
 
     @Test

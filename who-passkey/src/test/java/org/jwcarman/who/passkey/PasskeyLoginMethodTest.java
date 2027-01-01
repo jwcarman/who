@@ -29,6 +29,7 @@ import java.time.Duration;
 import java.time.Instant;
 import java.time.ZoneOffset;
 import java.util.List;
+import java.util.Map;
 import java.util.Set;
 import java.util.UUID;
 import java.util.stream.Collectors;
@@ -315,9 +316,26 @@ class PasskeyLoginMethodTest extends AbstractPasskeyTest {
     assertThat(standalone().name()).isEqualTo("passkey");
   }
 
+  @Test
+  void only_signing_in_is_open_to_a_signed_out_browser() {
+    assertThat(standalone().publicPaths())
+        .containsExactlyInAnyOrder("/who/passkey/sign-in/options", "/who/passkey/sign-in");
+    assertThat(standalone(new WhoPaths("/auth")).publicPaths())
+        .containsExactlyInAnyOrder("/auth/passkey/sign-in/options", "/auth/passkey/sign-in");
+  }
+
+  @Test
+  void passkey_sign_in_is_offered() {
+    assertThat(standalone().signInOptions()).isEqualTo(Map.of("passkey", true));
+  }
+
   private PasskeyLoginMethod standalone() {
+    return standalone(WhoPaths.defaults());
+  }
+
+  private PasskeyLoginMethod standalone(WhoPaths paths) {
     return new PasskeyLoginMethod(
-        WhoPaths.defaults(),
+        paths,
         mock(JdbcWhoPasskeyUserRepository.class),
         mock(JdbcWhoPasskeyCredentialRepository.class),
         mock(WhoPasskeyAuthenticationProvider.class),

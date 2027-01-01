@@ -26,4 +26,12 @@ class WhoExceptionTest {
     WhoException ex = new WhoException("Hello, %s! You are number %d.", "world", 1);
     assertThat(ex.getMessage()).isEqualTo("Hello, world! You are number 1.");
   }
+
+  @Test
+  void lastCredentialIsNamedToTheWebLayerByItsPublicCode() {
+    LastCredentialException ex = new LastCredentialException();
+
+    assertThat(ex.errorCode()).isEqualTo("last-credential");
+    assertThat(ex).hasMessage("the identity's last sign-in credential cannot be removed");
+  }
 }
