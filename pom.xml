@@ -322,6 +322,15 @@
                 <module>who-native-tests</module>
             </modules>
         </profile>
+        <!-- Adds to oss-parent's release profile. The release build holds the signing key and the
+             Central token, so no npm package's code may run in it: the publish workflow's npm jobs,
+             which have neither, build and publish the TypeScript client. -->
+        <profile>
+            <id>release</id>
+            <properties>
+                <who.frontend.skip>true</who.frontend.skip>
+            </properties>
+        </profile>
         <!-- Adds to oss-parent's ci profile (coverage, dependency hygiene, license headers). -->
         <profile>
             <id>ci</id>
