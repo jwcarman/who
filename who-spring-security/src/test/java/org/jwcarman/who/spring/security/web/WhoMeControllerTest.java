@@ -144,6 +144,20 @@ class WhoMeControllerTest {
     }
 
     @Test
+    void another_authentication_of_a_who_principal_says_no_method() {
+      Authentication other =
+          UsernamePasswordAuthenticationToken.authenticated(principal, "", List.of());
+      when(repository.caller(request, other)).thenReturn(new WhoCaller.SignedOut());
+
+      WhoMeController.WhoMeResponse body = controller(null).resolve(request, other);
+
+      assertThat(body.identityId()).isEqualTo(identity.id());
+      assertThat(body.permissions()).containsExactly("task.read");
+      assertThat(body.signInMethod()).isNull();
+      assertThat(body.recentSignInUntil()).isNull();
+    }
+
+    @Test
     void me_reports_credential_counts() {
       LastCredentialGuard guard =
           new LastCredentialGuard(

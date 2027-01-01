@@ -247,6 +247,15 @@ class InvitationsControllerTest {
     }
 
     @Test
+    void null_roles_are_none() throws Exception {
+      signIn(MANAGE);
+
+      assertThat(invite("{\"email\":\"" + ADDRESS + "\",\"roles\":null}").getStatus())
+          .isEqualTo(201);
+      verify(invitations).invite(ADDRESS, Set.of());
+    }
+
+    @Test
     void a_link_that_was_not_sent_still_answers_created() throws Exception {
       signIn(MANAGE);
       when(invitations.invite(anyString(), any()))
