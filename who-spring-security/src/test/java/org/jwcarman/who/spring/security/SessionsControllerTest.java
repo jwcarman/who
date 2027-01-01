@@ -453,6 +453,25 @@ class SessionsControllerTest {
   }
 
   @Test
+  void ending_your_own_session_on_a_chain_without_whos_logout_is_a_server_error() throws Exception {
+    HttpSession mine = browser(alice, NOW, "a");
+    MockHttpServletRequestBuilder ending =
+        delete("/who/me/sessions/" + idOf(mine))
+            .session((MockHttpSession) mine)
+            .with(
+                loading -> {
+                  SecurityContextHolder.setContext(repository.loadDeferredContext(loading).get());
+                  return loading;
+                });
+
+    MockHttpServletResponse response = mvc.perform(ending).andReturn().getResponse();
+
+    assertThat(response.getStatus()).isEqualTo(500);
+    assertThat(response.getHeader("Who-Error")).isEqualTo("server-error");
+    assertThat(sessions.findLive(idOf(mine))).isPresent();
+  }
+
+  @Test
   void ending_another_session_does_not_sign_this_one_out() throws Exception {
     HttpSession mine = browser(alice, NOW, "a");
     HttpSession other = browser(alice, NOW, "b");

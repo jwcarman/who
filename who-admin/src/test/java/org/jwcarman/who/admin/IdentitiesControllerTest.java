@@ -124,6 +124,9 @@ class IdentitiesControllerTest {
 
     private final Map<UUID, Identity> byId = new LinkedHashMap<>();
 
+    /** An identity someone else deletes between its being found and its being changed. */
+    private UUID deletedOnceFound;
+
     private List<Identity> matching(
         Optional<IdentityStatus> status, Optional<UUID> roleId, Optional<Set<UUID>> ids) {
       return byId.values().stream()
@@ -176,6 +179,14 @@ class IdentitiesControllerTest {
     @Override
     public boolean existsById(UUID id) {
       return byId.containsKey(id);
+    }
+
+    @Override
+    public boolean changeStatus(UUID id, IdentityStatus status) {
+      if (id.equals(deletedOnceFound)) {
+        byId.remove(id);
+      }
+      return IdentityRepository.super.changeStatus(id, status);
     }
 
     @Override
@@ -296,18 +307,18 @@ class IdentitiesControllerTest {
   }
 
   private MockMvc mvc(IdentityEmails withEmails, LastCredentialGuard withGuard) {
+    return mvc(
+        withEmails,
+        withGuard,
+        new LastAdminGuard(mock(JdbcClient.class), mock(PlatformTransactionManager.class), false));
+  }
+
+  private MockMvc mvc(
+      IdentityEmails withEmails, LastCredentialGuard withGuard, LastAdminGuard lastAdmin) {
     AdminGate gate = new AdminGate(sessions, clock, RECENT);
     return MockMvcBuilders.standaloneSetup(
             new IdentitiesController(
-                identities,
-                whoService,
-                rbac,
-                withEmails,
-                withGuard,
-                new LastAdminGuard(
-                    mock(JdbcClient.class), mock(PlatformTransactionManager.class), false),
-                gate,
-                JSON),
+                identities, whoService, rbac, withEmails, withGuard, lastAdmin, gate, JSON),
             new RolesController(rbac, gate))
         .setHandlerExceptionResolvers(new WhoErrorResolver(WhoPaths.defaults()))
         .build();
@@ -609,6 +620,18 @@ class IdentitiesControllerTest {
     }
 
     @Test
+    void blank_parameters_are_as_good_as_none() throws Exception {
+      identity(IdentityStatus.DISABLED, T0.plusSeconds(1));
+
+      MockHttpServletResponse response = get("/who/identities?page=&size=&status=&role=&email=");
+
+      assertThat(response.getStatus()).isEqualTo(200);
+      assertThat(json(response).get("page").asInt()).isZero();
+      assertThat(json(response).get("size").asInt()).isEqualTo(20);
+      assertThat(json(response).get("total").asInt()).isEqualTo(2);
+    }
+
+    @Test
     void a_page_past_the_last_is_empty() throws Exception {
       JsonNode page = json(get("/who/identities?page=2147483647&size=100"));
 
@@ -703,6 +726,17 @@ class IdentitiesControllerTest {
       assertThat(on.getStatus()).isEqualTo(200);
       assertThat(json(on).get("status").asString()).isEqualTo("ACTIVE");
       assertThat(json(on).get("id").asString()).isEqualTo(other.id().toString());
+    }
+
+    @ParameterizedTest
+    @ValueSource(strings = {"ACTIVE", "DISABLED"})
+    void an_identity_deleted_once_found_is_not_found(String status) throws Exception {
+      identities.deletedOnceFound = other.id();
+
+      MockHttpServletResponse response = patch(other.id(), "{\"status\":\"" + status + "\"}");
+
+      assertThat(response.getStatus()).isEqualTo(404);
+      assertThat(response.getHeader(HEADER)).isEqualTo("identity-not-found");
     }
 
     @Test
@@ -819,6 +853,18 @@ class IdentitiesControllerTest {
     }
 
     @Test
+    void a_role_deleted_once_found_is_not_found() throws Exception {
+      doThrow(new IllegalArgumentException("no such role"))
+          .when(rbac)
+          .assignRoleToIdentity(other, admin);
+
+      MockHttpServletResponse response = send("PUT", rolePath(other.id(), "admin"), null);
+
+      assertThat(response.getStatus()).isEqualTo(404);
+      assertThat(response.getHeader(HEADER)).isEqualTo("unknown-role");
+    }
+
+    @Test
     void a_removal_raced_by_another_is_still_done() throws Exception {
       doThrow(new IllegalArgumentException("not assigned"))
           .when(rbac)
@@ -837,6 +883,76 @@ class IdentitiesControllerTest {
           .containsExactly("admin", "editor");
       assertThat(roles.get(0).get("permissions").valueStream().map(JsonNode::asString))
           .containsExactly("task.read", "task.write");
+    }
+  }
+
+  @Nested
+  class Last_admin {
+
+    private final InMemoryHolders holders = new InMemoryHolders();
+    private Identity last;
+
+    @BeforeEach
+    void theLastAdmin() {
+      last = identity(IdentityStatus.ACTIVE, T0.plusSeconds(1));
+      when(rbac.findPermissions(admin)).thenReturn(Set.of(READ, MANAGE));
+      held.computeIfAbsent(last.id(), id -> new HashSet<>()).add(admin);
+      holders.assign(last.id(), admin.id());
+      mvc = mvc(emails, guard(), holders.guard());
+      // a caller that may manage by something who-rbac does not count, such as its own resolver
+      signIn(READ, MANAGE);
+    }
+
+    private MockHttpServletResponse removeAdmin(Identity identity) throws Exception {
+      return send("DELETE", "/who/identities/" + identity.id() + "/roles/admin", null);
+    }
+
+    private void assertRefused(MockHttpServletResponse response) throws Exception {
+      assertThat(response.getStatus()).isEqualTo(409);
+      assertThat(response.getHeader(HEADER)).isEqualTo("last-admin");
+      assertThat(json(response).get("detail").asString())
+          .isEqualTo("The change would leave no one who may manage identities");
+    }
+
+    @Test
+    void cannot_be_deactivated() throws Exception {
+      assertRefused(send("PATCH", "/who/identities/" + last.id(), "{\"status\":\"DISABLED\"}"));
+
+      assertThat(identities.findById(last.id()).orElseThrow().status())
+          .isEqualTo(IdentityStatus.ACTIVE);
+    }
+
+    @Test
+    void cannot_lose_the_role_that_makes_it_one() throws Exception {
+      assertRefused(removeAdmin(last));
+
+      assertThat(held.get(last.id())).containsExactly(admin);
+    }
+
+    @Test
+    void may_lose_the_role_once_there_is_another() throws Exception {
+      holders.assign(UUID.randomUUID(), admin.id());
+
+      assertThat(removeAdmin(last).getStatus()).isEqualTo(204);
+      assertThat(held.get(last.id())).isEmpty();
+    }
+
+    @Test
+    void does_not_stop_the_removal_of_a_role_that_does_not_manage() throws Exception {
+      held.get(last.id()).add(editor);
+
+      assertThat(send("DELETE", "/who/identities/" + last.id() + "/roles/editor", null).getStatus())
+          .isEqualTo(204);
+      assertThat(held.get(last.id())).containsExactly(admin);
+      assertThat(holders.steps()).isEmpty();
+    }
+
+    @Test
+    void removing_the_role_from_someone_without_it_is_done() throws Exception {
+      Identity other = identity(IdentityStatus.ACTIVE, T0.plusSeconds(2));
+
+      assertThat(removeAdmin(other).getStatus()).isEqualTo(204);
+      verify(rbac, never()).removeRoleFromIdentity(any(), any());
     }
   }
 

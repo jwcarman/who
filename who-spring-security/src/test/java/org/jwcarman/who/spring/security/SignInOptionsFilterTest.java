@@ -93,6 +93,17 @@ class SignInOptionsFilterTest {
     }
 
     @Test
+    void a_method_that_says_nothing_of_itself_adds_nothing() throws Exception {
+      PasswordlessLoginMethod silent = http -> {};
+
+      MockHttpServletResponse response =
+          get("/who/sign-in", WhoPaths.defaults(), List.of(silent, method(Map.of("email", true))));
+
+      assertThat(json.readTree(response.getContentAsString()))
+          .isEqualTo(json.readTree("{\"email\":true,\"passkey\":false,\"providers\":[]}"));
+    }
+
+    @Test
     void sign_in_options_list_providers_by_registration() throws Exception {
       Map<String, Object> oidc =
           Map.of(

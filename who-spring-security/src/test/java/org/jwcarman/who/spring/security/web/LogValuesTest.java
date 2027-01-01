@@ -41,4 +41,10 @@ class LogValuesTest {
     assertThat(LogValues.printable("/who/me/sessions/%0d%0a?x=é"))
         .isEqualTo("/who/me/sessions/%0d%0a?x=é");
   }
+
+  @Test
+  void unicode_line_and_paragraph_separators_are_escaped_too() {
+    assertThat(LogValues.printable("a" + (char) 0x2028 + "b" + (char) 0x2029 + "c"))
+        .isEqualTo("a\\u2028b\\u2029c");
+  }
 }

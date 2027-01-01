@@ -15,9 +15,11 @@
  */
 package org.jwcarman.who.admin;
 
+import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 
 import jakarta.servlet.ReadListener;
 import jakarta.servlet.ServletInputStream;
@@ -68,5 +70,44 @@ class AdminBodiesTest {
     assertThatThrownBy(() -> AdminBodies.readObject(jsonMapper, aborted))
         .isInstanceOf(InvalidAdminRequestException.class)
         .hasMessage("The body could not be read");
+  }
+
+  /** A chunked body: it says nothing of its length. */
+  private static MockHttpServletRequest chunked(String body) {
+    MockHttpServletRequest request =
+        new MockHttpServletRequest("POST", "/who/x") {
+          @Override
+          public long getContentLengthLong() {
+            return -1;
+          }
+        };
+    request.setContent(body.getBytes(StandardCharsets.UTF_8));
+    return request;
+  }
+
+  private static String bodyOf(int bytes) {
+    String empty = "{\"pad\":\"\"}";
+    return "{\"pad\":\"" + "x".repeat(bytes - empty.length()) + "\"}";
+  }
+
+  @Test
+  void a_body_that_hides_its_length_is_still_refused_when_too_large() {
+    MockHttpServletRequest request = chunked(bodyOf(AdminBodies.MAX_BODY_BYTES + 1));
+    JsonMapper jsonMapper = new JsonMapper();
+
+    assertThatThrownBy(() -> AdminBodies.readObject(jsonMapper, request))
+        .isInstanceOf(InvalidAdminRequestException.class)
+        .hasMessage("The body is too large");
+  }
+
+  @Test
+  void a_body_of_the_largest_size_is_read() {
+    String body = bodyOf(AdminBodies.MAX_BODY_BYTES);
+    MockHttpServletRequest sized = new MockHttpServletRequest("POST", "/who/x");
+    sized.setContent(body.getBytes(StandardCharsets.UTF_8));
+    JsonMapper jsonMapper = new JsonMapper();
+
+    assertThat(AdminBodies.readObject(jsonMapper, chunked(body)).has("pad")).isTrue();
+    assertThat(AdminBodies.readObject(jsonMapper, sized).has("pad")).isTrue();
   }
 }

@@ -51,8 +51,10 @@ import org.springframework.security.authentication.AuthenticationProvider;
 import org.springframework.security.authentication.ott.InMemoryOneTimeTokenService;
 import org.springframework.security.config.annotation.web.builders.HttpSecurity;
 import org.springframework.security.config.annotation.web.configuration.EnableWebSecurity;
+import org.springframework.security.config.http.SessionCreationPolicy;
 import org.springframework.security.web.FilterChainProxy;
 import org.springframework.security.web.SecurityFilterChain;
+import org.springframework.security.web.context.HttpSessionSecurityContextRepository;
 import org.springframework.security.web.util.matcher.AnyRequestMatcher;
 import org.springframework.security.web.util.matcher.RequestMatcher;
 import org.springframework.test.web.servlet.MockMvc;
@@ -330,6 +332,96 @@ class WhoSecurityChainsTest {
       infoLines(Magic.class, RecordingBearer.class, RecordingEndpoints.class, AllChain.class);
 
       assertThat(APPLIED).containsExactlyInAnyOrder("bearer", "browser endpoints");
+    }
+  }
+
+  @Configuration
+  @EnableWebSecurity
+  static class WebSecurityOnly {}
+
+  @Configuration
+  static class SessionsTurnedBackOn {
+    @Bean
+    SecurityFilterChain chain(HttpSecurity http) {
+      http.with(WhoSecurity.stateless(), withDefaults())
+          .sessionManagement(s -> s.sessionCreationPolicy(SessionCreationPolicy.IF_REQUIRED));
+      return http.build();
+    }
+  }
+
+  @Configuration
+  static class SessionContextStore {
+    @Bean
+    SecurityFilterChain chain(HttpSecurity http) {
+      http.with(WhoSecurity.stateless(), withDefaults())
+          .securityContext(
+              s -> s.securityContextRepository(new HttpSessionSecurityContextRepository()));
+      return http.build();
+    }
+  }
+
+  @Nested
+  class A_stateless_chain {
+
+    private void failsToStart(String message, Class<?>... configurations) {
+      new WebApplicationContextRunner()
+          .withUserConfiguration(configurations)
+          .run(
+              context ->
+                  assertThat(context)
+                      .getFailure()
+                      .rootCause()
+                      .isInstanceOf(IllegalStateException.class)
+                      .hasMessage(message));
+    }
+
+    @Test
+    void fails_to_start_without_a_sign_in_method() {
+      failsToStart(
+          "WhoSecurity.stateless() found no sign-in methods; add who-jwt or who-apikey to the"
+              + " application",
+          WebSecurityOnly.class,
+          StatelessChain.class);
+    }
+
+    @Test
+    void fails_to_start_when_its_sessions_are_turned_back_on() {
+      failsToStart(
+          WhoStatelessConfigurer.STATELESS_REQUIRED, Bearer.class, SessionsTurnedBackOn.class);
+    }
+
+    @Test
+    void fails_to_start_when_its_context_is_kept_in_the_session() {
+      failsToStart(
+          WhoStatelessConfigurer.STATELESS_REQUIRED, Bearer.class, SessionContextStore.class);
+    }
+
+    @Test
+    void needs_no_csrf_token_and_mounts_no_logout() {
+      new WebApplicationContextRunner()
+          .withUserConfiguration(Bearer.class, StatelessChain.class)
+          .run(
+              context -> {
+                // with CSRF protection on, either would be 403; with logout on, a redirect
+                mockMvc(context).perform(post("/anything")).andExpect(status().isUnauthorized());
+                mockMvc(context).perform(post("/logout")).andExpect(status().isUnauthorized());
+              });
+    }
+
+    @Test
+    void hides_the_session_before_any_other_filter_sees_the_request() {
+      new WebApplicationContextRunner()
+          .withUserConfiguration(Bearer.class, StatelessChain.class)
+          .run(
+              context ->
+                  assertThat(
+                          context
+                              .getBean(FilterChainProxy.class)
+                              .getFilterChains()
+                              .getFirst()
+                              .getFilters())
+                      .first()
+                      .isInstanceOf(SessionlessRequestFilter.class));
     }
   }
 

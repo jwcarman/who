@@ -138,4 +138,16 @@ class StepUpChallengeFilterTest {
 
     assertThat(response.getHeaders(HttpHeaders.WWW_AUTHENTICATE)).containsExactly(STEP_UP);
   }
+
+  @Test
+  void a_committed_answer_carries_no_challenge() throws Exception {
+    run(
+        (req, res) -> {
+          StepUpChallenges.offer(req, res, STEP_UP);
+          res.flushBuffer();
+          res.setStatus(401);
+        });
+
+    assertThat(response.getHeader(HttpHeaders.WWW_AUTHENTICATE)).isNull();
+  }
 }
