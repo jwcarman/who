@@ -1,8 +1,25 @@
+#
+# Copyright © 2026 James Carman
+#
+# Licensed under the Apache License, Version 2.0 (the "License");
+# you may not use this file except in compliance with the License.
+# You may obtain a copy of the License at
+#
+#     http://www.apache.org/licenses/LICENSE-2.0
+#
+# Unless required by applicable law or agreed to in writing, software
+# distributed under the License is distributed on an "AS IS" BASIS,
+# WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+# See the License for the specific language governing permissions and
+# limitations under the License.
+#
+
 name: OpenSSF Scorecard
 
 on:
   push:
-    branches: [main]
+    branches:
+      - main
   schedule:
     - cron: '0 11 * * 1'
   workflow_dispatch:
@@ -11,26 +28,10 @@ permissions:
   contents: read
 
 jobs:
-  analysis:
-    runs-on: ubuntu-latest
+  scorecard:
+    uses: jwcarman/.github/.github/workflows/scorecard.yml@c7c912a04f888c27ddae704b5b62bc210ffb6d84 # 1.6.0
     permissions:
-      # upload results to code scanning, and publish them for the README badge
+      contents: read
+      # upload to code scanning, and publish for the README badge
       security-events: write
       id-token: write
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-      - uses: ossf/scorecard-action@fa7117db83c52d787ae5a89f350999701505d78e # v2.5.0
-        with:
-          results_file: results.sarif
-          results_format: sarif
-          publish_results: true
-      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
-        with:
-          name: scorecard-results
-          path: results.sarif
-          retention-days: 5
-      - uses: github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
-        with:
-          sarif_file: results.sarif

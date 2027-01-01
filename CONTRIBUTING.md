@@ -20,9 +20,11 @@ You need Java 25 and Docker (the tests start PostgreSQL with Testcontainers).
 ```bash
 ./mvnw clean verify          # compile, test, and check formatting
 ./mvnw spotless:apply        # format the code
-./mvnw clean verify -Pci     # with coverage, as CI runs it
-./mvnw clean verify -Ppit    # mutation testing, now and then (not part of CI)
+./mvnw clean verify -Pci     # with coverage, dependency and license-header checks, as CI runs it
+./mvnw test-compile org.pitest:pitest-maven:mutationCoverage    # mutation testing
 ```
+
+CI runs mutation testing too: on a pull request, for the lines it changes.
 
 ### Fuzzing
 
