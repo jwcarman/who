@@ -58,10 +58,11 @@ class LastAdminGuardTest {
                 asked.add(call.getArgument(0));
                 throw new Asked();
               });
-      LastAdminGuard guard = new LastAdminGuard(mock(JdbcClient.class), manager, true);
+      LastAdminGuard stopped = new LastAdminGuard(mock(JdbcClient.class), manager, true);
       UUID identityId = UUID.randomUUID();
 
-      assertThatThrownBy(() -> guard.deactivate(identityId, () -> true)).isInstanceOf(Asked.class);
+      assertThatThrownBy(() -> stopped.deactivate(identityId, () -> true))
+          .isInstanceOf(Asked.class);
 
       assertThat(asked)
           .singleElement()
