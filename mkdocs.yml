@@ -32,9 +32,12 @@ validation:
 exclude_docs: |
   /superpowers/
   /requirements.*
+  overrides/
 
 theme:
   name: material
+  # Link previews and page views: the shared template from jwcarman/.github, kept identical to it.
+  custom_dir: docs/overrides
   logo: assets/logo/who-mark.svg
   favicon: assets/logo/who-badge.svg
   palette:

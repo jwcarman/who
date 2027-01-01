@@ -1,0 +1,86 @@
+# Who
+
+> Who is an identity, sign-in and permissions library for Spring Boot 4 and Spring Security 7. It signs people in without passwords (emailed link or code, passkey, Google, GitHub or any OpenID Connect provider), accepts API keys and JWTs, and maps every credential to one identity whose permissions `@RequiresPermission` checks.
+
+Maven coordinates: `org.jwcarman.who` (import `who-bom`, then add `who-spring-boot-starter` and one
+module per sign-in method, without versions). Needs Java 25, Spring Boot 4.1 or later and
+PostgreSQL 14 or later. Pre-1.0: the API may still change, and the
+[changelog](https://github.com/jwcarman/who/blob/main/CHANGELOG.md) says what each version has. The
+rules an agent needs:
+
+- A module's jar turns it on: `who-email-link`, `who-passkey`, `who-oidc`, `who-apikey`, `who-jwt`,
+  `who-admin`. Most need settings and fail startup without them, with a message that names the
+  property. `who-email-link` also needs `who-email` and a sender, such as `who-email-smtp`.
+- Add `spring-boot-starter-liquibase`. Who creates and upgrades its own tables at startup, before
+  the application's changelog; don't copy its schema into your migrations.
+- PostgreSQL is the only supported database: H2 and MySQL don't work, in tests either.
+- With no `SecurityFilterChain` of your own, who's default chain mounts every sign-in method on the
+  classpath. Once you declare one, who's backs off: apply `WhoSecurity.all()` (or
+  `WhoSecurity.stateless()` for an API chain) with `http.with(...)`, and call
+  `authorizeHttpRequests` yourself, permitting `WhoPublicPaths.patterns()`.
+- Controllers take `@AuthenticationPrincipal WhoPrincipal`, a record of `identity()` and
+  `permissions()`. Check access with `@RequiresPermission("task.read")`, not roles: who adds no
+  `ROLE_` authorities.
+- Who creates no identity for an unknown caller. Create one with `WhoService.createIdentity()`, then
+  link a credential: `EmailCredentialService.register`, `InvitationService.invite` or an enrollment
+  token. Only a provider sign-in (`who-oidc`) can sign people up, when a `WhoSignUpPolicy` bean
+  allows it.
+- `ApiKeyService.create(identity, name, lifetime, scopes)` returns a `NewApiKey`. Its `key()` is
+  shown once, and the scopes must be permissions the identity holds.
+- Delete identities with `WhoService.deleteIdentity`, never with SQL.
+- Who answers errors under its base path (`/who`) itself, as Problem Details with a `Who-Error`
+  header. On your own endpoints it throws, and your `@RestControllerAdvice` answers.
+- Supply secrets such as `who.email-link.code-secret` from the environment.
+- Test with `who-test` (test scope): `WhoMockMvcBrowser` and `WhoTestSessions` sign an identity in
+  for `MockMvc`. The identity and credential must exist in the test's database.
+- Who has no passwords, SMS codes, WebFlux support or organizations, and is not an OAuth
+  authorization server.
+- Imports: `org.jwcarman.who.core.domain` (`WhoPrincipal`, `Identity`);
+  `org.jwcarman.who.core.service` (`WhoService`, `WhoSessions`); `org.jwcarman.who.core.event`
+  (`WhoEvent`, `SignInSucceeded`, `SignInFailed`); `org.jwcarman.who.core.signup`
+  (`WhoSignUpPolicy`); `org.jwcarman.who.core.email` (`WhoEmailSender`);
+  `org.jwcarman.who.spring.security` (`RequiresPermission`, `RequiresRecentSignIn`, `WhoSecurity`,
+  `WhoWebSecurity`, `WhoPublicPaths`); `org.jwcarman.who.rbac` (`RbacService`);
+  `org.jwcarman.who.apikey` (`ApiKeyService`, `NewApiKey`); `org.jwcarman.who.emaillink`
+  (`EmailCredentialService`, `InvitationService`); `org.jwcarman.who.enrollment`
+  (`WhoEnrollmentService`); `org.jwcarman.who.test` (`WhoMockMvcBrowser`, `WhoTestSessions`).
+
+## Start here
+
+- [Home](https://jwcarman.org/who/index.md): what who is and which module does what
+- [Getting Started](https://jwcarman.org/who/guides/getting-started/index.md): adding who to a project, the default chain, chains of your own, creating and deleting identities
+- [Configuration Reference](https://jwcarman.org/who/guides/configuration/index.md): the exact name and default of any who.* property, and every endpoint path
+- [Database Setup](https://jwcarman.org/who/guides/database/index.md): who migrating its tables with Liquibase, running its changelogs yourself, ordering a library's migrations after who's, transactions and locks
+
+## Signing in
+
+- [Email Links](https://jwcarman.org/who/guides/email-links/index.md): sign-in by emailed link or code, adding or changing an address, the Turnstile human check, rate limiting
+- [Email](https://jwcarman.org/who/guides/email/index.md): who's emails, the who-email and who-email-smtp modules, overriding templates, HTML, subjects, languages, a sender of your own
+- [Passkeys](https://jwcarman.org/who/guides/passkeys/index.md): passkey sign-in and registration, rp-id and origins, the "passkey added" email
+- [Social Login](https://jwcarman.org/who/guides/social-login/index.md): Google, GitHub or any OpenID Connect provider, who may sign up, linking accounts
+- [API Keys](https://jwcarman.org/who/guides/api-keys/index.md): issuing, rotating and revoking API keys, scopes, the key header
+- [JWT](https://jwcarman.org/who/guides/jwt/index.md): accepting JWTs from an authorization server
+- [Enrollment](https://jwcarman.org/who/guides/enrollment/index.md): linking a JWT or provider credential to an identity with enrollment tokens
+- [Sessions](https://jwcarman.org/who/guides/sessions/index.md): listing and ending sessions, sign-out, the last-sign-in cookie, purging old session records
+- [Your Account](https://jwcarman.org/who/guides/account/index.md): the caller's own account under /who/me (passkeys, email addresses, linked accounts, API keys), GET /who/sign-in, who may call each endpoint, the last-credential rule
+- [TypeScript Client](https://jwcarman.org/who/guides/client/index.md): the @jwcarman/who-client TypeScript client for browser pages
+
+## Permissions and security
+
+- [RBAC and Method Security](https://jwcarman.org/who/guides/rbac/index.md): roles, permissions, @RequiresPermission
+- [Admin](https://jwcarman.org/who/guides/admin/index.md): who-admin's endpoints for identities, roles and invitations, their permissions, InvitationService
+- [Security Model](https://jwcarman.org/who/guides/security-model/index.md): what each check protects against, recent sign-in and @RequiresRecentSignIn
+- [Errors](https://jwcarman.org/who/guides/errors/index.md): who's exceptions, the Who-Error codes, answering them in the app's format
+
+## Operating
+
+- [Testing](https://jwcarman.org/who/guides/testing/index.md): testing an app built on who with who-test
+- [Events](https://jwcarman.org/who/guides/events/index.md): reacting to sign-ins and other security events
+- [Observability](https://jwcarman.org/who/guides/observability/index.md): metrics, traces, the startup log lines, alerts
+- [Native Images](https://jwcarman.org/who/guides/native/index.md): GraalVM native images
+- [Upgrading](https://jwcarman.org/who/guides/upgrading/index.md): moving a project from one who version to another
+
+## Optional
+
+- [Agent Skill](https://jwcarman.org/who/agent-skill/index.md): installing who's Agent Skill in Claude Code, Codex, Cursor and other agents
+- [Every page in one file](https://jwcarman.org/who/llms-full.txt)
