@@ -462,6 +462,20 @@ class LinkedAccountsControllerTest {
     }
 
     @Test
+    void an_account_no_registration_signs_in_with_is_never_the_last() throws Exception {
+      UUID passkey = UUID.randomUUID();
+      links.link(passkey, alice.id());
+      FederatedCredential removed = account(alice, "https://removed.example.com", "only");
+      HttpSession session = browser(alice, passkey, NOW);
+
+      MockHttpServletResponse response = send("DELETE", PATH + removed.id(), session);
+
+      assertThat(response.getStatus()).isEqualTo(204);
+      assertThat(accounts.findById(removed.id())).isEmpty();
+      assertThat(links.findIdentityIdByCredentialId(removed.id())).isEmpty();
+    }
+
+    @Test
     void last_credential_is_conflict() throws Exception {
       FederatedCredential only = account(alice, ACME_ISSUER, "only");
       HttpSession session = browser(alice, only.id(), NOW);

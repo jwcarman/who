@@ -17,6 +17,7 @@ package org.jwcarman.who.oidc;
 
 import static org.assertj.core.api.Assertions.assertThat;
 
+import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
@@ -26,6 +27,7 @@ import org.junit.jupiter.api.DisplayNameGenerator;
 import org.junit.jupiter.api.Test;
 import org.jwcarman.who.spring.security.WhoPaths;
 import org.springframework.security.oauth2.client.registration.ClientRegistration;
+import org.springframework.security.oauth2.client.registration.ClientRegistrationRepository;
 import org.springframework.security.oauth2.client.registration.InMemoryClientRegistrationRepository;
 import org.springframework.security.oauth2.core.AuthorizationGrantType;
 
@@ -118,5 +120,38 @@ class CallbackRegistrationsTest {
 
   private static Optional<String> problem(String id, String redirectUri) {
     return CallbackRegistrations.problem(registration(id, redirectUri), PATHS);
+  }
+
+  @Test
+  void registrations_that_cannot_be_listed_are_still_found_but_list_none() {
+    ClientRegistrationRepository lookupOnly = id -> registration(id, "https://app.example.com/cb");
+    CallbackRegistrations unlisted =
+        new CallbackRegistrations(lookupOnly, SignInRegistrations.of(List.of(), Map.of()), PATHS);
+
+    assertThat(unlisted).isEmpty();
+    assertThat(unlisted.findByRegistrationId("any").getRegistrationId()).isEqualTo("any");
+  }
+
+  /** An application's repository that lists something other than registrations. */
+  private static final class ListsNames implements ClientRegistrationRepository, Iterable<String> {
+
+    @Override
+    public ClientRegistration findByRegistrationId(String registrationId) {
+      return null;
+    }
+
+    @Override
+    public Iterator<String> iterator() {
+      return List.of("springs").iterator();
+    }
+  }
+
+  @Test
+  void what_is_listed_but_is_not_a_registration_is_left_out() {
+    CallbackRegistrations names =
+        new CallbackRegistrations(
+            new ListsNames(), SignInRegistrations.of(List.of(), Map.of()), PATHS);
+
+    assertThat(names).isEmpty();
   }
 }
