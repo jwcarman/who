@@ -22,6 +22,13 @@
          http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
+    <parent>
+        <groupId>org.jwcarman</groupId>
+        <artifactId>oss-parent</artifactId>
+        <version>1.3.0</version>
+        <relativePath/>
+    </parent>
+
     <groupId>org.jwcarman.who</groupId>
     <artifactId>who-parent</artifactId>
     <version>0.27.0-SNAPSHOT</version>
@@ -31,8 +38,7 @@
     <description>Spring Boot identity, entitlements, and personalization framework</description>
 
     <properties>
-        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <java.version>25</java.version>
+        <java.release>25</java.release>
         <!-- A fixed timestamp for the entries in every jar, so rebuilding the same source gives
              byte-for-byte the same jars (https://maven.apache.org/guides/mini/guide-reproducible-builds.html).
              It is not a release date and never needs to change. -->
@@ -49,24 +55,8 @@
         <migratory.version>0.1.0</migratory.version>
         <webauthn4j.version>0.32.0.RELEASE</webauthn4j.version>
 
-        <!-- Plugin Versions -->
-        <compiler.plugin.version>3.16.0</compiler.plugin.version>
-        <cyclonedx.plugin.version>2.9.3</cyclonedx.plugin.version>
-        <dependency.plugin.version>3.11.0</dependency.plugin.version>
-        <enforcer.plugin.version>3.7.0</enforcer.plugin.version>
-        <failsafe.plugin.version>3.6.1</failsafe.plugin.version>
-        <gpg.plugin.version>3.2.8</gpg.plugin.version>
-        <jacoco.plugin.version>0.8.16</jacoco.plugin.version>
-        <javadoc.plugin.version>3.12.0</javadoc.plugin.version>
-        <sonar.plugin.version>5.8.0.7211</sonar.plugin.version>
-        <sonatype.plugin.version>0.12.0</sonatype.plugin.version>
-        <source.plugin.version>3.4.0</source.plugin.version>
-        <surefire.plugin.version>3.6.1</surefire.plugin.version>
-        <license.plugin.version>5.1.2</license.plugin.version>
-        <spotless.plugin.version>3.11.0</spotless.plugin.version>
+        <!-- Plugin versions oss-parent does not manage -->
         <google-java-format.version>1.35.0</google-java-format.version>
-        <!-- who-bom only; see its pom for why. -->
-        <flatten-maven-plugin.version>1.9.0</flatten-maven-plugin.version>
         <exec-maven-plugin.version>3.7.0</exec-maven-plugin.version>
 
         <!-- SonarCloud Configuration -->
@@ -74,43 +64,16 @@
         <sonar.host.url>https://sonarcloud.io</sonar.host.url>
         <sonar.projectKey>jwcarman_who</sonar.projectKey>
         <sonar.coverage.exclusions>who-examples/**</sonar.coverage.exclusions>
-        <!-- Every module reads the combined report: code tested from another module counts. -->
-        <sonar.coverage.jacoco.xmlReportPaths>${maven.multiModuleProjectDirectory}/who-coverage/target/site/jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
-
-        <!-- JaCoCo argLine (overridden by jacoco:prepare-agent when ci profile is active) -->
-        <jacocoArgLine></jacocoArgLine>
-
-        <!-- License Header Configuration -->
-        <license.owner>James Carman</license.owner>
 
         <!-- Node for who-client and the spa example: the current LTS, downloaded into target/ by
              the build, so no Node is needed on the machine. -Dwho.frontend.skip skips both, for
              building who offline. -->
         <node.version>v26.13.0</node.version>
         <frontend-maven-plugin.version>2.0.2</frontend-maven-plugin.version>
-        <!-- the examples copy who-client's dist/index.js into their static resources -->
-        <maven-resources-plugin.version>3.5.0</maven-resources-plugin.version>
         <who.frontend.skip>false</who.frontend.skip>
     </properties>
 
     <url>https://github.com/jwcarman/who</url>
-    <inceptionYear>2026</inceptionYear>
-
-    <developers>
-        <developer>
-            <id>jwcarman</id>
-            <name>James Carman</name>
-        </developer>
-    </developers>
-
-    <licenses>
-        <license>
-            <name>Apache 2</name>
-            <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
-            <distribution>repo</distribution>
-            <comments>A business-friendly OSS license</comments>
-        </license>
-    </licenses>
 
     <!-- Modules inherit these as they are: Maven would otherwise append each module's
          artifactId, giving URLs that do not exist. -->
@@ -162,6 +125,11 @@
                 <version>${jazzer.version}</version>
             </dependency>
             <dependency>
+                <groupId>com.code-intelligence</groupId>
+                <artifactId>jazzer-api</artifactId>
+                <version>${jazzer.version}</version>
+            </dependency>
+            <dependency>
                 <groupId>com.webauthn4j</groupId>
                 <artifactId>webauthn4j-core</artifactId>
                 <version>${webauthn4j.version}</version>
@@ -188,18 +156,49 @@
     <build>
         <pluginManagement>
             <plugins>
-                <!-- Version only. who-bom is the one module that binds it; see its pom for why. -->
+                <!-- PIT runs from the command line, with no profile (see CONTRIBUTING.md); the rest of its
+                     setup is oss-parent's. The test JVM gets the same agents as surefire's. -->
                 <plugin>
-                    <groupId>org.codehaus.mojo</groupId>
-                    <artifactId>flatten-maven-plugin</artifactId>
-                    <version>${flatten-maven-plugin.version}</version>
+                    <groupId>org.pitest</groupId>
+                    <artifactId>pitest-maven</artifactId>
+                    <configuration>
+                        <jvmArgs>
+                            <value>-javaagent:${org.mockito:mockito-core:jar}</value>
+                            <value>-javaagent:${net.bytebuddy:byte-buddy-agent:jar}</value>
+                            <value>-Xshare:off</value>
+                        </jvmArgs>
+                    </configuration>
+                </plugin>
+                <!-- oss-parent's ci profile checks the license headers; who adds its npm packages and comment
+                     styles. license:format writes missing ones. -->
+                <plugin>
+                    <groupId>com.mycila</groupId>
+                    <artifactId>license-maven-plugin</artifactId>
+                    <configuration>
+                        <licenseSets>
+                            <licenseSet>
+                                <excludes combine.children="append">
+                                    <!-- the single-page app example's npm packages and build -->
+                                    <exclude>**/node_modules/**</exclude>
+                                    <!-- who-client's build output, and its ignore file (no comment syntax) -->
+                                    <exclude>**/dist/**</exclude>
+                                    <exclude>**/.prettierignore</exclude>
+                                </excludes>
+                            </licenseSet>
+                        </licenseSets>
+                        <mapping>
+                            <ts>SLASHSTAR_STYLE</ts>
+                            <tsx>SLASHSTAR_STYLE</tsx>
+                            <mjs>SLASHSTAR_STYLE</mjs>
+                        </mapping>
+                    </configuration>
                 </plugin>
             </plugins>
         </pluginManagement>
         <plugins>
             <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-enforcer-plugin</artifactId>
-                <version>${enforcer.plugin.version}</version>
                 <executions>
                     <execution>
                         <id>enforce-versions</id>
@@ -212,65 +211,59 @@
                                     <version>${required.maven.version}</version>
                                 </requireMavenVersion>
                                 <requireJavaVersion>
-                                    <version>${java.version}</version>
+                                    <version>${java.release}</version>
                                 </requireJavaVersion>
                             </rules>
                         </configuration>
                     </execution>
                 </executions>
             </plugin>
-            <plugin>
-                <artifactId>maven-compiler-plugin</artifactId>
-                <version>${compiler.plugin.version}</version>
-                <configuration>
-                    <source>${java.version}</source>
-                    <target>${java.version}</target>
-                    <!-- every javac warning, printed in full (not as a one-line "uses unchecked" note) -->
-                    <showWarnings>true</showWarnings>
-                    <compilerArgs>
-                        <arg>-Xlint:all</arg>
-                    </compilerArgs>
-                </configuration>
-            </plugin>
+            <!-- Names each dependency's jar in a property, for the -javaagent paths below and in PIT. -->
             <plugin>
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-dependency-plugin</artifactId>
-                <version>${dependency.plugin.version}</version>
                 <executions>
                     <execution>
                         <goals>
                             <goal>properties</goal>
                         </goals>
                     </execution>
+                    <!-- Adds to oss-parent's check of unused and undeclared dependencies (ci profile). -->
+                    <execution>
+                        <id>analyze-dependencies</id>
+                        <configuration>
+                            <ignoredUnusedDeclaredDependencies combine.children="append">
+                                <!-- A starter holds no classes to use: it is declared for what it brings. -->
+                                <ignoredUnusedDeclaredDependency>org.springframework.boot:spring-boot-starter*</ignoredUnusedDeclaredDependency>
+                                <!-- The JDBC driver the tests load by URL. -->
+                                <ignoredUnusedDeclaredDependency>org.postgresql:postgresql</ignoredUnusedDeclaredDependency>
+                            </ignoredUnusedDeclaredDependencies>
+                            <!-- Tests capture log output with Logback, which the Boot starters bring at compile
+                                 scope; declaring it with test scope would take it from the application. -->
+                            <ignoredUsedUndeclaredDependencies combine.children="append">
+                                <ignoredUsedUndeclaredDependency>ch.qos.logback:logback-*</ignoredUsedUndeclaredDependency>
+                            </ignoredUsedUndeclaredDependencies>
+                            <ignoredNonTestScopedDependencies combine.children="append">
+                                <ignoredNonTestScopedDependency>ch.qos.logback:logback-*</ignoredNonTestScopedDependency>
+                            </ignoredNonTestScopedDependencies>
+                        </configuration>
+                    </execution>
                 </executions>
             </plugin>
             <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-surefire-plugin</artifactId>
-                <version>${surefire.plugin.version}</version>
                 <configuration>
                     <argLine>@{jacocoArgLine} -javaagent:"${org.mockito:mockito-core:jar}" -javaagent:"${net.bytebuddy:byte-buddy-agent:jar}" -Xshare:off</argLine>
                 </configuration>
             </plugin>
             <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-failsafe-plugin</artifactId>
-                <version>${failsafe.plugin.version}</version>
-                <executions>
-                    <execution>
-                        <goals>
-                            <goal>integration-test</goal>
-                            <goal>verify</goal>
-                        </goals>
-                    </execution>
-                </executions>
                 <configuration>
                     <forkedProcessExitTimeoutInSeconds>30</forkedProcessExitTimeoutInSeconds>
                     <argLine>@{jacocoArgLine} -javaagent:"${org.mockito:mockito-core:jar}" -javaagent:"${net.bytebuddy:byte-buddy-agent:jar}" -Xshare:off</argLine>
                 </configuration>
-            </plugin>
-            <plugin>
-                <groupId>org.sonarsource.scanner.maven</groupId>
-                <artifactId>sonar-maven-plugin</artifactId>
-                <version>${sonar.plugin.version}</version>
             </plugin>
             <!-- Copies who's guides and changelog into the agent skill (plugins/who/skills/who/references),
                  so a build from the root refreshes them; CI fails when a commit's copies are stale. -->
@@ -297,10 +290,11 @@
                     </execution>
                 </executions>
             </plugin>
+            <!-- oss-parent runs spotless:check in validate; who also pins google-java-format and
+                 checks unused imports and import order. -->
             <plugin>
                 <groupId>com.diffplug.spotless</groupId>
                 <artifactId>spotless-maven-plugin</artifactId>
-                <version>${spotless.plugin.version}</version>
                 <configuration>
                     <java>
                         <googleJavaFormat>
@@ -313,14 +307,6 @@
                         </importOrder>
                     </java>
                 </configuration>
-                <executions>
-                    <execution>
-                        <phase>validate</phase>
-                        <goals>
-                            <goal>check</goal>
-                        </goals>
-                    </execution>
-                </executions>
             </plugin>
         </plugins>
     </build>
@@ -336,253 +322,35 @@
                 <module>who-native-tests</module>
             </modules>
         </profile>
+        <!-- Adds to oss-parent's ci profile (coverage, dependency hygiene, license headers). -->
         <profile>
             <id>ci</id>
-            <!-- Reads every library module's coverage; its dependencies order it after them. -->
-            <modules>
-                <module>who-coverage</module>
-            </modules>
             <build>
                 <plugins>
                     <plugin>
-                        <groupId>org.jacoco</groupId>
-                        <artifactId>jacoco-maven-plugin</artifactId>
-                        <version>${jacoco.plugin.version}</version>
-                        <configuration>
-                            <!-- This writes the JaCoCo agent args into the property -->
-                            <propertyName>jacocoArgLine</propertyName>
-                        </configuration>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-enforcer-plugin</artifactId>
                         <executions>
                             <execution>
-                                <id>prepare-agent</id>
-                                <goals>
-                                    <goal>prepare-agent</goal>
-                                </goals>
-                            </execution>
-                            <execution>
-                                <id>report</id>
-                                <goals>
-                                    <goal>report</goal>
-                                </goals>
+                                <id>enforce-dependency-hygiene</id>
                                 <configuration>
-                                    <formats>
-                                        <format>XML</format>
-                                    </formats>
+                                    <rules>
+                                        <requireUpperBoundDeps>
+                                            <excludes>
+                                                <!-- Versions Spring Boot's BOM decides, as it does in an application, though a
+                                                     dependency asks for a newer one. who is built and tested with Boot's.
+                                                     webauthn4j asks for Jackson 3.2: remove both when Boot manages it. -->
+                                                <exclude>tools.jackson.core:jackson-databind</exclude>
+                                                <exclude>tools.jackson.dataformat:jackson-dataformat-cbor</exclude>
+                                                <!-- migratory asks for Boot 4.1.3: remove both once who is on it. -->
+                                                <exclude>org.springframework.boot:spring-boot-autoconfigure</exclude>
+                                                <exclude>org.springframework.boot:spring-boot-jdbc</exclude>
+                                                <!-- Spring Session asks for 1.4: remove when Boot manages it. -->
+                                                <exclude>commons-logging:commons-logging</exclude>
+                                            </excludes>
+                                        </requireUpperBoundDeps>
+                                    </rules>
                                 </configuration>
-                            </execution>
-                        </executions>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-        <profile>
-            <id>release</id>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>org.sonatype.central</groupId>
-                        <artifactId>central-publishing-maven-plugin</artifactId>
-                        <version>${sonatype.plugin.version}</version>
-                        <extensions>true</extensions>
-                        <configuration>
-                            <publishingServerId>central</publishingServerId>
-                            <autoPublish>true</autoPublish>
-                        </configuration>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-source-plugin</artifactId>
-                        <version>${source.plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>attach-sources</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>jar-no-fork</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-javadoc-plugin</artifactId>
-                        <version>${javadoc.plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>attach-javadocs</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>jar</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                    <!-- A CycloneDX SBOM per module (-cyclonedx.json and .xml), attached so it is signed
-                         and published to Maven Central beside the jar. -->
-                    <plugin>
-                        <groupId>org.cyclonedx</groupId>
-                        <artifactId>cyclonedx-maven-plugin</artifactId>
-                        <version>${cyclonedx.plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>make-sbom</id>
-                                <phase>package</phase>
-                                <goals>
-                                    <goal>makeBom</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                        <configuration>
-                            <projectType>library</projectType>
-                            <outputFormat>all</outputFormat>
-                            <includeTestScope>false</includeTestScope>
-                            <!-- the published name, so the release workflow can attest the file it uploads -->
-                            <outputName>${project.artifactId}-${project.version}-cyclonedx</outputName>
-                        </configuration>
-                    </plugin>
-                    <plugin>
-                        <groupId>org.apache.maven.plugins</groupId>
-                        <artifactId>maven-gpg-plugin</artifactId>
-                        <version>${gpg.plugin.version}</version>
-                        <executions>
-                            <execution>
-                                <id>sign-artifacts</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>sign</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                        <configuration>
-                            <gpgArguments>
-                                <arg>--pinentry-mode</arg>
-                                <arg>loopback</arg>
-                            </gpgArguments>
-                        </configuration>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-        <profile>
-            <id>license</id>
-            <activation>
-                <activeByDefault>false</activeByDefault>
-            </activation>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>com.mycila</groupId>
-                        <artifactId>license-maven-plugin</artifactId>
-                        <version>${license.plugin.version}</version>
-                        <configuration>
-                            <properties>
-                                <owner>${license.owner}</owner>
-                            </properties>
-                            <licenseSets>
-                                <licenseSet>
-                                    <inlineHeader><![CDATA[Copyright © ${year} ${owner}
-
-Licensed under the Apache License, Version 2.0 (the "License");
-you may not use this file except in compliance with the License.
-You may obtain a copy of the License at
-
-    http://www.apache.org/licenses/LICENSE-2.0
-
-Unless required by applicable law or agreed to in writing, software
-distributed under the License is distributed on an "AS IS" BASIS,
-WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
-See the License for the specific language governing permissions and
-limitations under the License.]]></inlineHeader>
-                                    <excludes>
-                                        <exclude>**/README</exclude>
-                                        <exclude>**/README.md</exclude>
-                                        <!-- **/ also reaches modules the root build walks into but does not
-                                             list, such as who-native-tests outside its profile -->
-                                        <exclude>**/src/test/resources/**</exclude>
-                                        <exclude>**/src/main/resources/**</exclude>
-                                        <exclude>LICENSE</exclude>
-                                        <exclude>.github/**</exclude>
-                                        <exclude>**/*.txt</exclude>
-                                        <exclude>**/*.sh</exclude>
-                                        <exclude>**/*.md</exclude>
-                                        <exclude>specs/**</exclude>
-                                        <exclude>docs/**</exclude>
-                                        <!-- Local, git-ignored directories: the plugin walks the filesystem,
-                                             not the index, so it would scan them anyway. -->
-                                        <exclude>.superpowers/**</exclude>
-                                        <exclude>.worktrees/**</exclude>
-                                        <exclude>.claude/**</exclude>
-                                        <!-- the MkDocs build output -->
-                                        <exclude>site/**</exclude>
-                                        <!-- the single-page app example's npm packages and build -->
-                                        <exclude>**/node_modules/**</exclude>
-                                        <!-- who-client's build output, and its ignore file (no comment syntax) -->
-                                        <exclude>**/dist/**</exclude>
-                                        <exclude>**/.prettierignore</exclude>
-                                    </excludes>
-                                </licenseSet>
-                            </licenseSets>
-                            <mapping>
-                                <ts>SLASHSTAR_STYLE</ts>
-                                <tsx>SLASHSTAR_STYLE</tsx>
-                                <mjs>SLASHSTAR_STYLE</mjs>
-                            </mapping>
-                        </configuration>
-                        <executions>
-                            <execution>
-                                <goals>
-                                    <goal>check</goal>
-                                </goals>
-                            </execution>
-                        </executions>
-                    </plugin>
-                </plugins>
-            </build>
-        </profile>
-        <!-- Mutation testing, opt-in: ./mvnw -Ppit verify -pl <module> -am
-             Reports land in <module>/target/pit-reports/index.html. -->
-        <profile>
-            <id>pit</id>
-            <build>
-                <plugins>
-                    <plugin>
-                        <groupId>org.pitest</groupId>
-                        <artifactId>pitest-maven</artifactId>
-                        <version>1.30.2</version>
-                        <dependencies>
-                            <dependency>
-                                <groupId>org.pitest</groupId>
-                                <artifactId>pitest-junit5-plugin</artifactId>
-                                <version>1.2.3</version>
-                            </dependency>
-                        </dependencies>
-                        <configuration>
-                            <targetClasses>
-                                <param>org.jwcarman.who.*</param>
-                            </targetClasses>
-                            <targetTests>
-                                <param>org.jwcarman.who.*</param>
-                            </targetTests>
-                            <jvmArgs>
-                                <value>-javaagent:${org.mockito:mockito-core:jar}</value>
-                                <value>-javaagent:${net.bytebuddy:byte-buddy-agent:jar}</value>
-                                <value>-Xshare:off</value>
-                            </jvmArgs>
-                            <threads>2</threads>
-                            <failWhenNoMutations>false</failWhenNoMutations>
-                            <timestampedReports>false</timestampedReports>
-                            <outputFormats>
-                                <param>HTML</param>
-                                <param>XML</param>
-                            </outputFormats>
-                        </configuration>
-                        <executions>
-                            <execution>
-                                <id>pit</id>
-                                <phase>verify</phase>
-                                <goals>
-                                    <goal>mutationCoverage</goal>
-                                </goals>
                             </execution>
                         </executions>
                     </plugin>

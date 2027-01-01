@@ -36,7 +36,9 @@
 
     <properties>
         <!-- An npm package, never a Maven artifact: nothing goes to Maven Central. -->
+        <skipPublishing>true</skipPublishing>
         <maven.deploy.skip>true</maven.deploy.skip>
+        <cyclonedx.skip>true</cyclonedx.skip>
         <!-- -DskipTests skips the client's tests too -->
         <skipTests>false</skipTests>
     </properties>

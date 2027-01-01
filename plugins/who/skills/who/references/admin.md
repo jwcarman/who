@@ -246,7 +246,7 @@ else `500` (see [Errors](errors.md)), even a `DuplicateKeyException` from your o
 never reported as `email-address-taken`. A listener that refuses an invitation can say why:
 
 ```java
-@ResponseStatus(HttpStatus.UNPROCESSABLE_ENTITY)
+@ResponseStatus(HttpStatus.UNPROCESSABLE_CONTENT)
 class SeatLimitReachedException extends RuntimeException {}
 
 @EventListener

@@ -320,7 +320,7 @@ class InvitationsControllerTest {
   }
 
   /** What an application's {@code IdentityInvited} listener might throw to refuse an invitation. */
-  @ResponseStatus(HttpStatus.UNPROCESSABLE_ENTITY)
+  @ResponseStatus(HttpStatus.UNPROCESSABLE_CONTENT)
   static final class Unprocessable extends RuntimeException {
 
     @Serial private static final long serialVersionUID = 1L;

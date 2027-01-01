@@ -124,7 +124,7 @@ class InvitationServiceTest {
   static final AtomicReference<RuntimeException> LISTENER_FAILURE = new AtomicReference<>();
 
   /** What an application's listener might throw to refuse an invitation, with its own status. */
-  @ResponseStatus(HttpStatus.UNPROCESSABLE_ENTITY)
+  @ResponseStatus(HttpStatus.UNPROCESSABLE_CONTENT)
   static final class Unprocessable extends RuntimeException {
 
     @Serial private static final long serialVersionUID = 1L;

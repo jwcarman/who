@@ -137,7 +137,7 @@ class AnswersIgnoreApplicationJacksonTest {
   @RestControllerAdvice
   static class CatchAllAdvice {
     @ExceptionHandler(Exception.class)
-    @ResponseStatus(HttpStatus.I_AM_A_TEAPOT)
+    @ResponseStatus(HttpStatus.BAD_GATEWAY)
     Map<String, String> anything(Exception e) {
       return Map.of("app", e.getClass().getSimpleName());
     }
@@ -407,7 +407,7 @@ class AnswersIgnoreApplicationJacksonTest {
         throws Exception {
       MvcResult result = browser.perform(get("/app/orders/1")).andReturn();
 
-      assertThat(result.getResponse().getStatus()).isEqualTo(418);
+      assertThat(result.getResponse().getStatus()).isEqualTo(502);
       assertThat(body(result).get("app").asString()).isEqualTo("SessionNotFoundException");
       assertThat(result.getResponse().getHeader("Who-Error")).isEqualTo("session-not-found");
     }
