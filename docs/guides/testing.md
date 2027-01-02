@@ -45,6 +45,51 @@ Who stores ids only and checks them against the database on every request, as in
 
 For a test without a database, `InMemorySessionRecordRepository.whoSessions(clock, events)` builds a `WhoSessions` over an in-memory store.
 
+## Testing `@RequiresPermission`
+
+A test session carries ids only, and every request re-resolves the principal from the database,
+permissions included. Grant them as production does: create a role, add its permission strings,
+and assign it to the identity. The signed-in session then holds those permissions on each request,
+so a controller guarded by [`@RequiresPermission`](rbac.md#method-security) sees them:
+
+```java
+@Autowired RbacService rbacService;
+
+Identity identity = whoService.createIdentity();
+EmailCredential credential = emailCredentialService.register(identity, "ada@example.com");
+Role editor = rbacService.createRole("editor");
+rbacService.addPermissionToRole(editor, "task.read");
+rbacService.assignRoleToIdentity(identity, editor);
+
+// allowed: the identity's roles grant task.read
+mockMvc.perform(get("/tasks")
+                .session(WhoTestSessions.signedIn(whoSessions, identity.id(), credential.id())))
+        .andExpect(status().isOk());
+
+// denied: the identity holds no task.write permission
+WhoMockMvcBrowser browser = new WhoMockMvcBrowser(mockMvc)
+        .signedInAs(identity.id(), credential.id());
+browser.perform(post("/tasks")
+                .contentType(MediaType.APPLICATION_JSON)
+                .content("{\"text\":\"hello\"}"))
+        .andExpect(status().isForbidden());
+```
+
+Permissions are read from the identity's roles on every request, so a test that changes them takes
+effect at once, with no new session. An identity holding no roles holds no permissions, and every
+guarded request answers `403`. The `403` is who's `AccessDeniedException` under the app's error
+handler; see [Errors](errors.md).
+
+A `WhoPrincipal`'s permission strings are the ones you granted through `RbacService`, the union of
+the identity's roles. To assert on them, read `GET /who/me`, which reports them for the request:
+
+```java
+mockMvc.perform(get("/who/me")
+                .session(WhoTestSessions.signedIn(whoSessions, identity.id(), credential.id())))
+        .andExpect(status().isOk())
+        .andExpect(jsonPath("$.permissions").value(hasItem("task.read")));
+```
+
 ## A browser for MockMvc
 
 A bare `MockMvc` forgets the session and cookies between requests. `WhoMockMvcBrowser` wraps a `MockMvc` and remembers them:
