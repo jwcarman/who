@@ -39,6 +39,8 @@ All notable changes to this project are documented here. The format follows
 - The `url` and `scm` of every published pom point at the repository. Modules inherited them with
   the module name appended, which gave links that didn't exist.
 - The published `who-bom` no longer carries who-parent's properties.
+- `POST /who/me/email-addresses` answers `404` when `replaces` is not a string, as the guides say. It
+  was ignored, so a change added the new address and kept the old one. `null` still means absent.
 
 ## [0.26.0] - 2026-11-20
 

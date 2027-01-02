@@ -44,6 +44,8 @@ import org.junit.jupiter.api.DisplayNameGeneration;
 import org.junit.jupiter.api.DisplayNameGenerator;
 import org.junit.jupiter.api.Nested;
 import org.junit.jupiter.api.Test;
+import org.junit.jupiter.params.ParameterizedTest;
+import org.junit.jupiter.params.provider.ValueSource;
 import org.jwcarman.who.core.domain.Identity;
 import org.jwcarman.who.core.domain.WhoPrincipal;
 import org.jwcarman.who.core.email.WhoEmail;
@@ -519,6 +521,25 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
       assertThat(sent).isEmpty();
     }
 
+    @ParameterizedTest
+    @ValueSource(strings = {"42", "true", "{}", "[]", "[\"id\"]", "\"\""})
+    void replacing_something_that_is_not_an_id_is_not_found(String replaces) throws Exception {
+      MockHttpServletResponse response = send("POST", ADDRESSES, replacingJson(replaces), session);
+
+      assertThat(response.getStatus()).isEqualTo(404);
+      assertThat(response.getContentAsString()).isEqualTo(NOT_FOUND);
+      assertThat(sent).isEmpty();
+    }
+
+    @Test
+    void replacing_null_asks_to_add_the_address() throws Exception {
+      MockHttpServletResponse response = send("POST", ADDRESSES, replacingJson("null"), session);
+
+      assertThat(response.getStatus()).isEqualTo(202);
+      assertThat(confirmation().address()).isEqualTo("new@example.com");
+      assertThat(confirmation().change()).isFalse();
+    }
+
     @Test
     void answers_before_the_address_is_looked_up_and_keeps_the_requests_language()
         throws Exception {
@@ -575,7 +596,11 @@ class EmailAddressesControllerTest extends AbstractEmailLinkTest {
     }
 
     private String replacing(String id) {
-      return "{\"address\":\"new@example.com\",\"replaces\":\"" + id + "\"}";
+      return replacingJson("\"" + id + "\"");
+    }
+
+    private String replacingJson(String replaces) {
+      return "{\"address\":\"new@example.com\",\"replaces\":" + replaces + "}";
     }
   }
 

@@ -46,6 +46,7 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestController;
 
+import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
 
 /**
@@ -141,15 +142,16 @@ public class EmailAddressesController {
   @ResponseStatus(HttpStatus.ACCEPTED)
   public void request(HttpServletRequest request) {
     Identity identity = recentBrowser(request, "add or change");
-    Map<String, String> body = JsonBodies.readStrings(jsonMapper, request, ADDRESS, REPLACES);
+    JsonNode body = JsonBodies.readObject(jsonMapper, request);
     UUID replaces = null;
-    if (body.containsKey(REPLACES)) {
+    // null counts as absent; any other value must name an address, or a change would be an add
+    if (body.hasNonNull(REPLACES)) {
       replaces =
-          parse(body.get(REPLACES))
+          parse(string(body, REPLACES))
               .filter(id -> changes.ownsAddress(identity.id(), id))
               .orElseThrow(EmailCredentialNotFoundException::new);
     }
-    String address = body.get(ADDRESS);
+    String address = string(body, ADDRESS);
     UUID replacing = replaces;
     executor.execute(
         RequestLocales.carrying(request, () -> changes.request(identity.id(), address, replacing)));
@@ -218,6 +220,12 @@ public class EmailAddressesController {
       throw new ReauthenticationRequiredException();
     }
     return session.token().getPrincipal().identity();
+  }
+
+  /** The field's value, or {@code null} if it is missing or not a string. */
+  private static String string(JsonNode body, String field) {
+    JsonNode value = body.get(field);
+    return value != null && value.isString() ? value.asString() : null;
   }
 
   private static Optional<UUID> parse(String id) {
