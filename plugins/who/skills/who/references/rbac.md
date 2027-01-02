@@ -78,12 +78,24 @@ of yours its permissions, `WhoAdminPermissions.IDENTITIES_READ` and `IDENTITIES_
 Method security is on by default, so `@RequiresPermission` is enforced with no extra setup. Set `who.method-security.enabled=false` to turn it off. If your application has its own `@EnableMethodSecurity`, Who respects it. Use `@RequiresPermission` from `who-spring-security` to authorize methods:
 
 ```java
+import org.jwcarman.who.core.domain.WhoPrincipal;
+import org.jwcarman.who.spring.security.RequiresPermission;
+
 @GetMapping("/tasks")
 @RequiresPermission("task.read")
 public List<Task> getTasks(@AuthenticationPrincipal WhoPrincipal principal) {
     return taskService.findAll(principal.identity().id());
 }
 ```
+
+| Type | Module | Package |
+|---|---|---|
+| `WhoPrincipal` | who-core | `org.jwcarman.who.core.domain` |
+| `RequiresPermission` | who-spring-security | `org.jwcarman.who.spring.security` |
+| `WhoSecurity` | who-spring-security | `org.jwcarman.who.spring.security` |
+| `RbacService` | who-rbac | `org.jwcarman.who.rbac` |
+
+`WhoPrincipal.identity()` is the signed-in `Identity`, and `WhoPrincipal.permissions()` its permission strings.
 
 ## A typed permission vocabulary
 
