@@ -1,0 +1,449 @@
+classPath:
+- {name: org.jwcarman.who.jwt.JwtEventsTest, hash: 1292462471, hierarchicalHash: 4d096987}
+- {name: org.jwcarman.who.jwt.JwtEventsTest$Signing_in, hash: 1847921635, hierarchicalHash: bb2e756a}
+- {name: org.jwcarman.who.jwt.JwtLoginMethod, hash: 4169140287, hierarchicalHash: f880083f}
+- {name: org.jwcarman.who.jwt.JwtLoginMethod$UnlessSignedIn, hash: 1000628863, hierarchicalHash: 134246abe}
+- {name: org.jwcarman.who.jwt.JwtLoginMethodTest, hash: 4133046575, hierarchicalHash: f659492f}
+- {name: org.jwcarman.who.jwt.JwtLoginMethodTest$Beside_a_session, hash: 1054272250,
+  hierarchicalHash: '135303429'}
+- {name: org.jwcarman.who.jwt.JwtLoginMethodTest$FixedDecoderChain, hash: 2659589604,
+  hierarchicalHash: 194df6713}
+- {name: org.jwcarman.who.jwt.WhoJwtAuthenticationConverter, hash: 4108697638, hierarchicalHash: f4e5c026}
+- {name: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest, hash: 2003127472, hierarchicalHash: 77654cb0}
+- {name: org.jwcarman.who.jwt.WhoJwtChainTest, hash: 2748770484, hierarchicalHash: a3d6e8b4}
+files:
+- name: JwtLoginMethod.java
+  classes:
+  - name: org.jwcarman.who.jwt.JwtLoginMethod
+    mutants:
+    - line: 71
+      method: fixed
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/JwtDecoder;)Ljava/util/function/Supplier;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:the_challenge_is_bearer()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 71
+      method: lambda$fixed$0
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/JwtDecoder;)Lorg/springframework/security/oauth2/jwt/JwtDecoder;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:a_method_given_a_decoder_verifies_tokens_with_it()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 97
+      method: carriesCredential
+      methodDesc: ()Lorg/springframework/security/web/util/matcher/RequestMatcher;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:no_authorization_carries_none()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 97
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:a_bearer_token_carries_a_credential(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 97
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:no_authorization_carries_none()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 97
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:a_bearer_token_carries_a_credential(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 97
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[nested-class:Beside_a_session]/[method:a_request_already_signed_in_presents_its_token_but_is_not_carried_by_it()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 97
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:no_authorization_carries_none()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 107
+      method: presentsCredential
+      methodDesc: ()Lorg/springframework/security/web/util/matcher/RequestMatcher;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[nested-class:Beside_a_session]/[method:a_request_already_signed_in_presents_its_token_but_is_not_carried_by_it()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 122
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:a_bearer_token_carries_a_credential(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 122
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:no_authorization_carries_none()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 123
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:a_bearer_token_carries_a_credential(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 123
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:an_empty_or_other_authorization_carries_none(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 124
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [28]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 124
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:a_bearer_token_carries_a_credential(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 125
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:a_bearer_token_carries_a_credential(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 125
+      method: hasBearerToken
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[test-template:an_empty_or_other_authorization_carries_none(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 131
+      method: challenge
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:the_challenge_is_bearer()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 136
+      method: name
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:is_named_jwt()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+  - name: org.jwcarman.who.jwt.JwtLoginMethod$UnlessSignedIn
+    mutants:
+    - line: 116
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:a_method_given_a_decoder_verifies_tokens_with_it()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 116
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:a_method_given_a_decoder_verifies_tokens_with_it()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+    - line: 116
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtLoginMethodTest]/[method:a_method_given_a_decoder_verifies_tokens_with_it()]
+      killingTestClass: org.jwcarman.who.jwt.JwtLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtLoginMethodTest]
+- name: WhoJwtAuthenticationConverter.java
+  classes:
+  - name: org.jwcarman.who.jwt.WhoJwtAuthenticationConverter
+    mutants:
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenCredentialNotFound()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest,
+        org.jwcarman.who.jwt.WhoJwtChainTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:missingIssuerIsBadCredentials()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest,
+        org.jwcarman.who.jwt.WhoJwtChainTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenCredentialNotFound()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:blankIssuerIsBadCredentials()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenCredentialNotFound()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:missingSubjectIsBadCredentials()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:blankSubjectIsUnauthorized()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 127
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenCredentialNotFound()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 138
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenCredentialNotFound()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 138
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenWhoServiceReturnsEmpty()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 142
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [98]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenWhoServiceReturnsEmpty()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 142
+      method: convert
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/springframework/security/authentication/AbstractAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [188]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:getCredentialsReturnsNull()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 164
+      method: succeeded
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Ljava/util/UUID;Lorg/springframework/security/oauth2/jwt/Jwt;)Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:getCredentialsReturnsNull()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 165
+      method: lambda$succeeded$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:a_numeric_auth_time_is_read_as_seconds()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 166
+      method: lambda$succeeded$1
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Ljava/util/UUID;)Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:returnsAuthenticationTokenForValidCredential()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 183
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:returnsAuthenticationTokenForValidCredential()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 183
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:a_numeric_auth_time_is_read_as_seconds()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 187
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:an_auth_time_in_milliseconds_is_no_factor()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 187
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:a_numeric_auth_time_is_read_as_seconds()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 192
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [63]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:an_auth_time_in_the_future_is_now()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 192
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [63]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:a_numeric_auth_time_is_read_as_seconds()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 192
+      method: authTime
+      methodDesc: (Lorg/springframework/security/oauth2/jwt/Jwt;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [72]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:a_numeric_auth_time_is_read_as_seconds()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 197
+      method: unknown
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:throwsBadCredentialsWhenCredentialNotFound()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]
+    - line: 222
+      method: failed
+      methodDesc: (Lorg/jwcarman/who/core/event/SignInFailureReason;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.JwtEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.JwtEventsTest]/[nested-class:Signing_in]/[method:missing_sub_publishes_missing_claims()]
+      killingTestClass: org.jwcarman.who.jwt.JwtEventsTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest,
+        org.jwcarman.who.jwt.WhoJwtChainTest]
+    - line: 225
+      method: failed
+      methodDesc: (Lorg/jwcarman/who/core/event/SignInFailureReason;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [58]
+      status: KILLED
+      killingTest: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest]/[method:missingSubjectIsBadCredentials()]
+      killingTestClass: org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest
+      coveringTestClasses: [org.jwcarman.who.jwt.JwtEventsTest, org.jwcarman.who.jwt.WhoJwtAuthenticationConverterTest,
+        org.jwcarman.who.jwt.WhoJwtChainTest]

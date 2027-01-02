@@ -1,0 +1,1499 @@
+classPath:
+- {name: org.jwcarman.who.test.InMemorySessionRecordRepository, hash: 1084756815, hierarchicalHash: 40a8134f}
+- {name: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest, hash: 172732621,
+  hierarchicalHash: a4bb0cd}
+- {name: org.jwcarman.who.test.SpringSessionSignIn, hash: 4224576827, hierarchicalHash: fbcded3b}
+- {name: org.jwcarman.who.test.SpringSessionSignInTest, hash: 3243230326, hierarchicalHash: c14fc476}
+- {name: org.jwcarman.who.test.SpringSessionSignInTest$SilentCookieSerializer, hash: 3879035589,
+  hierarchicalHash: 1a885273b}
+- {name: org.jwcarman.who.test.StubOidcProvider, hash: 3735690549, hierarchicalHash: deaa1d35}
+- {name: org.jwcarman.who.test.StubOidcProviderTest, hash: 3127878101, hierarchicalHash: ba6fa1d5}
+- {name: org.jwcarman.who.test.StubOidcProviderTest$GitHub, hash: 99473556, hierarchicalHash: c05d7a69}
+- {name: org.jwcarman.who.test.StubOidcProviderTest$Oidc, hash: 3288789458, hierarchicalHash: 17e7693a7}
+- {name: org.jwcarman.who.test.WhoMockMvcBrowser, hash: 3346812911, hierarchicalHash: c77c4fef}
+- {name: org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest, hash: 1340128670,
+  hierarchicalHash: 4fe0bd9e}
+- {name: org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest$TestApp, hash: 2041674271,
+  hierarchicalHash: c99237bd}
+- {name: org.jwcarman.who.test.WhoTestSessions, hash: 4132795689, hierarchicalHash: f6557529}
+- {name: org.jwcarman.who.test.WhoTestSupportTest, hash: 810704256, hierarchicalHash: 30525d80}
+- {name: org.jwcarman.who.test.WhoTestSupportTest$CrumbController, hash: 1754590512,
+  hierarchicalHash: 98e74ab0}
+- {name: org.jwcarman.who.test.WhoTestSupportTest$TestApp, hash: 1382367526, hierarchicalHash: 82b79ea6}
+files:
+- name: InMemorySessionRecordRepository.java
+  classes:
+  - name: org.jwcarman.who.test.InMemorySessionRecordRepository
+    mutants:
+    - line: 52
+      method: whoSessions
+      methodDesc: (Ljava/time/Clock;Lorg/jwcarman/who/core/event/WhoEventPublisher;)Lorg/jwcarman/who/core/service/WhoSessions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [23]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 69
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:ends_a_row_once()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest,
+        org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest, org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 74
+      method: findLiveByIdentity
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 75
+      method: lambda$findLiveByIdentity$0
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 75
+      method: lambda$findLiveByIdentity$0
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 76
+      method: lambda$findLiveByIdentity$1
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 76
+      method: lambda$findLiveByIdentity$1
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 76
+      method: lambda$findLiveByIdentity$1
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 76
+      method: lambda$findLiveByIdentity$1
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 76
+      method: lambda$findLiveByIdentity$1
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:lists_live_rows_of_one_identity_newest_first()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 84
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 84
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 84
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 84
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 84
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 84
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 85
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 88
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:touches_only_a_live_row_not_seen_since()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 94
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:ends_a_row_once()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 94
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:ends_a_row_once()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 95
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:ends_a_row_once()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 98
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:ends_a_row_once()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 105
+      method: lambda$deleteDead$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 105
+      method: lambda$deleteDead$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 105
+      method: lambda$deleteDead$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 105
+      method: lambda$deleteDead$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 105
+      method: lambda$deleteDead$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 109
+      method: deleteDead
+      methodDesc: (Ljava/time/Instant;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 110
+      method: deleteDead
+      methodDesc: (Ljava/time/Instant;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:deletes_dead_rows_in_batches()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]
+    - line: 114
+      method: with
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;Ljava/time/Instant;Ljava/time/Instant;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.InMemorySessionRecordRepositoryTest]/[method:ends_a_row_once()]
+      killingTestClass: org.jwcarman.who.test.InMemorySessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.test.InMemorySessionRecordRepositoryTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+- name: SpringSessionSignIn.java
+  classes:
+  - name: org.jwcarman.who.test.SpringSessionSignIn
+    mutants:
+    - line: 59
+      method: signIn
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutASessionRepositoryNothingIsSaved()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 59
+      method: signIn
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 63
+      method: signIn
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 69
+      method: save
+      methodDesc: (Lorg/springframework/session/SessionRepository;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 70
+      method: save
+      methodDesc: (Lorg/springframework/session/SessionRepository;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 73
+      method: save
+      methodDesc: (Lorg/springframework/session/SessionRepository;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 74
+      method: save
+      methodDesc: (Lorg/springframework/session/SessionRepository;Lorg/jwcarman/who/spring/security/WhoSession;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 89
+      method: cookie
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Ljava/lang/String;)Ljakarta/servlet/http/Cookie;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 91
+      method: cookie
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Ljava/lang/String;)Ljakarta/servlet/http/Cookie;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:aCookieSerializerThatWritesNoCookieIsRejected()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 91
+      method: cookie
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Ljava/lang/String;)Ljakarta/servlet/http/Cookie;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 96
+      method: cookie
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;Ljava/lang/String;)Ljakarta/servlet/http/Cookie;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 101
+      method: defaultSerializer
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;)Lorg/springframework/session/web/http/CookieSerializer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+    - line: 103
+      method: defaultSerializer
+      methodDesc: (Lorg/springframework/web/context/WebApplicationContext;)Lorg/springframework/session/web/http/CookieSerializer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.SpringSessionSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.SpringSessionSignInTest]/[method:withoutACookieSerializerTheConfiguredCookieNameAndBase64IdAreUsed()]
+      killingTestClass: org.jwcarman.who.test.SpringSessionSignInTest
+      coveringTestClasses: [org.jwcarman.who.test.SpringSessionSignInTest, org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]
+- name: StubOidcProvider.java
+  classes:
+  - name: org.jwcarman.who.test.StubOidcProvider
+    mutants:
+    - line: 102
+      method: <init>
+      methodDesc: (Z)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [132]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 103
+      method: <init>
+      methodDesc: (Z)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [137]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 114
+      method: start
+      methodDesc: ()Lorg/jwcarman/who/test/StubOidcProvider;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 124
+      method: startGitHub
+      methodDesc: ()Lorg/jwcarman/who/test/StubOidcProvider;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:there_is_no_openid_discovery()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 134
+      method: issuer
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 145
+      method: nextUser
+      methodDesc: (Ljava/lang/String;Ljava/util/Map;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:userinfo_returns_the_user()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 164
+      method: nextEmails
+      methodDesc: (Ljava/util/List;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_serves_the_configured_emails()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 191
+      method: emailRequests
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_calls_are_counted_failed_ones_too()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 197
+      method: close
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [6]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 205
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [85]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 207
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [91]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:there_is_no_openid_discovery()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 207
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [91]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:discovery_names_the_issuer_and_its_endpoints()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 208
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [97]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:there_is_no_openid_discovery()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 210
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [105]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:discovery_names_the_issuer_and_its_endpoints()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 213
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [121]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:the_id_token_is_signed_by_the_jwks_key_and_echoes_the_nonce()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 214
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [128]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 215
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [137]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 216
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [145]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:userinfo_returns_the_user()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 217
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [152]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_serves_the_configured_emails()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 218
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [160]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:an_unknown_path_is_404()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 222
+      method: handle
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [174]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_token_request_with_malformed_basic_credentials_is_400()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 230
+      method: emails
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_waits_before_it_answers()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 232
+      method: emails
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [22]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 235
+      method: emails
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_serves_the_configured_emails()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 235
+      method: emails
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_answers_with_the_error_status_it_was_told_to()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 236
+      method: emails
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_serves_the_configured_emails()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 238
+      method: emails
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:user_emails_calls_are_counted_failed_ones_too()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 253
+      method: discovery
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [88]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:discovery_names_the_issuer_and_its_endpoints()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 258
+      method: authorize
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_without_a_query_is_400()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 258
+      method: authorize
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 259
+      method: authorize
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_without_a_query_is_400()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 270
+      method: authorize
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [69]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 271
+      method: authorize
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [75]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 281
+      method: token
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 281
+      method: token
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:the_token_has_no_id_token_and_user_has_the_numeric_id()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 285
+      method: token
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [71]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 290
+      method: audience
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;Ljava/util/Map;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_token_request_with_malformed_basic_credentials_is_400()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 290
+      method: audience
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;Ljava/util/Map;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_token_request_with_malformed_basic_credentials_is_400()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 293
+      method: audience
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;Ljava/util/Map;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_client_authenticating_with_basic_gets_an_id_token_for_itself()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 295
+      method: audience
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;Ljava/util/Map;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [50]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_client_sending_another_kind_of_authorization_is_named_by_its_form()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 301
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:the_id_token_is_signed_by_the_jwks_key_and_echoes_the_nonce()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 303
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 303
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:the_id_token_is_signed_by_the_jwks_key_and_echoes_the_nonce()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 308
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [71]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:the_id_token_is_signed_by_the_jwks_key_and_echoes_the_nonce()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 308
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [71]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 316
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [110]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 320
+      method: idToken
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [131]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 325
+      method: user
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:the_token_has_no_id_token_and_user_has_the_numeric_id()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 325
+      method: user
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:userinfo_returns_the_user()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 330
+      method: user
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:userinfo_returns_the_user()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 335
+      method: numericIfPossible
+      methodDesc: (Ljava/lang/String;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:the_token_has_no_id_token_and_user_has_the_numeric_id()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 337
+      method: numericIfPossible
+      methodDesc: (Ljava/lang/String;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:a_subject_that_is_not_a_number_is_served_as_text()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 343
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 343
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 344
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [18]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 348
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [49]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 348
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_client_authenticating_with_basic_gets_an_id_token_for_itself()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 349
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [64]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 349
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [64]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 349
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [72]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 354
+      method: form
+      methodDesc: (Ljava/lang/String;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [102]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:authorize_redirects_back_with_the_state()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 358
+      method: json
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;Ljava/util/Map;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:Oidc]/[method:a_forged_issuer_claim_is_signed_anyway()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 363
+      method: send
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;ILjava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 364
+      method: send
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;ILjava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:there_is_no_openid_discovery()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+    - line: 366
+      method: send
+      methodDesc: (Lcom/sun/net/httpserver/HttpExchange;ILjava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.StubOidcProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.StubOidcProviderTest]/[nested-class:GitHub]/[method:there_is_no_openid_discovery()]
+      killingTestClass: org.jwcarman.who.test.StubOidcProviderTest
+      coveringTestClasses: [org.jwcarman.who.test.StubOidcProviderTest]
+- name: WhoMockMvcBrowser.java
+  classes:
+  - name: org.jwcarman.who.test.WhoMockMvcBrowser
+    mutants:
+    - line: 114
+      method: signedInAs
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfDoesNotPrefetchAToken()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 129
+      method: signedInAs
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserSignedInAtFollowsTheGivenInstant()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 135
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:aMockMvcWithoutAWebContextCannotSignIn()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 135
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfDoesNotPrefetchAToken()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 144
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]/[method:browserSignsInThroughTheSessionRepositoryAndItsCookie()]
+      killingTestClass: org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 144
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [38]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 145
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest]/[method:browserSignsInThroughTheSessionRepositoryAndItsCookie()]
+      killingTestClass: org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 145
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfDoesNotPrefetchAToken()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 151
+      method: signIn
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/test/WhoMockMvcBrowser;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [86]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfDoesNotPrefetchAToken()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 166
+      method: perform
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 166
+      method: perform
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 169
+      method: perform
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 184
+      method: performWithoutCsrf
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfDoesNotPrefetchAToken()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 194
+      method: cookie
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 206
+      method: session
+      methodDesc: ()Lorg/springframework/mock/web/MockHttpSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserSignedInAtFollowsTheGivenInstant()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 214
+      method: send
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;Z)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 215
+      method: send
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;Z)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserAdoptsASessionTheApplicationCreatesInPlaceOfTheOldOne()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 216
+      method: send
+      methodDesc: (Lorg/springframework/test/web/servlet/request/MockHttpServletRequestBuilder;Z)Lorg/springframework/test/web/servlet/ResultActions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 220
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfStillAppliesAndUpdatesTheCookieJar()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 222
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:theApplicationSeesTheSessionIdTheBrowserPresentsAsValid()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 223
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [18]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 228
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [67]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 229
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 232
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [94]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 232
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [94]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfIsRejectedOnAnUnsafeMethod()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 232
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [96]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 232
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [96]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 232
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [98]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 232
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [98]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:aRequestWithoutAMethodIsSentWithoutTheCsrfHeader()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 235
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [105]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 235
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [105]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 236
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [110]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:theBrowsersCsrfHeaderReplacesOneSetOnTheBuilder()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 237
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [117]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 239
+      method: apply
+      methodDesc: (Lorg/springframework/mock/web/MockHttpServletRequest;Z)Lorg/springframework/mock/web/MockHttpServletRequest;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [122]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 243
+      method: adoptSession
+      methodDesc: (Ljakarta/servlet/http/HttpSession;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserAdoptsASessionTheApplicationCreatesInPlaceOfTheOldOne()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 243
+      method: adoptSession
+      methodDesc: (Ljakarta/servlet/http/HttpSession;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserAdoptsASessionTheApplicationCreatesInPlaceOfTheOldOne()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 245
+      method: adoptSession
+      methodDesc: (Ljakarta/servlet/http/HttpSession;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserStartsAFreshSessionAfterTheApplicationInvalidatesItWithoutReplacement()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 245
+      method: adoptSession
+      methodDesc: (Ljakarta/servlet/http/HttpSession;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:performWithoutCsrfStillAppliesAndUpdatesTheCookieJar()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 252
+      method: remember
+      methodDesc: ([Ljakarta/servlet/http/Cookie;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 252
+      method: remember
+      methodDesc: ([Ljakarta/servlet/http/Cookie;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserDropsAnExpiredCookieWithAValue()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 252
+      method: remember
+      methodDesc: ([Ljakarta/servlet/http/Cookie;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 252
+      method: remember
+      methodDesc: ([Ljakarta/servlet/http/Cookie;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserDropsACookieTheAppAnswersWithANullValue()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 252
+      method: remember
+      methodDesc: ([Ljakarta/servlet/http/Cookie;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:browserDropsAnEmptyValuedCookie()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 252
+      method: remember
+      methodDesc: ([Ljakarta/servlet/http/Cookie;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:unsafeRequestWithoutSessionFetchesATokenFirst()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+- name: WhoTestSessions.java
+  classes:
+  - name: org.jwcarman.who.test.WhoTestSessions
+    mutants:
+    - line: 57
+      method: signedIn
+      methodDesc: (Lorg/jwcarman/who/core/service/WhoSessions;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/mock/web/MockHttpSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInSessionCarriesThePrincipalIndexAsProductionDoes()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 73
+      method: signedIn
+      methodDesc: (Lorg/jwcarman/who/core/service/WhoSessions;Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/springframework/mock/web/MockHttpSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInAtFollowsTheGivenInstant()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 86
+      method: recordSignIn
+      methodDesc: (Lorg/jwcarman/who/core/service/WhoSessions;Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/spring/security/WhoSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInSessionCarriesThePrincipalIndexAsProductionDoes()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 86
+      method: recordSignIn
+      methodDesc: (Lorg/jwcarman/who/core/service/WhoSessions;Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/spring/security/WhoSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInAtFollowsTheGivenInstant()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 89
+      method: recordSignIn
+      methodDesc: (Lorg/jwcarman/who/core/service/WhoSessions;Ljava/util/UUID;Ljava/util/UUID;Ljava/time/Instant;)Lorg/jwcarman/who/spring/security/WhoSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInSessionCarriesThePrincipalIndexAsProductionDoes()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoMockMvcBrowserSpringSessionTest,
+        org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 95
+      method: session
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoSession;)Lorg/springframework/mock/web/MockHttpSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInSessionIsResolvedOnTheNextRequest()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 96
+      method: session
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoSession;)Lorg/springframework/mock/web/MockHttpSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInSessionCarriesThePrincipalIndexAsProductionDoes()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]
+    - line: 99
+      method: session
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoSession;)Lorg/springframework/mock/web/MockHttpSession;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.test.WhoTestSupportTest.[engine:junit-jupiter]/[class:org.jwcarman.who.test.WhoTestSupportTest]/[method:signedInSessionCarriesThePrincipalIndexAsProductionDoes()]
+      killingTestClass: org.jwcarman.who.test.WhoTestSupportTest
+      coveringTestClasses: [org.jwcarman.who.test.WhoTestSupportTest]

@@ -1,0 +1,280 @@
+classPath:
+- {name: org.jwcarman.who.federated.AbstractFederatedTest, hash: 1969913059, hierarchicalHash: 756a7ce3}
+- {name: org.jwcarman.who.federated.FederatedCredential, hash: 224051041, hierarchicalHash: d5abf61}
+- {name: org.jwcarman.who.federated.FederatedCredentialRepository, hash: 512971624,
+  hierarchicalHash: '1e935368'}
+- {name: org.jwcarman.who.federated.FederatedCredentialService, hash: 2573348522, hierarchicalHash: 99622eaa}
+- {name: org.jwcarman.who.federated.FederatedCredentialServiceTest, hash: 3959410703,
+  hierarchicalHash: ebffd00f}
+- {name: org.jwcarman.who.federated.FederatedCredentialTest, hash: 4147303352, hierarchicalHash: f732d3b8}
+- {name: org.jwcarman.who.federated.JdbcFederatedCredentialRepository, hash: 668372754,
+  hierarchicalHash: 27d68f12}
+- {name: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest, hash: 3298474896,
+  hierarchicalHash: 13a053873}
+files:
+- name: FederatedCredential.java
+  classes:
+  - name: org.jwcarman.who.federated.FederatedCredential
+    mutants:
+    - line: 56
+      method: create
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialTest]/[method:linked_at_is_read_from_the_time_ordered_id()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest,
+        org.jwcarman.who.federated.FederatedCredentialTest, org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 67
+      method: linkedAt
+      methodDesc: ()Ljava/time/Instant;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialTest]/[method:linked_at_is_read_from_the_time_ordered_id()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialTest]
+    - line: 77
+      method: kind
+      methodDesc: ()Lorg/jwcarman/who/core/event/CredentialKind;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:findDescribesTheCredentialItOwns()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest,
+        org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 87
+      method: label
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:findDescribesTheCredentialItOwns()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+- name: FederatedCredentialService.java
+  classes:
+  - name: org.jwcarman.who.federated.FederatedCredentialService
+    mutants:
+    - line: 86
+      method: link
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/lang/String;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:link_publishes_credential_added_with_the_issuer()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 87
+      method: link
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/lang/String;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:link_publishes_credential_added_with_the_issuer()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 90
+      method: link
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/lang/String;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [64]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:link_publishes_credential_added_with_the_issuer()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 106
+      method: linkExisting
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/federated/FederatedCredential;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:link_existing_links_a_saved_row_and_publishes_credential_added()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 107
+      method: linkExisting
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/federated/FederatedCredential;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:link_existing_links_a_saved_row_and_publishes_credential_added()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 114
+      method: linkExisting
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/federated/FederatedCredential;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [56]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:link_existing_links_a_saved_row_and_publishes_credential_added()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 126
+      method: findAllFor
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:find_all_for_lists_the_identitys_credentials()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 140
+      method: isOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:is_owned_by_is_true_for_a_federated_credential_linked_to_the_identity()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 140
+      method: isOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:is_owned_by_is_false_for_an_id_that_is_not_a_federated_credential()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 144
+      method: isOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:is_owned_by_is_true_for_a_federated_credential_linked_to_the_identity()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 144
+      method: isOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:is_owned_by_is_false_for_another_identitys_credential()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 166
+      method: unlink
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:unlink_publishes_credential_revoked()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 167
+      method: unlink
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:unlink_publishes_credential_revoked()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 168
+      method: unlink
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:a_repository_that_cannot_find_by_id_still_publishes_revoked_with_no_label()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+    - line: 170
+      method: lambda$unlink$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/Optional;Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.FederatedCredentialServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.FederatedCredentialServiceTest]/[method:a_repository_that_cannot_find_by_id_still_publishes_revoked_with_no_label()]
+      killingTestClass: org.jwcarman.who.federated.FederatedCredentialServiceTest
+      coveringTestClasses: [org.jwcarman.who.federated.FederatedCredentialServiceTest]
+- name: JdbcFederatedCredentialRepository.java
+  classes:
+  - name: org.jwcarman.who.federated.JdbcFederatedCredentialRepository
+    mutants:
+    - line: 58
+      method: findByIssuerAndSubject
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:saveIsIdempotentOnConflict()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 70
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:findByIdFindsTheCredential()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 80
+      method: find
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:findDescribesTheCredentialItOwns()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 85
+      method: findAllByIdentityId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:findsAnIdentitysCredentialsOldestFirstAndNoOneElses()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 108
+      method: save
+      methodDesc: (Lorg/jwcarman/who/federated/FederatedCredential;)Lorg/jwcarman/who/federated/FederatedCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:removeDeletesTheCredentialItOwns()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 121
+      method: remove
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:removeOfAnotherModulesCredentialDeletesNothing()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 124
+      method: remove
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:removeOfAnotherModulesCredentialDeletesNothing()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 124
+      method: remove
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:removeDeletesTheCredentialItOwns()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]
+    - line: 130
+      method: removeUnlinked
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]/[method:removeUnlinkedDeletesOnlyUnlinkedCredentials()]
+      killingTestClass: org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.federated.JdbcFederatedCredentialRepositoryTest]

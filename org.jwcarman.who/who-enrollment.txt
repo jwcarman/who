@@ -1,0 +1,464 @@
+classPath:
+- {name: org.jwcarman.who.enrollment.AbstractEnrollmentTest, hash: 1648001012, hierarchicalHash: 623a7ff4}
+- {name: org.jwcarman.who.enrollment.CredentialAlreadyLinkedException, hash: 737784429,
+  hierarchicalHash: 1192d58ab}
+- {name: org.jwcarman.who.enrollment.EnrollmentEventsTest, hash: 917287438, hierarchicalHash: '98e73202'}
+- {name: org.jwcarman.who.enrollment.EnrollmentEventsTest$Enrolling, hash: 703166367,
+  hierarchicalHash: 609629ad}
+- {name: org.jwcarman.who.enrollment.EnrollmentEventsTest$LabelledCredential, hash: 4101323006,
+  hierarchicalHash: 12b21eb0c}
+- {name: org.jwcarman.who.enrollment.EnrollmentEventsTest$Tokens, hash: 2821309260,
+  hierarchicalHash: ded6755a}
+- {name: org.jwcarman.who.enrollment.EnrollmentIdentityInactiveException, hash: 3957960336,
+  hierarchicalHash: 1d91d54ce}
+- {name: org.jwcarman.who.enrollment.EnrollmentToken, hash: 2107429500, hierarchicalHash: 7d9cd27c}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenCreated, hash: 3822388513, hierarchicalHash: e3d50521}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenExpiredException, hash: 1142401779,
+  hierarchicalHash: 1314b5131}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenNotFoundException, hash: 2947193614,
+  hierarchicalHash: 19cde414c}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenNotPendingException, hash: 756867039,
+  hierarchicalHash: 11a50861d}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenRepository, hash: 2870105643, hierarchicalHash: ab12562b}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenRepositoryDefaultsTest, hash: 3371042736,
+  hierarchicalHash: c8ee07b0}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenRepositoryDefaultsTest$RevokingPendingTokens,
+  hash: 345268167, hierarchicalHash: dd826777}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenRevoked, hash: 749143473, hierarchicalHash: 2ca705b1}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenStatus, hash: 2629903094, hierarchicalHash: 9cc122f6}
+- {name: org.jwcarman.who.enrollment.EnrollmentTokenTest, hash: 3941940054, hierarchicalHash: eaf53b56}
+- {name: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepository, hash: 3998080521,
+  hierarchicalHash: ee4dde09}
+- {name: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest, hash: 2317115530,
+  hierarchicalHash: ec56e07e}
+- {name: org.jwcarman.who.enrollment.WhoEnrollmentService, hash: 2525552925, hierarchicalHash: 9688e11d}
+- {name: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest, hash: 2683198167, hierarchicalHash: 10228dacb}
+- {name: org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest, hash: 1333162687,
+  hierarchicalHash: 4f7672bf}
+files:
+- name: EnrollmentToken.java
+  classes:
+  - name: org.jwcarman.who.enrollment.EnrollmentToken
+    mutants:
+    - line: 70
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/time/Duration;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:toStringMasksTheValue()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest]
+    - line: 82
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/time/Duration;Ljava/time/Instant;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:toStringMasksTheValue()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.EnrollmentTokenTest,
+        org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest]
+    - line: 100
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:toStringMasksTheValue()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest]
+    - line: 121
+      method: isExpired
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsFalseForExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 121
+      method: isExpired
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsTrueForPendingNonExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 130
+      method: isPending
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsTrueForPendingNonExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 130
+      method: isPending
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsFalseForRevokedToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 130
+      method: isPending
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsTrueForPendingNonExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 130
+      method: isPending
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsFalseForExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 130
+      method: isPending
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsFalseForExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 139
+      method: redeem
+      methodDesc: ()Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsFalseForRedeemedToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]
+    - line: 149
+      method: revoke
+      methodDesc: ()Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenTest]/[method:isPendingReturnsFalseForRevokedToken()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenTest]
+- name: EnrollmentTokenRepository.java
+  classes:
+  - name: org.jwcarman.who.enrollment.EnrollmentTokenRepository
+    mutants:
+    - line: 68
+      method: revokePendingForIdentity
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentTokenRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentTokenRepositoryDefaultsTest]/[nested-class:RevokingPendingTokens]/[method:revokes_them_all_but_reports_no_ids()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentTokenRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentTokenRepositoryDefaultsTest]
+- name: JdbcEnrollmentTokenRepository.java
+  classes:
+  - name: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepository
+    mutants:
+    - line: 84
+      method: save
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:instantsRoundTripRegardlessOfJvmZone()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 84
+      method: save
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:deleteByIdRemovesToken()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 86
+      method: save
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [75]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:savesAndRetrievesById()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 91
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:savesAndRetrievesById()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 101
+      method: findByValue
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:findsByValue()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 120
+      method: revokePendingForIdentity
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Tokens]/[method:create_token_publishes_created_and_revokes_the_pending_one()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 130
+      method: redeem
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:redeemIsTrueOnceThenFalse()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 138
+      method: redeem
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:redeemIsTrueOnceThenFalse()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 138
+      method: redeem
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:redeemIsTrueOnceThenFalse()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 144
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:revokeOnlyAffectsPending()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 148
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:revokeOnlyAffectsPending()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 148
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest]/[method:revokeOnlyAffectsPending()]
+      killingTestClass: org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.JdbcEnrollmentTokenRepositoryTest,
+        org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+- name: WhoEnrollmentService.java
+  classes:
+  - name: org.jwcarman.who.enrollment.WhoEnrollmentService
+    mutants:
+    - line: 108
+      method: createToken
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:createTokenThrowsForUnknownIdentity()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 108
+      method: createToken
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:createTokenUsesConfiguredExpiration()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 112
+      method: createToken
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Tokens]/[method:create_token_publishes_created_and_revokes_the_pending_one()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 125
+      method: createToken
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [123]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Tokens]/[method:create_token_publishes_created_and_revokes_the_pending_one()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 127
+      method: createToken
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/enrollment/EnrollmentToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [127]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:createTokenUsesConfiguredExpiration()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 158
+      method: lambda$enroll$0
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)Ljava/lang/IllegalStateException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest]/[method:enrollThrowsWhenIdentityDisappearsDuringEnrollment()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.WhoEnrollmentServiceUnitTest]
+    - line: 160
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:suspendedIdentityIsRefused()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 160
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollThrowsForExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 165
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [61]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollThrowsForExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 165
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [61]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollRecordsRedeemedAtTimestamp()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 170
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [83]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollThrowsForExpiredToken()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 170
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [83]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollThrowsForRevokedToken()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 177
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [112]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollLinksCredentialAndMarkesTokenRedeemed()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 181
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [162]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Enrolling]/[method:enroll_publishes_a_null_label_for_a_credential_without_one()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 188
+      method: enroll
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [166]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:enrollLinksCredentialAndMarkesTokenRedeemed()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 203
+      method: revokeToken
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Tokens]/[method:revoke_token_publishes_revoked()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 203
+      method: revokeToken
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Tokens]/[method:revoking_a_token_that_is_not_pending_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 204
+      method: revokeToken
+      methodDesc: (Lorg/jwcarman/who/enrollment/EnrollmentToken;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.EnrollmentEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.EnrollmentEventsTest]/[nested-class:Tokens]/[method:revoke_token_publishes_revoked()]
+      killingTestClass: org.jwcarman.who.enrollment.EnrollmentEventsTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.EnrollmentEventsTest, org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]
+    - line: 216
+      method: findToken
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]/[method:findTokenReturnsTokenByValue()]
+      killingTestClass: org.jwcarman.who.enrollment.WhoEnrollmentServiceTest
+      coveringTestClasses: [org.jwcarman.who.enrollment.WhoEnrollmentServiceTest]

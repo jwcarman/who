@@ -1,0 +1,2672 @@
+classPath:
+- {name: org.jwcarman.who.apikey.AbstractApiKeySignInTest, hash: 706988340, hierarchicalHash: c8053fee}
+- {name: org.jwcarman.who.apikey.AbstractApiKeySignInTest$Chain, hash: 2112328447, hierarchicalHash: a80b5c33}
+- {name: org.jwcarman.who.apikey.AbstractApiKeyTest, hash: 2648798906, hierarchicalHash: 9de176ba}
+- {name: org.jwcarman.who.apikey.ApiKey, hash: 2900250074, hierarchicalHash: acde4dda}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationConverter, hash: 663263710, hierarchicalHash: 278899de}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilter, hash: 1695562053, hierarchicalHash: '90374852'}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest, hash: 1779828167, hierarchicalHash: 9439cefb}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$Later_dispatches_of_the_same_request,
+  hash: 1387463202, hierarchicalHash: bcc907e9}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$Made_with_the_repository_and_service,
+  hash: 763166289, hierarchicalHash: '97930418'}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$The_request_token, hash: 1903797819,
+  hierarchicalHash: db8fac02}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$When_already_signed_in,
+  hash: 1651799782, hierarchicalHash: cc8a7cad}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$With_a_key_that_does_not_sign_in,
+  hash: 4197741753, hierarchicalHash: 1644a7a80}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$With_a_valid_key, hash: 3289008854,
+  hierarchicalHash: 12e20509d}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest$Without_a_key, hash: 3154406651,
+  hierarchicalHash: 1261a72c2}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationProvider, hash: 2143252527, hierarchicalHash: 7fbf702f}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, hash: 2055596248,
+  hierarchicalHash: 7a85e8d8}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationToken, hash: 4176034106, hierarchicalHash: 1f1a49333}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest, hash: 136263430, hierarchicalHash: 81f3706}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest$Creation, hash: 2209590644,
+  hierarchicalHash: 8bd2e47a}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest$Equality, hash: 3633879227,
+  hierarchicalHash: e0b7cfc1}
+- {name: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest$Erasing, hash: 4002352904,
+  hierarchicalHash: f6ae460e}
+- {name: org.jwcarman.who.apikey.ApiKeyBodies, hash: 4248372979, hierarchicalHash: fd3906f3}
+- {name: org.jwcarman.who.apikey.ApiKeyBodiesTest, hash: 4133925929, hierarchicalHash: f666b429}
+- {name: org.jwcarman.who.apikey.ApiKeyBodiesTest$1, hash: 3605541669, hierarchicalHash: 2801465de}
+- {name: org.jwcarman.who.apikey.ApiKeyBodiesTest$1$1, hash: 2996122491, hierarchicalHash: 1dc21b331}
+- {name: org.jwcarman.who.apikey.ApiKeyBodiesTest$Reading, hash: 3968420476, hierarchicalHash: 1e2effea5}
+- {name: org.jwcarman.who.apikey.ApiKeyBodiesTest$Reading$1, hash: 1271282125, hierarchicalHash: 1eb1502d9}
+- {name: org.jwcarman.who.apikey.ApiKeyCannotManageKeysException, hash: 3831622991,
+  hierarchicalHash: 1145f916c}
+- {name: org.jwcarman.who.apikey.ApiKeyChainTest, hash: 4258674277, hierarchicalHash: 19bb7ad1f}
+- {name: org.jwcarman.who.apikey.ApiKeyChainTest$ChainConfig, hash: 3007609123, hierarchicalHash: 1b11aaf88}
+- {name: org.jwcarman.who.apikey.ApiKeyChainTest$PingController, hash: 4033138048, hierarchicalHash: 1ee3b03e5}
+- {name: org.jwcarman.who.apikey.ApiKeyCredential, hash: 417571244, hierarchicalHash: 18e3a1ac}
+- {name: org.jwcarman.who.apikey.ApiKeyCredentialRepository, hash: 3571260057, hierarchicalHash: d4dd1a99}
+- {name: org.jwcarman.who.apikey.ApiKeyCredentialRepositoryDefaultsTest, hash: 2305554963,
+  hierarchicalHash: 896bfa13}
+- {name: org.jwcarman.who.apikey.ApiKeyCredentialRepositoryDefaultsTest$FindingById,
+  hash: 4058724848, hierarchicalHash: 17b573403}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest, hash: 3449150740, hierarchicalHash: f7b9a648}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest$Keeping_the_key_secret, hash: 2597003794,
+  hierarchicalHash: 16860ff26}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest$Managing_keys, hash: 2519697149, hierarchicalHash: 163c56411}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest$Observed, hash: 1135465389, hierarchicalHash: 11143b0c1}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest$Observed$1, hash: 377146443, hierarchicalHash: 5a289ff8}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest$Resolving_a_key, hash: 3617292891,
+  hierarchicalHash: 1a5315f6f}
+- {name: org.jwcarman.who.apikey.ApiKeyEventsTest$Signing_in, hash: 3756322524, hierarchicalHash: 1ad7acbf0}
+- {name: org.jwcarman.who.apikey.ApiKeyFormat, hash: 2992865894, hierarchicalHash: b2638266}
+- {name: org.jwcarman.who.apikey.ApiKeyFormatTest, hash: 591500344, hierarchicalHash: '23419438'}
+- {name: org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, hash: 4293301296, hierarchicalHash: ffe69430}
+- {name: org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest$RecordingRepository, hash: 2760030682,
+  hierarchicalHash: 1a4694e0a}
+- {name: org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, hash: 710948732, hierarchicalHash: c841ae36}
+- {name: org.jwcarman.who.apikey.ApiKeyLoginMethod, hash: 116268326, hierarchicalHash: 6ee1d26}
+- {name: org.jwcarman.who.apikey.ApiKeyLoginMethodTest, hash: 2053617685, hierarchicalHash: 7a67b815}
+- {name: org.jwcarman.who.apikey.ApiKeyLoginMethodTest$Presenting_a_key, hash: 722588358,
+  hierarchicalHash: a5798adb}
+- {name: org.jwcarman.who.apikey.ApiKeyNotFoundException, hash: 766627311, hierarchicalHash: 2db1cdef}
+- {name: org.jwcarman.who.apikey.ApiKeyService, hash: 2810179611, hierarchicalHash: a77ff01b}
+- {name: org.jwcarman.who.apikey.ApiKeyServiceTest, hash: 1400997800, hierarchicalHash: f162fe62}
+- {name: org.jwcarman.who.apikey.ApiKeyServiceUnitTest, hash: 1163618133, hierarchicalHash: 455b6755}
+- {name: org.jwcarman.who.apikey.ApiKeyServiceUnitTest$Finding_one_owned_key, hash: 1682418806,
+  hierarchicalHash: a9a313cb}
+- {name: org.jwcarman.who.apikey.ApiKeyView, hash: 4138383593, hierarchicalHash: f6aab8e9}
+- {name: org.jwcarman.who.apikey.ApiKeysController, hash: 2262377537, hierarchicalHash: 86d92441}
+- {name: org.jwcarman.who.apikey.ApiKeysController$Caller, hash: 1537027078, hierarchicalHash: e2765047}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest, hash: 3477681385, hierarchicalHash: cf4934e9}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Api_keys, hash: 3415200920, hierarchicalHash: 19ad90981}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Creating, hash: 2071959291, hierarchicalHash: 14ac8cbe4}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Keys, hash: 3571656609, hierarchicalHash: 1a42c5c8a}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Links, hash: 236203340, hierarchicalHash: dd5d6235}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Listing, hash: 135266459, hierarchicalHash: d7593584}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$MutableClock, hash: 2076695738,
+  hierarchicalHash: 14b1111a3}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Revoking, hash: 4118560697, hierarchicalHash: 1c4c574a2}
+- {name: org.jwcarman.who.apikey.ApiKeysControllerTest$Rotating, hash: 3882392074, hierarchicalHash: 1b6b1cef3}
+- {name: org.jwcarman.who.apikey.CreatedApiKey, hash: 663876298, hierarchicalHash: 2791f2ca}
+- {name: org.jwcarman.who.apikey.InvalidApiKeyRequestException, hash: 611178931, hierarchicalHash: 246dd9b3}
+- {name: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepository, hash: 559813487, hierarchicalHash: 215e136f}
+- {name: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepository$Row, hash: 2423525783,
+  hierarchicalHash: b1d22506}
+- {name: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest, hash: 2653374916,
+  hierarchicalHash: 13c08c07e}
+- {name: org.jwcarman.who.apikey.MessageDigestsTest, hash: 3452495870, hierarchicalHash: cdc8e7fe}
+- {name: org.jwcarman.who.apikey.NewApiKey, hash: 3721402738, hierarchicalHash: ddd01972}
+- {name: org.jwcarman.who.apikey.WhoApiKeySecurity, hash: 2478910907, hierarchicalHash: 93c12dbb}
+- {name: org.jwcarman.who.apikey.WhoApiKeySecurity$ApiKeyConfigurer, hash: 3454895215,
+  hierarchicalHash: 1d892a810}
+- {name: org.jwcarman.who.apikey.WhoApiKeySecurityTest, hash: 3536284537, hierarchicalHash: d2c76b79}
+files:
+- name: ApiKeyAuthenticationConverter.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyAuthenticationConverter
+    mutants:
+    - line: 48
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_signed_out_request_with_a_key_presents_it_and_is_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 48
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_without_the_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 48
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_signed_out_request_with_a_key_presents_it_and_is_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 48
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Without_a_key]/[method:a_blank_header_reaches_a_permitted_endpoint_anonymously()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 48
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_already_signed_in_still_presents_its_key_but_is_not_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 48
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_signed_out_request_with_a_key_presents_it_and_is_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 51
+      method: convert
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeyAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_signed_out_request_with_a_key_presents_it_and_is_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+- name: ApiKeyAuthenticationFilter.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyAuthenticationFilter
+    mutants:
+    - line: 117
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyAuthenticationProvider;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyChainTest]/[method:theLoginMethodSignsItsOwnFiltersKeysIn()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyChainTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 118
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyAuthenticationProvider;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [51]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 120
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyAuthenticationProvider;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [57]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 129
+      method: shouldNotFilterErrorDispatch
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Later_dispatches_of_the_same_request]/[test-template:restore_the_first_dispatchs_sign_in_without_checking_the_key_again(jakarta.servlet.DispatcherType)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]
+    - line: 138
+      method: shouldNotFilterAsyncDispatch
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Later_dispatches_of_the_same_request]/[test-template:restore_the_first_dispatchs_sign_in_without_checking_the_key_again(jakarta.servlet.DispatcherType)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]
+    - line: 151
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:With_a_key_that_does_not_sign_in]/[method:an_unknown_key_is_401_even_where_anonymous_is_permitted()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 151
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Later_dispatches_of_the_same_request]/[test-template:continue_without_a_sign_in_when_the_first_made_none(jakarta.servlet.DispatcherType)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 152
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Without_a_key]/[method:a_blank_header_reaches_a_permitted_endpoint_anonymously()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 155
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Later_dispatches_of_the_same_request]/[test-template:restore_the_first_dispatchs_sign_in_without_checking_the_key_again(jakarta.servlet.DispatcherType)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]
+    - line: 155
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [24]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]
+    - line: 156
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Later_dispatches_of_the_same_request]/[test-template:restore_the_first_dispatchs_sign_in_without_checking_the_key_again(jakarta.servlet.DispatcherType)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]
+    - line: 158
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Later_dispatches_of_the_same_request]/[test-template:continue_without_a_sign_in_when_the_first_made_none(jakarta.servlet.DispatcherType)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]
+    - line: 171
+      method: applyApplicationContext
+      methodDesc: (Lorg/springframework/context/ApplicationContext;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [28]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 178
+      method: applyApplicationContext
+      methodDesc: (Lorg/springframework/context/ApplicationContext;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [63]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 178
+      method: lambda$applyApplicationContext$0
+      methodDesc: (Lorg/springframework/security/authentication/AuthenticationManager;Ljakarta/servlet/http/HttpServletRequest;)Lorg/springframework/security/authentication/AuthenticationManager;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:With_a_key_that_does_not_sign_in]/[method:an_unknown_key_is_401_even_where_anonymous_is_permitted()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 179
+      method: applyApplicationContext
+      methodDesc: (Lorg/springframework/context/ApplicationContext;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [70]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 183
+      method: handOffTo
+      methodDesc: (Lorg/jwcarman/who/spring/security/web/WhoExceptionHandoff;)Lorg/springframework/security/web/authentication/AuthenticationFailureHandler;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:Made_with_the_repository_and_service]/[method:null_collaborators_are_refused()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 184
+      method: lambda$handOffTo$0
+      methodDesc: (Lorg/jwcarman/who/spring/security/web/WhoExceptionHandoff;Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Lorg/springframework/security/core/AuthenticationException;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:With_a_key_that_does_not_sign_in]/[method:an_unknown_key_is_401_even_where_anonymous_is_permitted()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+- name: ApiKeyAuthenticationProvider.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyAuthenticationProvider
+    mutants:
+    - line: 106
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredentialRepository;Lorg/jwcarman/who/core/service/WhoService;Lorg/jwcarman/who/apikey/ApiKeyFormat;Ljava/time/Duration;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:a_non_positive_interval_is_refused(long)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 106
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredentialRepository;Lorg/jwcarman/who/core/service/WhoService;Lorg/jwcarman/who/apikey/ApiKeyFormat;Ljava/time/Duration;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:a_non_positive_interval_is_refused(long)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 118
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest]/[nested-class:The_request_token]/[method:once_erased_signs_in_no_one_and_reports_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 118
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_bad_checksum_fails_unknown_key_without_a_lookup()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 125
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyEventsTest]/[nested-class:Keeping_the_key_secret]/[method:the_raw_key_appears_in_no_event_and_no_log_line()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 126
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_bad_checksum_fails_unknown_key_without_a_lookup()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 126
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:an_expired_key_names_whatever_identity_it_still_resolves_to(org.jwcarman.who.core.service.Resolution,
+        java.util.UUID)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 131
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [63]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_valid_looking_unknown_key_fails_unknown_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 131
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [63]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:an_expired_key_names_whatever_identity_it_still_resolves_to(org.jwcarman.who.core.service.Resolution,
+        java.util.UUID)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 139
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [109]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:an_expired_key_names_whatever_identity_it_still_resolves_to(org.jwcarman.who.core.service.Resolution,
+        java.util.UUID)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 139
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [109]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:an_owner_without_any_scoped_permission_signs_in_with_none()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 142
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [134]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:an_owner_without_any_scoped_permission_signs_in_with_none()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 142
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [228]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_demoted_owners_key_loses_the_permission_at_once()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 144
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [161]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_sign_in_records_its_use_unless_one_was_recorded_within_the_interval()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 160
+      method: scoped
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Ljava/util/Set;)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_demoted_owners_key_loses_the_permission_at_once()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 164
+      method: identityOf
+      methodDesc: (Lorg/jwcarman/who/core/service/Resolution;)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:an_expired_key_names_whatever_identity_it_still_resolves_to(org.jwcarman.who.core.service.Resolution,
+        java.util.UUID)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]
+    - line: 175
+      method: recordUse
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredential;Ljava/time/Instant;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_key_used_within_the_interval_issues_no_write()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 175
+      method: recordUse
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredential;Ljava/time/Instant;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_key_used_within_the_interval_issues_no_write()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 189
+      method: succeeded
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Ljava/util/UUID;)Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_demoted_owners_key_loses_the_permission_at_once()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 201
+      method: failed
+      methodDesc: (Lorg/jwcarman/who/core/event/SignInFailureReason;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_bad_checksum_fails_unknown_key_without_a_lookup()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 204
+      method: failed
+      methodDesc: (Lorg/jwcarman/who/core/event/SignInFailureReason;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [50]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[method:a_bad_checksum_fails_unknown_key_without_a_lookup()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 209
+      method: supports
+      methodDesc: (Ljava/lang/Class;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]/[test-template:any_header_is_refused_and_only_a_well_formed_one_is_looked_up(%5BB)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 209
+      method: supports
+      methodDesc: (Ljava/lang/Class;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [6]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+- name: ApiKeyAuthenticationToken.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyAuthenticationToken
+    mutants:
+    - line: 49
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [18]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 59
+      method: getCredentials
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]/[nested-class:Equality]/[method:an_erased_token_is_not_equal_to_one_that_still_holds_its_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 78
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]/[nested-class:Equality]/[method:tokens_with_the_same_key_are_equal()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]
+    - line: 78
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]/[nested-class:Equality]/[method:a_token_is_not_equal_to_another_kind_of_token_with_the_same_fields()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]
+    - line: 78
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]/[nested-class:Equality]/[method:tokens_with_the_same_key_are_equal()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]
+    - line: 78
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]/[nested-class:Equality]/[method:tokens_with_different_keys_are_not_equal()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]
+    - line: 78
+      method: equals
+      methodDesc: (Ljava/lang/Object;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]/[nested-class:Equality]/[method:a_token_is_not_equal_to_another_kind_of_token_with_the_same_fields()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]
+    - line: 83
+      method: hashCode
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest]
+    - line: 89
+      method: eraseCredentials
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [4]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyAuthenticationTokenTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+- name: ApiKeyBodies.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyBodies
+    mutants:
+    - line: 46
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [7]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 46
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [7]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 57
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[method:a_body_of_unstated_length_is_read_up_to_the_limit()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 57
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[method:a_body_of_unstated_length_over_the_limit_is_too_large()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 66
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [76]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[method:a_body_of_unstated_length_is_read_up_to_the_limit()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 66
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [79]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[test-template:json_that_is_not_an_object_is_refused(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 69
+      method: read
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [92]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[method:a_body_of_unstated_length_is_read_up_to_the_limit()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 74
+      method: requiredString
+      methodDesc: (Ltools/jackson/databind/JsonNode;Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 74
+      method: requiredString
+      methodDesc: (Ltools/jackson/databind/JsonNode;Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[test-template:a_required_string_that_is_missing_or_not_a_string_is_refused(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 77
+      method: requiredString
+      methodDesc: (Ltools/jackson/databind/JsonNode;Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 82
+      method: duration
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 91
+      method: scopes
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 91
+      method: scopes
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[test-template:scopes_that_are_not_an_array_of_strings_are_refused(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 96
+      method: scopes
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyBodiesTest]/[nested-class:Reading]/[test-template:scopes_that_are_not_an_array_of_strings_are_refused(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyBodiesTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 96
+      method: scopes
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyBodiesTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 101
+      method: scopes
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [71]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: ApiKeyCannotManageKeysException.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyCannotManageKeysException
+    mutants:
+    - line: 46
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:an_api_key_beside_a_session_cookie_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: ApiKeyCredential.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyCredential
+    mutants:
+    - line: 75
+      method: expiredAt
+      methodDesc: (Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest]/[test-template:an_expired_key_names_whatever_identity_it_still_resolves_to(org.jwcarman.who.core.service.Resolution,
+        java.util.UUID)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 75
+      method: expiredAt
+      methodDesc: (Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[nested-class:Finding_one_owned_key]/[method:finds_the_owners_key_without_its_secret()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 85
+      method: kind
+      methodDesc: ()Lorg/jwcarman/who/core/event/CredentialKind;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:findDescribesTheCredentialAsAnApiKeyLabelledWithItsName()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 95
+      method: label
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:findDescribesTheCredentialAsAnApiKeyLabelledWithItsName()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+- name: ApiKeyFormat.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyFormat
+    mutants:
+    - line: 59
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:a_bad_prefix_is_refused(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 59
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:a_bad_prefix_is_refused(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 63
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [22]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyFormatTest]
+    - line: 63
+      method: <init>
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [22]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyFormatTest]
+    - line: 76
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 76
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 77
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:two_keys_differ()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 78
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 79
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [37]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 79
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [37]
+      status: TIMED_OUT
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 80
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 84
+      method: generate
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [68]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 95
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_key_made_under_another_prefix_still_looks_valid()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 95
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:text_that_is_not_a_key_does_not_look_valid(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 95
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [8]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 95
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_key_made_under_another_prefix_still_looks_valid()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 96
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:text_that_is_not_a_key_does_not_look_valid(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest]
+    - line: 98
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:text_that_is_not_a_key_does_not_look_valid(java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 99
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_key_made_under_another_prefix_still_looks_valid()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 99
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [31]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 100
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [40]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 100
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_key_made_under_another_prefix_still_looks_valid()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 101
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:text_that_is_not_a_key_does_not_look_valid(java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 103
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:text_that_is_not_a_key_does_not_look_valid(java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 104
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_key_made_under_another_prefix_still_looks_valid()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 104
+      method: looksValid
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[test-template:text_that_is_not_a_key_does_not_look_valid(java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest]
+    - line: 109
+      method: checksum
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_changed_character_fails_the_checksum()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 112
+      method: checksum
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 112
+      method: checksum
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 113
+      method: checksum
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 114
+      method: checksum
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyEventsTest]/[nested-class:Resolving_a_key]/[method:a_missing_resolution_is_treated_as_not_linked()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 116
+      method: checksum
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [64]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyFormatTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyFormatTest]/[method:a_generated_key_is_prefix_plus_36_base62_characters()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyFormatTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyFormatTest,
+        org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: ApiKeyLoginMethod.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyLoginMethod
+    mutants:
+    - line: 59
+      method: carriesCredential
+      methodDesc: ()Lorg/springframework/security/web/util/matcher/RequestMatcher;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_without_the_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 59
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_signed_out_request_with_a_key_presents_it_and_is_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 59
+      method: lambda$carriesCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_without_the_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 70
+      method: presentsCredential
+      methodDesc: ()Lorg/springframework/security/web/util/matcher/RequestMatcher;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_blank_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 72
+      method: lambda$presentsCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_already_signed_in_still_presents_its_key_but_is_not_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 72
+      method: lambda$presentsCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_without_the_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 72
+      method: lambda$presentsCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_request_already_signed_in_still_presents_its_key_but_is_not_carried_by_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 72
+      method: lambda$presentsCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_blank_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 72
+      method: lambda$presentsCredential$0
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[nested-class:Presenting_a_key]/[method:a_blank_header_presents_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+    - line: 78
+      method: name
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyLoginMethodTest]/[method:is_named_api_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyLoginMethodTest]
+- name: ApiKeyNotFoundException.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyNotFoundException
+    mutants:
+    - line: 41
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_without_a_key_is_not_found()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: ApiKeyService.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyService
+    mutants:
+    - line: 102
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredentialRepository;Lorg/jwcarman/who/core/repository/CredentialIdentityRepository;Lorg/jwcarman/who/core/spi/PermissionsResolver;Lorg/jwcarman/who/apikey/ApiKeyFormat;Ljava/time/Duration;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:a_non_positive_maximum_is_refused(long)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 102
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredentialRepository;Lorg/jwcarman/who/core/repository/CredentialIdentityRepository;Lorg/jwcarman/who/core/spi/PermissionsResolver;Lorg/jwcarman/who/apikey/ApiKeyFormat;Ljava/time/Duration;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [58]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:a_non_positive_maximum_is_refused(long)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 126
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 126
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 129
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [43]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 129
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 133
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [56]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 133
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 136
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [75]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:a_lifetime_of_exactly_the_maximum_is_allowed()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 136
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [75]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 140
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [93]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 140
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [93]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [108]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [108]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: lambda$create$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: lambda$create$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#7]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: lambda$create$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: lambda$create$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 143
+      method: lambda$create$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 146
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [123]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#9]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 146
+      method: lambda$create$1
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [6]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 146
+      method: lambda$create$1
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#9]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 146
+      method: lambda$create$1
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 151
+      method: lambda$create$2
+      methodDesc: (Ljava/util/Set;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#10]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 151
+      method: lambda$create$2
+      methodDesc: (Ljava/util/Set;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 152
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [153]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[test-template:create_refuses(java.lang.String,
+        java.lang.String, java.time.Duration, java.util.Set, java.lang.String)]/[test-template-invocation:#10]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 152
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [153]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 156
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [176]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 168
+      method: findByIdentity
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:find_by_identity_marks_an_expired_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 191
+      method: findOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[nested-class:Finding_one_owned_key]/[method:finds_nothing_for_another_identity()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 191
+      method: findOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[nested-class:Finding_one_owned_key]/[method:finds_the_owners_key_without_its_secret()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 195
+      method: findOwnedBy
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[nested-class:Finding_one_owned_key]/[method:finds_the_owners_key_without_its_secret()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceUnitTest, org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 199
+      method: listed
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredential;Ljava/time/Instant;)Lorg/jwcarman/who/apikey/ApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:find_by_identity_marks_an_expired_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 226
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_keeps_an_earlier_expiry()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 226
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[method:rotate_refuses_a_negative_overlap()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 226
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_keeps_an_earlier_expiry()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 226
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_refuses_an_overlap_over_seven_days()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 233
+      method: lambda$rotate$0
+      methodDesc: (Ljava/util/UUID;)Ljava/lang/IllegalArgumentException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_refuses_a_gone_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest]
+    - line: 237
+      method: lambda$rotate$1
+      methodDesc: (Ljava/util/UUID;)Ljava/lang/IllegalArgumentException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[method:rotate_refuses_a_key_that_belongs_to_no_one()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceUnitTest]
+    - line: 239
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [76]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 239
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [76]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_keeps_an_earlier_expiry()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 243
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [101]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 243
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [101]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[method:a_rotated_key_lives_at_most_the_maximum()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 248
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [118]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[method:a_key_revoked_or_expired_during_rotation_gets_no_replacement()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 248
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [118]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_keeps_an_earlier_expiry()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 251
+      method: rotate
+      methodDesc: (Ljava/util/UUID;Ljava/time/Duration;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [139]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:rotate_copies_name_scopes_and_lifetime_and_expires_the_old_key_after_the_overlap()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 261
+      method: issue
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:create_links_the_key_to_its_identity()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 262
+      method: issue
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [64]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[method:rotate_publishes_credential_added_for_the_new_key_only()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 264
+      method: issue
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;Ljava/time/Duration;Ljava/util/Set;)Lorg/jwcarman/who/apikey/NewApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [82]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 287
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:revoke_removes_the_key_its_scopes_and_its_link()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 287
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:revoke_leaves_a_linked_non_api_key_credential_alone()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 288
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:revoke_removes_the_key_its_scopes_and_its_link()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 289
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyEventsTest]/[nested-class:Managing_keys]/[method:create_and_revoke_publish_credential_events()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 291
+      method: lambda$revoke$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/Optional;Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyEventsTest]/[nested-class:Managing_keys]/[method:create_and_revoke_publish_credential_events()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 302
+      method: sha256Hex
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:two_creates_make_different_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyAuthenticationProviderTest, org.jwcarman.who.apikey.ApiKeyChainTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyHeaderFuzzTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.ApiKeyServiceUnitTest,
+        org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: ApiKeyView.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeyView
+    mutants:
+    - line: 49
+      method: of
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKey;)Lorg/jwcarman/who/apikey/ApiKeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_answers_the_key_in_use()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 55
+      method: of
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKey;)Lorg/jwcarman/who/apikey/ApiKeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_answers_the_key_in_use()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 55
+      method: of
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKey;)Lorg/jwcarman/who/apikey/ApiKeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Listing]/[method:shows_when_a_key_was_last_used()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: ApiKeysController.java
+  classes:
+  - name: org.jwcarman.who.apikey.ApiKeysController
+    mutants:
+    - line: 124
+      method: list
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Listing]/[method:a_bearer_token_may_list()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 142
+      method: create
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/CreatedApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 167
+      method: rotate
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/CreatedApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Rotating]/[method:rotation_returns_a_new_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 183
+      method: revoke
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Revoking]/[method:revokes_the_callers_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 195
+      method: current
+      methodDesc: ()Lorg/jwcarman/who/apikey/ApiKeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_answers_the_key_in_use()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 198
+      method: lambda$current$0
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;Lorg/jwcarman/who/core/event/SignInMethod;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_answers_the_key_in_use()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 199
+      method: lambda$current$1
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_answers_the_key_in_use()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 206
+      method: signedIn
+      methodDesc: ()Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 206
+      method: signedIn
+      methodDesc: ()Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:current_signed_out_is_unauthorized()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 209
+      method: signedIn
+      methodDesc: ()Lorg/jwcarman/who/spring/security/WhoAuthenticationToken;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 221
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 221
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [117]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Listing]/[method:a_bearer_token_may_list()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 223
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:an_api_key_beside_a_session_cookie_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 223
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Listing]/[method:a_bearer_token_may_list()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [83]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:an_api_key_beside_a_session_cookie_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [83]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [89]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_session_with_an_ignored_key_beside_it_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [89]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [95]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [95]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [101]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 225
+      method: manager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [101]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 236
+      method: recentManager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_stale_browser_must_reauthenticate_and_makes_no_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 236
+      method: recentManager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_stale_browser_must_reauthenticate_and_makes_no_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 239
+      method: recentManager
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/apikey/ApiKeysController$Caller;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 248
+      method: refusal
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoCaller;)Lorg/springframework/security/access/AccessDeniedException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:an_api_key_beside_a_session_cookie_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 248
+      method: refusal
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoCaller;)Lorg/springframework/security/access/AccessDeniedException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 248
+      method: refusal
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoCaller;)Lorg/springframework/security/access/AccessDeniedException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Api_keys]/[method:a_sign_in_that_is_no_session_bearer_token_or_key_cannot_manage_keys()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 259
+      method: owned
+      methodDesc: (Ljava/lang/String;Ljava/util/UUID;)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Rotating]/[method:a_bearer_token_may_rotate()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 260
+      method: lambda$owned$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Rotating]/[method:a_bearer_token_may_rotate()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 260
+      method: lambda$owned$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Rotating]/[method:an_unknown_id_is_not_found_just_the_same()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 266
+      method: parse
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Rotating]/[method:a_bearer_token_may_rotate()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: CreatedApiKey.java
+  classes:
+  - name: org.jwcarman.who.apikey.CreatedApiKey
+    mutants:
+    - line: 40
+      method: of
+      methodDesc: (Lorg/jwcarman/who/apikey/NewApiKey;)Lorg/jwcarman/who/apikey/CreatedApiKey;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_bearer_token_needs_no_recent_sign_in()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+    - line: 55
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[method:the_created_answer_never_shows_the_key_in_to_string()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: InvalidApiKeyRequestException.java
+  classes:
+  - name: org.jwcarman.who.apikey.InvalidApiKeyRequestException
+    mutants:
+    - line: 47
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeysControllerTest]/[nested-class:Creating]/[method:a_body_that_is_not_json_is_bad_request()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeysControllerTest]
+- name: JdbcApiKeyCredentialRepository.java
+  classes:
+  - name: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepository
+    mutants:
+    - line: 74
+      method: findByKeyHash
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:savesAndFindsByKeyHash()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 84
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:findByIdFindsTheCredential()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 123
+      method: save
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyCredential;)Lorg/jwcarman/who/apikey/ApiKeyCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [115]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:deleting_a_key_deletes_its_scopes()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 128
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:touch_of_a_gone_key_writes_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 137
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:touch_of_a_gone_key_writes_nothing()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 137
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:touch_writes_after_it()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 143
+      method: expireBy
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:shortening_a_gone_or_expired_key_reports_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest]
+    - line: 154
+      method: expireBy
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:shortening_a_gone_or_expired_key_reports_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest]
+    - line: 154
+      method: expireBy
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceTest]/[method:shortening_a_key_never_lengthens_it()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceTest]
+    - line: 166
+      method: withScopes
+      methodDesc: (Lorg/jwcarman/who/apikey/JdbcApiKeyCredentialRepository$Row;)Lorg/jwcarman/who/apikey/ApiKeyCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:savesAndFindsByKeyHash()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 176
+      method: offset
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:deleting_a_key_deletes_its_scopes()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 176
+      method: offset
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:deleting_a_key_deletes_its_scopes()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 176
+      method: offset
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:deleting_a_key_deletes_its_scopes()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest, org.jwcarman.who.apikey.ApiKeyServiceTest,
+        org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 181
+      method: deleteById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:removeOfAnotherModulesCredentialDeletesNothing()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 184
+      method: deleteById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:removeOfAnotherModulesCredentialDeletesNothing()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 184
+      method: deleteById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:deleteByIdRemovesCredential()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyEventsTest, org.jwcarman.who.apikey.ApiKeyLastUsedConcurrencyTest,
+        org.jwcarman.who.apikey.ApiKeyServiceTest, org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 190
+      method: remove
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:removeDeletesTheCredentialItOwns()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 190
+      method: remove
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:removeOfAnotherModulesCredentialDeletesNothing()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 196
+      method: find
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:findDescribesTheCredentialAsAnApiKeyLabelledWithItsName()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+    - line: 201
+      method: removeUnlinked
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]/[method:removeUnlinkedDeletesOnlyUnlinkedCredentials()]
+      killingTestClass: org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.apikey.JdbcApiKeyCredentialRepositoryTest]
+- name: NewApiKey.java
+  classes:
+  - name: org.jwcarman.who.apikey.NewApiKey
+    mutants:
+    - line: 52
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyServiceUnitTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyServiceUnitTest]/[method:new_api_key_to_string_leaves_out_the_key()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyServiceUnitTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyServiceUnitTest]
+- name: WhoApiKeySecurity.java
+  classes:
+  - name: org.jwcarman.who.apikey.WhoApiKeySecurity
+    mutants:
+    - line: 49
+      method: apiKey
+      methodDesc: ()Lorg/jwcarman/who/apikey/WhoApiKeySecurity$ApiKeyConfigurer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyChainTest]/[method:keyIsIgnoredOnAChainWithoutIt()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyChainTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest]
+    - line: 59
+      method: apiKey
+      methodDesc: (Lorg/jwcarman/who/apikey/ApiKeyAuthenticationFilter;)Lorg/jwcarman/who/apikey/WhoApiKeySecurity$ApiKeyConfigurer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.WhoApiKeySecurityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.WhoApiKeySecurityTest]/[method:an_explicit_filter_is_added_as_it_is_when_the_chain_has_no_application_context()]
+      killingTestClass: org.jwcarman.who.apikey.WhoApiKeySecurityTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.WhoApiKeySecurityTest]
+  - name: org.jwcarman.who.apikey.WhoApiKeySecurity$ApiKeyConfigurer
+    mutants:
+    - line: 76
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.ApiKeyChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.ApiKeyChainTest]/[method:keyIsIgnoredOnAChainWithoutIt()]
+      killingTestClass: org.jwcarman.who.apikey.ApiKeyChainTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.WhoApiKeySecurityTest]
+    - line: 76
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.WhoApiKeySecurityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.WhoApiKeySecurityTest]/[method:an_explicit_filter_is_added_as_it_is_when_the_chain_has_no_application_context()]
+      killingTestClass: org.jwcarman.who.apikey.WhoApiKeySecurityTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.WhoApiKeySecurityTest]
+    - line: 77
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.WhoApiKeySecurityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.WhoApiKeySecurityTest]/[method:an_explicit_filter_is_wired_from_the_application_context_when_there_is_one()]
+      killingTestClass: org.jwcarman.who.apikey.WhoApiKeySecurityTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.WhoApiKeySecurityTest]
+    - line: 77
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.WhoApiKeySecurityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.WhoApiKeySecurityTest]/[method:an_explicit_filter_is_added_as_it_is_when_the_chain_has_no_application_context()]
+      killingTestClass: org.jwcarman.who.apikey.WhoApiKeySecurityTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.WhoApiKeySecurityTest]
+    - line: 78
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.apikey.WhoApiKeySecurityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.apikey.WhoApiKeySecurityTest]/[method:an_explicit_filter_is_wired_from_the_application_context_when_there_is_one()]
+      killingTestClass: org.jwcarman.who.apikey.WhoApiKeySecurityTest
+      coveringTestClasses: [org.jwcarman.who.apikey.ApiKeyAuthenticationFilterTest,
+        org.jwcarman.who.apikey.ApiKeyChainTest, org.jwcarman.who.apikey.ApiKeyEventsTest,
+        org.jwcarman.who.apikey.WhoApiKeySecurityTest]

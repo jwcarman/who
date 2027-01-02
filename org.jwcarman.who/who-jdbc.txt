@@ -1,0 +1,435 @@
+classPath:
+- {name: org.jwcarman.who.jdbc.AbstractJdbcTest, hash: 1141404284, hierarchicalHash: 4408727c}
+- {name: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepository, hash: 2072904100, hierarchicalHash: 7b8e01a4}
+- {name: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest, hash: 4091692815,
+  hierarchicalHash: 137eab98b}
+- {name: org.jwcarman.who.jdbc.JdbcIdentityRepository, hash: 2040480416, hierarchicalHash: 799f42a0}
+- {name: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest, hash: 1399031418, hierarchicalHash: 976bf8f6}
+- {name: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest$Locking, hash: 1700602585,
+  hierarchicalHash: b8c0a953}
+- {name: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest$Paging, hash: 1739866286,
+  hierarchicalHash: bb17c728}
+- {name: org.jwcarman.who.jdbc.JdbcSessionRecordRepository, hash: 295418286, hierarchicalHash: 119bb9ae}
+- {name: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest, hash: 1032611988, hierarchicalHash: 8194db10}
+files:
+- name: JdbcCredentialIdentityRepository.java
+  classes:
+  - name: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepository
+    mutants:
+    - line: 47
+      method: findIdentityIdByCredentialId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]/[method:linkMapsCredentialToIdentity()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]
+    - line: 50
+      method: lambda$findIdentityIdByCredentialId$0
+      methodDesc: (Ljava/sql/ResultSet;I)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]/[method:linkMapsCredentialToIdentity()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]
+    - line: 56
+      method: findCredentialIdsByIdentityId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]/[method:findCredentialIdsByIdentityIdReturnsOnlyThatIdentitysCredentials()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]
+    - line: 59
+      method: lambda$findCredentialIdsByIdentityId$0
+      methodDesc: (Ljava/sql/ResultSet;I)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]/[method:findCredentialIdsByIdentityIdReturnsOnlyThatIdentitysCredentials()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest]
+- name: JdbcIdentityRepository.java
+  classes:
+  - name: org.jwcarman.who.jdbc.JdbcIdentityRepository
+    mutants:
+    - line: 97
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:upsertUpdatesStatusOnConflict()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 106
+      method: lockById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Locking]/[method:returns_the_identity()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 121
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:an_empty_id_set_matches_none()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 121
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:a_negative_page_or_a_size_below_one_is_refused()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 124
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 124
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:a_negative_page_or_a_size_below_one_is_refused()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 127
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [34]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 127
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 130
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [88]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 131
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:filters_by_role_without_listing_its_holders()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 131
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 132
+      method: findPage
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;II)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [74]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:pages_oldest_first_then_by_id()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 141
+      method: count
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 141
+      method: count
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 144
+      method: count
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 145
+      method: count
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:filters_by_role_without_listing_its_holders()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 145
+      method: count
+      methodDesc: (Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 162
+      method: withFilters
+      methodDesc: (Lorg/springframework/jdbc/core/simple/JdbcClient$StatementSpec;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)Lorg/springframework/jdbc/core/simple/JdbcClient$StatementSpec;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:filters_by_role_without_listing_its_holders()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 162
+      method: withFilters
+      methodDesc: (Lorg/springframework/jdbc/core/simple/JdbcClient$StatementSpec;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)Lorg/springframework/jdbc/core/simple/JdbcClient$StatementSpec;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 165
+      method: withFilters
+      methodDesc: (Lorg/springframework/jdbc/core/simple/JdbcClient$StatementSpec;Ljava/util/Optional;Ljava/util/Optional;Ljava/util/Optional;)Lorg/springframework/jdbc/core/simple/JdbcClient$StatementSpec;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [50]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:without_filters_every_identity_counts()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 167
+      method: lambda$withFilters$0
+      methodDesc: (Ljava/util/Set;)[Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:filters_by_status()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 167
+      method: lambda$withFilters$1
+      methodDesc: (I)[Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Paging]/[method:filters_by_status()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 167
+      method: lambda$withFilters$2
+      methodDesc: ()[Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 184
+      method: save
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[nested-class:Locking]/[method:holds_the_row_until_the_transaction_ends()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcCredentialIdentityRepositoryTest,
+        org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest, org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 195
+      method: existsById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:existsByIdReturnsFalseWhenIdentityAbsent()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 195
+      method: existsById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:existsByIdReturnsTrueWhenIdentityExists()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 195
+      method: existsById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:existsByIdReturnsFalseWhenIdentityAbsent()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 205
+      method: changeStatus
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/IdentityStatus;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:change_status_is_atomic_under_concurrency()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 211
+      method: changeStatus
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/IdentityStatus;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:change_status_is_atomic_under_concurrency()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+    - line: 211
+      method: changeStatus
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/IdentityStatus;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]/[method:change_status_is_atomic_under_concurrency()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcIdentityRepositoryTest]
+- name: JdbcSessionRecordRepository.java
+  classes:
+  - name: org.jwcarman.who.jdbc.JdbcSessionRecordRepository
+    mutants:
+    - line: 68
+      method: utc
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:deleting_the_identity_deletes_its_sessions()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 68
+      method: utc
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:deleting_the_identity_deletes_its_sessions()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 68
+      method: utc
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:deleting_the_identity_deletes_its_sessions()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 95
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:a_session_without_a_user_agent_round_trips()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 104
+      method: findLiveByIdentity
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:live_sessions_are_newest_first_and_skip_ended_and_idle()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 122
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:an_ended_session_is_not_touched()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 131
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:touch_writes_only_once_per_interval()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 131
+      method: touch
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:an_ended_session_is_not_touched()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 137
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:ending_is_once()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 141
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:ending_is_once()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 141
+      method: end
+      methodDesc: (Ljava/util/UUID;Ljava/time/Instant;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:ending_is_once()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]
+    - line: 147
+      method: deleteDead
+      methodDesc: (Ljava/time/Instant;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]/[method:delete_dead_takes_at_most_the_limit()]
+      killingTestClass: org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.jdbc.JdbcSessionRecordRepositoryTest]

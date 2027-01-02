@@ -1,0 +1,102 @@
+classPath:
+- {name: org.jwcarman.who.email.smtp.SmtpWhoEmailSender, hash: 3470206285, hierarchicalHash: ced7254d}
+- {name: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest, hash: 378747512, hierarchicalHash: 16933a78}
+- {name: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest$Hello, hash: 742761373,
+  hierarchicalHash: 42d8de15}
+- {name: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest$Send, hash: 3153789109,
+  hierarchicalHash: d28e3b2d}
+files:
+- name: SmtpWhoEmailSender.java
+  classes:
+  - name: org.jwcarman.who.email.smtp.SmtpWhoEmailSender
+    mutants:
+    - line: 59
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:html_adds_an_html_alternative_to_the_text()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 59
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:text_only_is_a_single_part()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 60
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:from_to_and_subject_are_set()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 61
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:from_to_and_subject_are_set()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 62
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:from_to_and_subject_are_set()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 64
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:a_send_failure_propagates()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 64
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:html_adds_an_html_alternative_to_the_text()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 65
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [57]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:text_only_is_a_single_part()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 67
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [66]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:html_adds_an_html_alternative_to_the_text()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]
+    - line: 73
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/OutgoingEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [94]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]/[nested-class:Send]/[method:a_send_failure_propagates()]
+      killingTestClass: org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest
+      coveringTestClasses: [org.jwcarman.who.email.smtp.SmtpWhoEmailSenderTest]

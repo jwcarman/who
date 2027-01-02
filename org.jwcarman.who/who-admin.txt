@@ -1,0 +1,1390 @@
+classPath:
+- {name: org.jwcarman.who.admin.AdminBodies, hash: 1251913792, hierarchicalHash: 4a9eb040}
+- {name: org.jwcarman.who.admin.AdminBodiesTest, hash: 3196434535, hierarchicalHash: be85b867}
+- {name: org.jwcarman.who.admin.AdminBodiesTest$1, hash: 2629840104, hierarchicalHash: 20e0b63df}
+- {name: org.jwcarman.who.admin.AdminBodiesTest$1$1, hash: 3253743112, hierarchicalHash: 1b154a781}
+- {name: org.jwcarman.who.admin.AdminBodiesTest$2, hash: 2591539199, hierarchicalHash: 20bc2f6f6}
+- {name: org.jwcarman.who.admin.AdminGate, hash: 2915179840, hierarchicalHash: adc21d40}
+- {name: org.jwcarman.who.admin.CreatedInvitation, hash: 1143092501, hierarchicalHash: '44223515'}
+- {name: org.jwcarman.who.admin.EmailLinkIdentityEmails, hash: 2856086961, hierarchicalHash: aa3c6db1}
+- {name: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest, hash: 3092427519, hierarchicalHash: b852b2ff}
+- {name: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest$Finding_an_identity_by_address,
+  hash: 3834604076, hierarchicalHash: 19ce21d2b}
+- {name: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest$Listing_an_identitys_addresses,
+  hash: 2544944860, hierarchicalHash: 1500379db}
+- {name: org.jwcarman.who.admin.IdentitiesController, hash: 1002534750, hierarchicalHash: 3bc1775e}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest, hash: 3006800772, hierarchicalHash: b3382384}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$1, hash: 3656979347, hierarchicalHash: 18d313717}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Emails, hash: 4252496401, hierarchicalHash: 1b0b01595}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Identities, hash: 4203335643,
+  hierarchicalHash: 1adc1f35f}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Last_admin, hash: 3882986448,
+  hierarchicalHash: 19aa9cf54}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Listing, hash: 2860171850,
+  hierarchicalHash: 15db2e5ce}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$MutableClock, hash: 2967720906,
+  hierarchicalHash: 1641bf74e}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$One_identity, hash: 1863895992,
+  hierarchicalHash: 12250ef3c}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Outranking, hash: 618944591,
+  hierarchicalHash: d81c7bd3}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Permissions, hash: 3107709008,
+  hierarchicalHash: 16c7403d4}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Recent_sign_in, hash: 1551135215,
+  hierarchicalHash: 10fac9573}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Role_grants, hash: 2955945447,
+  hierarchicalHash: 16368496b}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Roles, hash: 317937902, hierarchicalHash: c62b7c72}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Signed_out, hash: 1295509315,
+  hierarchicalHash: 100700ac7}
+- {name: org.jwcarman.who.admin.IdentitiesControllerTest$Status, hash: 1750866396, hierarchicalHash: 11b943d60}
+- {name: org.jwcarman.who.admin.IdentityEmails, hash: 1373402156, hierarchicalHash: 51dc742c}
+- {name: org.jwcarman.who.admin.IdentityNotFoundException, hash: 1434178030, hierarchicalHash: 557bd1ee}
+- {name: org.jwcarman.who.admin.IdentityOutranksCallerException, hash: 851962481, hierarchicalHash: 32c7ea71}
+- {name: org.jwcarman.who.admin.IdentityPage, hash: 1612032176, hierarchicalHash: 6015a8b0}
+- {name: org.jwcarman.who.admin.IdentityView, hash: 3344645583, hierarchicalHash: c75b3dcf}
+- {name: org.jwcarman.who.admin.InvalidAdminRequestException, hash: 63821737, hierarchicalHash: 3cdd7a9}
+- {name: org.jwcarman.who.admin.InvitationsController, hash: 743632151, hierarchicalHash: 2c52ed17}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest, hash: 1900293643, hierarchicalHash: 71442e0b}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest$Authorization, hash: 4152605609,
+  hierarchicalHash: 168c7e9b4}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest$Bad_requests, hash: 592171439,
+  hierarchicalHash: 948fffba}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest$Inviting, hash: 1448123842,
+  hierarchicalHash: c794cbcd}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest$MutableClock, hash: 1558566339,
+  hierarchicalHash: ce2a03ce}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest$Role_grants, hash: 829570322,
+  hierarchicalHash: a2b66b1d}
+- {name: org.jwcarman.who.admin.InvitationsControllerTest$Unprocessable, hash: 651742521,
+  hierarchicalHash: 981cfb44}
+- {name: org.jwcarman.who.admin.LastAdminException, hash: 176870248, hierarchicalHash: a8ad368}
+- {name: org.jwcarman.who.admin.LastAdminGuard, hash: 2479767581, hierarchicalHash: 93ce401d}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest, hash: 1441976823, hierarchicalHash: 55f2d1f7}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$A_change_that_fails, hash: 3920378585,
+  hierarchicalHash: 13f9f0cd0}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$Asked, hash: 2655157371, hierarchicalHash: f4354e72}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$Enforcing, hash: 1130291973, hierarchicalHash: 9951b4fc}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$Isolation, hash: 590516529, hierarchicalHash: '79256328'}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$One_of_two_holders, hash: 4149759356,
+  hierarchicalHash: 14d4b1f73}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$The_only_holder, hash: 3352196988,
+  hierarchicalHash: 11dc14973}
+- {name: org.jwcarman.who.admin.LastAdminGuardTest$With_no_holders, hash: 3970889150,
+  hierarchicalHash: 142a1c7b5}
+- {name: org.jwcarman.who.admin.PermissionRequiredException, hash: 1110928835, hierarchicalHash: 42376dc3}
+- {name: org.jwcarman.who.admin.RoleGrantForbiddenException, hash: 1400955434, hierarchicalHash: 5380e22a}
+- {name: org.jwcarman.who.admin.RoleGrants, hash: 275615343, hierarchicalHash: 106d8e6f}
+- {name: org.jwcarman.who.admin.RoleView, hash: 2063762742, hierarchicalHash: 7b028536}
+- {name: org.jwcarman.who.admin.RolesController, hash: 165496528, hierarchicalHash: 9dd46d0}
+- {name: org.jwcarman.who.admin.SelfDeactivationException, hash: 860674196, hierarchicalHash: 334cd894}
+- {name: org.jwcarman.who.admin.UnknownRoleException, hash: 1514129413, hierarchicalHash: 5a3fc805}
+- {name: org.jwcarman.who.admin.WhoAdminPermissions, hash: 2507306314, hierarchicalHash: 9572754a}
+files:
+- name: AdminBodies.java
+  classes:
+  - name: org.jwcarman.who.admin.AdminBodies
+    mutants:
+    - line: 45
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.AdminBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.AdminBodiesTest]/[method:a_body_of_the_largest_size_is_read()]
+      killingTestClass: org.jwcarman.who.admin.AdminBodiesTest
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 45
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [7]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 56
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.AdminBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.AdminBodiesTest]/[method:a_body_of_the_largest_size_is_read()]
+      killingTestClass: org.jwcarman.who.admin.AdminBodiesTest
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 56
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.AdminBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.AdminBodiesTest]/[method:a_body_that_hides_its_length_is_still_refused_when_too_large()]
+      killingTestClass: org.jwcarman.who.admin.AdminBodiesTest
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 65
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [76]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.AdminBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.AdminBodiesTest]/[method:a_body_of_the_largest_size_is_read()]
+      killingTestClass: org.jwcarman.who.admin.AdminBodiesTest
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 65
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [79]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 68
+      method: readObject
+      methodDesc: (Ltools/jackson/databind/json/JsonMapper;Ljakarta/servlet/http/HttpServletRequest;)Ltools/jackson/databind/JsonNode;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [92]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.AdminBodiesTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.AdminBodiesTest]/[method:a_body_of_the_largest_size_is_read()]
+      killingTestClass: org.jwcarman.who.admin.AdminBodiesTest
+      coveringTestClasses: [org.jwcarman.who.admin.AdminBodiesTest, org.jwcarman.who.admin.IdentitiesControllerTest,
+        org.jwcarman.who.admin.InvitationsControllerTest]
+- name: AdminGate.java
+  classes:
+  - name: org.jwcarman.who.admin.AdminGate
+    mutants:
+    - line: 75
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Permissions]/[method:a_bearer_token_may_administer()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 75
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Signed_out]/[method:is_unauthorized()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 78
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Authorization]/[method:permission_is_checked_before_the_body()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 78
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Permissions]/[method:a_bearer_token_may_administer()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 81
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Recent_sign_in]/[method:a_sign_in_no_session_loaded_and_not_stateless_is_not_exempt()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 81
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Recent_sign_in]/[method:a_stale_browser_may_still_read()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 82
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [62]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:null_roles_are_none()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 87
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [90]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Authorization]/[method:a_stale_browser_must_sign_in_again()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 87
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [90]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Authorization]/[method:a_fresh_browser_may_invite()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 91
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [102]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Authorization]/[test-template:a_stale_browser_with_an_ignored_credential_header_cannot_invite(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 91
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [102]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 91
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [108]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Recent_sign_in]/[method:a_sign_in_no_session_loaded_and_not_stateless_is_not_exempt()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 91
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [108]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 91
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [114]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 91
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [114]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 96
+      method: admit
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;Z)Lorg/jwcarman/who/core/domain/WhoPrincipal;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [134]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:null_roles_are_none()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+- name: EmailLinkIdentityEmails.java
+  classes:
+  - name: org.jwcarman.who.admin.EmailLinkIdentityEmails
+    mutants:
+    - line: 51
+      method: findIdentityId
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.EmailLinkIdentityEmailsTest]/[nested-class:Finding_an_identity_by_address]/[method:finds_the_one_that_holds_it_however_the_address_is_typed()]
+      killingTestClass: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest
+      coveringTestClasses: [org.jwcarman.who.admin.EmailLinkIdentityEmailsTest]
+    - line: 53
+      method: lambda$findIdentityId$0
+      methodDesc: (Lorg/jwcarman/who/emaillink/EmailCredential;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.EmailLinkIdentityEmailsTest]/[nested-class:Finding_an_identity_by_address]/[method:finds_the_one_that_holds_it_however_the_address_is_typed()]
+      killingTestClass: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest
+      coveringTestClasses: [org.jwcarman.who.admin.EmailLinkIdentityEmailsTest]
+    - line: 58
+      method: addressesOf
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.EmailLinkIdentityEmailsTest]/[nested-class:Listing_an_identitys_addresses]/[method:lists_each_of_them()]
+      killingTestClass: org.jwcarman.who.admin.EmailLinkIdentityEmailsTest
+      coveringTestClasses: [org.jwcarman.who.admin.EmailLinkIdentityEmailsTest]
+- name: IdentitiesController.java
+  classes:
+  - name: org.jwcarman.who.admin.IdentitiesController
+    mutants:
+    - line: 149
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_unknown_role_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 149
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 153
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [40]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 153
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 153
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:a_page_past_the_last_is_empty()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 153
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:size_above_100_is_bad_request()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 160
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_unknown_role_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 160
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_address_nobody_holds_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 162
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [91]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_unknown_role_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 162
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [91]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:filters_by_status_and_role()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 164
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [101]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_unknown_role_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 170
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [126]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_address_nobody_holds_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 170
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [126]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:a_page_past_the_last_is_empty()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 171
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [131]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:searching_by_email_without_email_sign_in_is_a_bad_request()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 171
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [131]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_address_nobody_holds_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 179
+      method: page
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityPage;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [188]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_address_nobody_holds_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 192
+      method: get
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[method:without_a_guard_shows_no_counts()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 206
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:an_api_key_is_ranked_by_the_permissions_its_scopes_keep()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 209
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[method:cannot_deactivate_oneself()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 209
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [42]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 213
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [82]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[method:cannot_deactivate_oneself()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 216
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [99]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[method:cannot_deactivate_oneself()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 216
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [99]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[test-template:an_identity_deleted_once_found_is_not_found(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 219
+      method: lambda$changeStatus$0
+      methodDesc: (Ljava/util/UUID;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:a_lower_target_may_be_changed()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 219
+      method: lambda$changeStatus$0
+      methodDesc: (Ljava/util/UUID;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [8]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 223
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [134]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 223
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [134]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[method:activating_oneself_changes_nothing()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 227
+      method: changeStatus
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [153]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[method:activating_oneself_changes_nothing()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 246
+      method: assignRole
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:is_checked_after_an_unknown_identity_and_before_the_grant_rule()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 247
+      method: assignRole
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Role_grants]/[method:an_api_key_grants_only_within_its_scopes()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 249
+      method: assignRole
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Role_grants]/[method:a_role_with_no_permissions_may_be_granted()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 272
+      method: removeRole
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:nor_remove_or_assign_the_owners_roles()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 273
+      method: removeRole
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Role_grants]/[method:removing_a_role_is_not_restricted()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 282
+      method: remove
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Last_admin]/[method:cannot_lose_the_role_that_makes_it_one()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 282
+      method: remove
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Last_admin]/[method:does_not_stop_the_removal_of_a_role_that_does_not_manage()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 287
+      method: lambda$remove$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Last_admin]/[method:may_lose_the_role_once_there_is_another()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 287
+      method: lambda$remove$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Last_admin]/[method:removing_the_role_from_someone_without_it_is_done()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 288
+      method: lambda$remove$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Last_admin]/[method:may_lose_the_role_once_there_is_another()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 290
+      method: lambda$remove$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [22]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 295
+      method: remove
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Role_grants]/[method:removing_a_role_is_not_restricted()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 306
+      method: requireNotOutranked
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Lorg/jwcarman/who/core/domain/Identity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:acting_on_oneself_always_passes()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 306
+      method: requireNotOutranked
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Lorg/jwcarman/who/core/domain/Identity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:an_api_key_is_ranked_by_the_permissions_its_scopes_keep()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 309
+      method: requireNotOutranked
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Lorg/jwcarman/who/core/domain/Identity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:an_api_key_is_ranked_by_the_permissions_its_scopes_keep()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 309
+      method: requireNotOutranked
+      methodDesc: (Lorg/jwcarman/who/core/domain/WhoPrincipal;Lorg/jwcarman/who/core/domain/Identity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Roles]/[method:a_removal_raced_by_another_is_still_done()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 319
+      method: view
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[method:without_email_sign_in_shows_no_addresses()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 319
+      method: view
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[method:shows_its_status_roles_addresses_and_credentials()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 320
+      method: view
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[method:without_a_guard_shows_no_counts()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 320
+      method: view
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[method:shows_its_status_roles_addresses_and_credentials()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 321
+      method: view
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/admin/IdentityView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [72]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[method:without_email_sign_in_shows_no_addresses()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 328
+      method: identity
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Roles]/[method:a_removal_raced_by_another_is_still_done()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 335
+      method: role
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Roles]/[method:a_removal_raced_by_another_is_still_done()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 339
+      method: lambda$parameter$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 339
+      method: lambda$parameter$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:blank_parameters_are_as_good_as_none()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 339
+      method: parameter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 344
+      method: intParameter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 344
+      method: intParameter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 345
+      method: intParameter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:an_unknown_role_is_an_empty_page()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 348
+      method: intParameter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljava/lang/String;I)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 356
+      method: status
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/core/domain/IdentityStatus;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:filters_by_status_and_role()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 356
+      method: status
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/core/domain/IdentityStatus;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 357
+      method: status
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/core/domain/IdentityStatus;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[method:filters_by_status_and_role()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+- name: IdentityNotFoundException.java
+  classes:
+  - name: org.jwcarman.who.admin.IdentityNotFoundException
+    mutants:
+    - line: 38
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:One_identity]/[test-template:an_unknown_identity_is_not_found(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+- name: IdentityOutranksCallerException.java
+  classes:
+  - name: org.jwcarman.who.admin.IdentityOutranksCallerException
+    mutants:
+    - line: 43
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Outranking]/[method:an_api_key_is_ranked_by_the_permissions_its_scopes_keep()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+- name: InvalidAdminRequestException.java
+  classes:
+  - name: org.jwcarman.who.admin.InvalidAdminRequestException
+    mutants:
+    - line: 46
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Listing]/[test-template:a_bad_query_is_a_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+- name: InvitationsController.java
+  classes:
+  - name: org.jwcarman.who.admin.InvitationsController
+    mutants:
+    - line: 95
+      method: invite
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/CreatedInvitation;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_beyond_the_callers_permissions_is_forbidden()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 97
+      method: invite
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/admin/CreatedInvitation;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [54]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:a_link_that_was_not_sent_still_answers_created()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 102
+      method: email
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:null_roles_are_none()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 102
+      method: email
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Bad_requests]/[test-template:a_malformed_body_is_bad_request(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 105
+      method: email
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:null_roles_are_none()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 110
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Bad_requests]/[test-template:a_malformed_body_is_bad_request(java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 110
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:null_roles_are_none()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 113
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Bad_requests]/[test-template:a_malformed_body_is_bad_request(java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 113
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_with_no_permissions_may_be_granted()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 118
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [57]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 118
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [57]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_with_no_permissions_may_be_granted()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 123
+      method: roleNames
+      methodDesc: (Ltools/jackson/databind/JsonNode;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [80]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Inviting]/[method:answers_created_with_the_identity_and_whether_the_link_was_sent()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 131
+      method: lambda$roles$0
+      methodDesc: ()Lorg/jwcarman/who/emaillink/InvalidInvitationException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:an_unknown_role_is_bad_request_even_beyond_the_callers_permissions()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 133
+      method: roles
+      methodDesc: (Ljava/util/Set;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_beyond_the_callers_permissions_is_forbidden()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.InvitationsControllerTest]
+- name: LastAdminException.java
+  classes:
+  - name: org.jwcarman.who.admin.LastAdminException
+    mutants:
+    - line: 42
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Last_admin]/[method:cannot_lose_the_role_that_makes_it_one()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+- name: LastAdminGuard.java
+  classes:
+  - name: org.jwcarman.who.admin.LastAdminGuard
+    mutants:
+    - line: 96
+      method: <init>
+      methodDesc: (Lorg/springframework/jdbc/core/simple/JdbcClient;Lorg/springframework/transaction/PlatformTransactionManager;Z)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Isolation]/[method:counts_and_changes_at_read_committed_whatever_the_database_default()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 106
+      method: isEnforcing
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Enforcing]/[method:an_enforcing_guard_says_so()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 106
+      method: isEnforcing
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Enforcing]/[method:one_that_cannot_count_the_holders_refuses_nothing_and_asks_nothing()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 122
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Enforcing]/[method:one_that_cannot_count_the_holders_refuses_nothing_and_asks_nothing()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 140
+      method: removeRole
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Enforcing]/[method:one_that_cannot_count_the_holders_refuses_nothing_and_asks_nothing()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 145
+      method: guarded
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Enforcing]/[method:one_that_cannot_count_the_holders_refuses_nothing_and_asks_nothing()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 145
+      method: guarded
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Isolation]/[method:counts_and_changes_at_read_committed_whatever_the_database_default()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 146
+      method: guarded
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:Enforcing]/[method:one_that_cannot_count_the_holders_refuses_nothing_and_asks_nothing()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 148
+      method: guarded
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 150
+      method: lambda$guarded$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 151
+      method: lambda$guarded$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:cannot_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 151
+      method: lambda$guarded$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 154
+      method: lambda$guarded$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 173
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:cannot_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 173
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 173
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:With_no_holders]/[method:nothing_is_refused()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 173
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:cannot_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 174
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 177
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:may_lose_one_role_while_another_grants_it()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 177
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:cannot_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 177
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:cannot_lose_the_role_that_grants_it()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 177
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:may_lose_one_role_while_another_grants_it()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 177
+      method: wouldLeaveNone
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:may_lose_one_role_while_another_grants_it()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 181
+      method: holdersOtherThan
+      methodDesc: (Ljava/util/UUID;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:One_of_two_holders]/[method:may_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 198
+      method: holds
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:With_no_holders]/[method:nothing_is_refused()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 204
+      method: holds
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:With_no_holders]/[method:nothing_is_refused()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+    - line: 204
+      method: holds
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.LastAdminGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.LastAdminGuardTest]/[nested-class:The_only_holder]/[method:cannot_be_deactivated()]
+      killingTestClass: org.jwcarman.who.admin.LastAdminGuardTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.LastAdminGuardTest]
+- name: PermissionRequiredException.java
+  classes:
+  - name: org.jwcarman.who.admin.PermissionRequiredException
+    mutants:
+    - line: 45
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Authorization]/[method:endpoint_needs_manage_permission()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+- name: RoleGrantForbiddenException.java
+  classes:
+  - name: org.jwcarman.who.admin.RoleGrantForbiddenException
+    mutants:
+    - line: 42
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_beyond_the_callers_permissions_is_forbidden()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+- name: RoleGrants.java
+  classes:
+  - name: org.jwcarman.who.admin.RoleGrants
+    mutants:
+    - line: 48
+      method: requireMayGrant
+      methodDesc: (Lorg/jwcarman/who/rbac/RbacService;Ljava/util/Set;Ljava/util/Collection;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_beyond_the_callers_permissions_is_forbidden()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+    - line: 48
+      method: requireMayGrant
+      methodDesc: (Lorg/jwcarman/who/rbac/RbacService;Ljava/util/Set;Ljava/util/Collection;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.InvitationsControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.InvitationsControllerTest]/[nested-class:Role_grants]/[method:a_role_with_no_permissions_may_be_granted()]
+      killingTestClass: org.jwcarman.who.admin.InvitationsControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest, org.jwcarman.who.admin.InvitationsControllerTest]
+- name: RolesController.java
+  classes:
+  - name: org.jwcarman.who.admin.RolesController
+    mutants:
+    - line: 59
+      method: roles
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Roles]/[method:lists_the_roles_with_their_permissions()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+    - line: 62
+      method: lambda$roles$0
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)Lorg/jwcarman/who/admin/RoleView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Roles]/[method:lists_the_roles_with_their_permissions()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+- name: SelfDeactivationException.java
+  classes:
+  - name: org.jwcarman.who.admin.SelfDeactivationException
+    mutants:
+    - line: 38
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Status]/[method:cannot_deactivate_oneself()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]
+- name: UnknownRoleException.java
+  classes:
+  - name: org.jwcarman.who.admin.UnknownRoleException
+    mutants:
+    - line: 41
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.admin.IdentitiesControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.admin.IdentitiesControllerTest]/[nested-class:Roles]/[method:unknown_role_is_not_found()]
+      killingTestClass: org.jwcarman.who.admin.IdentitiesControllerTest
+      coveringTestClasses: [org.jwcarman.who.admin.IdentitiesControllerTest]

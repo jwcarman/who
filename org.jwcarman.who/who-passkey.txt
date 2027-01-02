@@ -1,0 +1,2504 @@
+classPath:
+- {name: org.jwcarman.who.passkey.AbstractPasskeyTest, hash: 3519969680, hierarchicalHash: d1ce7990}
+- {name: org.jwcarman.who.passkey.EmailPasskeyAddedNotifier, hash: 1751541611, hierarchicalHash: 6866676b}
+- {name: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest, hash: 2544019426, hierarchicalHash: 97a2a7e2}
+- {name: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest$PasskeyAdded, hash: 1035331880,
+  hierarchicalHash: d558910a}
+- {name: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepository, hash: 4022809232,
+  hierarchicalHash: efc73290}
+- {name: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest, hash: 3296957857,
+  hierarchicalHash: 196520f31}
+- {name: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepository, hash: 2604345132, hierarchicalHash: 9b3b272c}
+- {name: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, hash: 1645065551,
+  hierarchicalHash: 133dc2edf}
+- {name: org.jwcarman.who.passkey.PasskeyAddedMessage, hash: 1923990891, hierarchicalHash: 72adc56b}
+- {name: org.jwcarman.who.passkey.PasskeyAddedNotifier, hash: 3586609572, hierarchicalHash: d5c751a4}
+- {name: org.jwcarman.who.passkey.PasskeyCredential, hash: 2436054045, hierarchicalHash: 91333c1d}
+- {name: org.jwcarman.who.passkey.PasskeyCredentialRemover, hash: 227364276, hierarchicalHash: d8d4db4}
+- {name: org.jwcarman.who.passkey.PasskeyCredentialRemoverTest, hash: 3275719516, hierarchicalHash: c33f835c}
+- {name: org.jwcarman.who.passkey.PasskeyCredentialRemoverTest$Removing, hash: 2868654200,
+  hierarchicalHash: 16e3bb3d4}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest, hash: 1656486182, hierarchicalHash: 1348a72b6}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$App, hash: 942917493, hierarchicalHash: 9aefc09b}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$Credentials, hash: 1463984005, hierarchicalHash: b9fe98ab}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$Deleting_the_identity, hash: 977496275,
+  hierarchicalHash: 9cff61f9}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$Deleting_the_user_entity, hash: 2281172287,
+  hierarchicalHash: eab3e665}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$MutableClock, hash: 2848905474,
+  hierarchicalHash: 10c8ad228}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$Registering_late, hash: 1494672276,
+  hierarchicalHash: bbd2dcba}
+- {name: org.jwcarman.who.passkey.PasskeyEventsTest$Signing_in, hash: 1605640325, hierarchicalHash: c27019ab}
+- {name: org.jwcarman.who.passkey.PasskeyFilters, hash: 3680838563, hierarchicalHash: '152491989'}
+- {name: org.jwcarman.who.passkey.PasskeyLoginMethod, hash: 422573900, hierarchicalHash: 192ff74c}
+- {name: org.jwcarman.who.passkey.PasskeyLoginMethodTest, hash: 375163575, hierarchicalHash: e82b0447}
+- {name: org.jwcarman.who.passkey.PasskeyLoginMethodTest$TestApp, hash: 3264062585,
+  hierarchicalHash: d8ea2f30}
+- {name: org.jwcarman.who.passkey.PasskeyNameResolver, hash: 3855908294, hierarchicalHash: e5d47dc6}
+- {name: org.jwcarman.who.passkey.PasskeyNameResolverTest, hash: 3549842161, hierarchicalHash: d3964af1}
+- {name: org.jwcarman.who.passkey.PasskeyNotFoundException, hash: 2766197202, hierarchicalHash: a4e0d1d2}
+- {name: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilter, hash: 1893637983,
+  hierarchicalHash: '104196455'}
+- {name: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest, hash: 1957203758,
+  hierarchicalHash: 74a88f2e}
+- {name: org.jwcarman.who.passkey.PasskeyRegistrationRefused, hash: 234179265, hierarchicalHash: df54ac1}
+- {name: org.jwcarman.who.passkey.PasskeyRegistrationRefusedReason, hash: 3975819018,
+  hierarchicalHash: ecfa2f0a}
+- {name: org.jwcarman.who.passkey.PasskeyService, hash: 362460259, hierarchicalHash: 159ab463}
+- {name: org.jwcarman.who.passkey.PasskeyServiceTest, hash: 2153565911, hierarchicalHash: 1522b4867}
+- {name: org.jwcarman.who.passkey.PasskeySettings, hash: 501225056, hierarchicalHash: 1de01660}
+- {name: org.jwcarman.who.passkey.PasskeySettingsTest, hash: 4230729701, hierarchicalHash: fc2bcfe5}
+- {name: org.jwcarman.who.passkey.PasskeySignInChainTest, hash: 4144575253, hierarchicalHash: 1c8d7aca5}
+- {name: org.jwcarman.who.passkey.PasskeySignInChainTest$App, hash: 2872533172, hierarchicalHash: 1a24093c9}
+- {name: org.jwcarman.who.passkey.PasskeySignInChainTest$App$1, hash: 2805781690, hierarchicalHash: 15274356e}
+- {name: org.jwcarman.who.passkey.PasskeySignInCredentialCounter, hash: 3674736809,
+  hierarchicalHash: db0808a9}
+- {name: org.jwcarman.who.passkey.PasskeySummary, hash: 554177659, hierarchicalHash: 2108147b}
+- {name: org.jwcarman.who.passkey.PasskeyView, hash: 3020321362, hierarchicalHash: b4067252}
+- {name: org.jwcarman.who.passkey.PasskeysController, hash: 86069311, hierarchicalHash: 521503f}
+- {name: org.jwcarman.who.passkey.PasskeysControllerTest, hash: 4284250458, hierarchicalHash: 1d12af2ea}
+- {name: org.jwcarman.who.passkey.PasskeysControllerTest$Listing, hash: 3086003758,
+  hierarchicalHash: 1b74d2788}
+- {name: org.jwcarman.who.passkey.PasskeysControllerTest$MutableClock, hash: 2549604503,
+  hierarchicalHash: 1975459f1}
+- {name: org.jwcarman.who.passkey.PasskeysControllerTest$Removing, hash: 2695598896,
+  hierarchicalHash: 1a0080c8a}
+- {name: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProvider, hash: 602286271,
+  hierarchicalHash: 23e628bf}
+- {name: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, hash: 575150500,
+  hierarchicalHash: f4169334}
+- {name: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest, hash: 2236316152,
+  hierarchicalHash: 854b79f8}
+- {name: org.jwcarman.who.passkey.WhoRelyingPartyOperations, hash: 2867254328, hierarchicalHash: aae6d438}
+- {name: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest, hash: 4267797081, hierarchicalHash: 1d02fe3e9}
+- {name: org.jwcarman.who.passkey.aot.PasskeyRuntimeHints, hash: 2710514873, hierarchicalHash: a18f2cb9}
+- {name: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest, hash: 341618878, hierarchicalHash: 145cb0be}
+- {name: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest$1, hash: 207450567, hierarchicalHash: 20ba2285}
+files:
+- name: EmailPasskeyAddedNotifier.java
+  classes:
+  - name: org.jwcarman.who.passkey.EmailPasskeyAddedNotifier
+    mutants:
+    - line: 57
+      method: lambda$passkeyAdded$0
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest]/[nested-class:PasskeyAdded]/[method:the_built_in_template_keeps_todays_wording()]
+      killingTestClass: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest
+      coveringTestClasses: [org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest]
+    - line: 57
+      method: passkeyAdded
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest]/[nested-class:PasskeyAdded]/[method:the_built_in_template_keeps_todays_wording()]
+      killingTestClass: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest
+      coveringTestClasses: [org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest]
+- name: JdbcWhoPasskeyCredentialRepository.java
+  classes:
+  - name: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepository
+    mutants:
+    - line: 192
+      method: save
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:signInUpdateKeepsCredentialUuidAndLink()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 192
+      method: save
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertForAnUnknownUserHandleFails()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 193
+      method: save
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:signInUpdateKeepsCredentialUuidAndLink()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest]
+    - line: 194
+      method: save
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertForAnUnknownUserHandleFails()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 194
+      method: save
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:signInSaveAfterADeleteDoesNotBringThePasskeyBack()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 195
+      method: save
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertForAnUnknownUserHandleFails()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 208
+      method: registering
+      methodDesc: (Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:notifierIsCalledWithNoTransactionOpen()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 223
+      method: delete
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:signInSaveAfterADeleteDoesNotBringThePasskeyBack()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 232
+      method: lambda$delete$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/passkey/PasskeyCredential;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:signInSaveAfterADeleteDoesNotBringThePasskeyBack()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 233
+      method: lambda$delete$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/passkey/PasskeyCredential;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:deleting_through_the_me_endpoint_publishes_credential_revoked()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 235
+      method: lambda$delete$1
+      methodDesc: (Lorg/jwcarman/who/passkey/PasskeyCredential;Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:deleting_through_the_me_endpoint_publishes_credential_revoked()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 247
+      method: findByCredentialId
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)Lorg/springframework/security/web/webauthn/api/CredentialRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:emptyTransportsRoundTrip()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 257
+      method: findByUserId
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 272
+      method: credentialUuid
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:deletingTheIdentityCascades()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 283
+      method: findPasskey
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Deleting_the_identity]/[method:publishes_one_credential_revoked_for_its_passkey_with_kind_and_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest]
+    - line: 300
+      method: findCredentialId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 318
+      method: findSummariesByIdentityId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyServiceTest]/[method:listReturnsIdsLabelsAndTimes()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 338
+      method: findIdentityIdByCredentialId
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 349
+      method: findPasskeyByCredentialId
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:signInSaveAfterADeleteDoesNotBringThePasskeyBack()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 357
+      method: findCredentialUuid
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:deletingTheIdentityCascades()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 387
+      method: lambda$insert$0
+      methodDesc: ()Ljava/lang/IllegalStateException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertForAnUnknownUserHandleFails()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]
+    - line: 419
+      method: insert
+      methodDesc: (Ljava/lang/String;Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [164]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 423
+      method: writeTransports
+      methodDesc: (Ljava/util/Set;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:emptyTransportsRoundTrip()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 423
+      method: writeTransports
+      methodDesc: (Ljava/util/Set;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 424
+      method: writeTransports
+      methodDesc: (Ljava/util/Set;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:emptyTransportsRoundTrip()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 426
+      method: writeTransports
+      methodDesc: (Ljava/util/Set;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 443
+      method: writeCredentialType
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialType;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 443
+      method: writeCredentialType
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialType;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:noCredentialTypeOrAttestationRoundTrips()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 443
+      method: writeCredentialType
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialType;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 451
+      method: writeBytes
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)[B
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:insertLinksTheCredentialToTheIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 451
+      method: writeBytes
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)[B
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:noCredentialTypeOrAttestationRoundTrips()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 460
+      method: toOffsetDateTime
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:emptyTransportsRoundTrip()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 460
+      method: toOffsetDateTime
+      methodDesc: (Ljava/time/Instant;)Ljava/time/OffsetDateTime;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest]/[method:nullLastUsedReadsBack()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+- name: JdbcWhoPasskeyUserRepository.java
+  classes:
+  - name: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepository
+    mutants:
+    - line: 125
+      method: create
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialUserEntity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:createMakesA64ByteHandleOncePerIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 137
+      method: create
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialUserEntity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [67]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:createTwiceInOneTransactionKeepsTheTransactionUsable()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 168
+      method: findIdentityId
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:createMakesA64ByteHandleOncePerIdentity()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 177
+      method: findById
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialUserEntity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:aMaximumLengthNameRoundTrips()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 193
+      method: findByUsername
+      methodDesc: (Ljava/lang/String;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialUserEntity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:createTwiceInOneTransactionKeepsTheTransactionUsable()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 211
+      method: lambda$save$1
+      methodDesc: ()Ljava/lang/IllegalArgumentException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:saveOfANewEntityNeedsAnIdentityIdName()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]
+    - line: 245
+      method: lambda$delete$0
+      methodDesc: (Ljava/sql/ResultSet;I)Lorg/jwcarman/who/passkey/PasskeyCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:deletingTheUserEntityUnlinksItsPasskeys()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest]
+    - line: 253
+      method: delete
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [62]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Deleting_the_user_entity]/[method:publishes_credential_revoked_for_each_of_its_passkeys()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest]
+    - line: 262
+      method: delete
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [69]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:deletingTheUserEntityUnlinksItsPasskeys()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest]
+    - line: 265
+      method: delete
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/Bytes;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [94]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Deleting_the_user_entity]/[method:publishes_credential_revoked_for_each_of_its_passkeys()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 269
+      method: findByIdentityId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:createTwiceInOneTransactionKeepsTheTransactionUsable()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 278
+      method: parseUuid
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest]/[method:createTwiceInOneTransactionKeepsTheTransactionUsable()]
+      killingTestClass: org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+- name: PasskeyAddedMessage.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyAddedMessage
+    mutants:
+    - line: 44
+      method: template
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest]/[nested-class:PasskeyAdded]/[method:the_built_in_template_keeps_todays_wording()]
+      killingTestClass: org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest
+      coveringTestClasses: [org.jwcarman.who.passkey.EmailPasskeyAddedNotifierTest]
+- name: PasskeyCredential.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyCredential
+    mutants:
+    - line: 56
+      method: kind
+      methodDesc: ()Lorg/jwcarman/who/core/event/CredentialKind;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyServiceTest]/[method:revokeUsesTheCredentialUuid()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 66
+      method: label
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:registering_publishes_credential_added_with_the_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.JdbcWhoPasskeyCredentialRepositoryTest,
+        org.jwcarman.who.passkey.JdbcWhoPasskeyUserRepositoryTest, org.jwcarman.who.passkey.PasskeyEventsTest,
+        org.jwcarman.who.passkey.PasskeyServiceTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+- name: PasskeyCredentialRemover.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyCredentialRemover
+    mutants:
+    - line: 56
+      method: find
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Deleting_the_identity]/[method:publishes_one_credential_revoked_for_its_passkey_with_kind_and_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest]
+    - line: 67
+      method: remove
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyCredentialRemoverTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyCredentialRemoverTest]/[nested-class:Removing]/[method:removes_nothing_by_id()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyCredentialRemoverTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyCredentialRemoverTest,
+        org.jwcarman.who.passkey.PasskeyEventsTest]
+- name: PasskeyFilters.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyFilters
+    mutants:
+    - line: 109
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 111
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [61]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:chainWithoutSessionManagementFailsToBuild()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 116
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [86]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 120
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [108]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 125
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [132]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 128
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [137]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 128
+      method: lambda$configure$1
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:old_path_is_not_served()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 129
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [148]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 132
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [152]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 132
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [152]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 133
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [157]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+    - line: 134
+      method: configure
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [162]
+      status: NO_COVERAGE
+      coveringTestClasses: []
+- name: PasskeyLoginMethod.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyLoginMethod
+    mutants:
+    - line: 121
+      method: publicPaths
+      methodDesc: ()Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:only_signing_in_is_open_to_a_signed_out_browser()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyLoginMethodTest]
+    - line: 127
+      method: signInOptions
+      methodDesc: ()Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:passkey_sign_in_is_offered()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyLoginMethodTest]
+    - line: 137
+      method: lambda$configure$0
+      methodDesc: ()Lorg/jwcarman/who/core/event/WhoEventPublisher;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:chainWithoutSessionManagementFailsToBuild()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyLoginMethodTest, org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 150
+      method: lambda$configure$1
+      methodDesc: (Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:chainWithoutSessionManagementFailsToBuild()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 177
+      method: postProcessed
+      methodDesc: (Lorg/springframework/context/ApplicationContext;Lorg/springframework/security/authentication/AuthenticationManager;)Lorg/springframework/security/authentication/AuthenticationManager;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 189
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 190
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 191
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 195
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [54]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:chainWithoutSessionManagementFailsToBuild()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 195
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [54]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 200
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [67]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 201
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [73]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 202
+      method: setUpSignIn
+      methodDesc: (Lorg/springframework/security/web/webauthn/authentication/WebAuthnAuthenticationFilter;Lorg/springframework/security/config/annotation/web/builders/HttpSecurity;Lorg/springframework/context/ApplicationContext;Lorg/jwcarman/who/spring/security/web/JsonAuthenticationHandlers;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [79]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySignInChainTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySignInChainTest]/[method:a_forged_assertion_is_answered_by_who_as_a_failed_sign_in()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySignInChainTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 207
+      method: name
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyLoginMethodTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyLoginMethodTest]/[method:isNamedPasskey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyLoginMethodTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+- name: PasskeyNameResolver.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyNameResolver
+    mutants:
+    - line: 47
+      method: identityId
+      methodDesc: ()Lorg/jwcarman/who/passkey/PasskeyNameResolver;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyNameResolverTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyNameResolverTest]/[method:identityIdResolverAlwaysAnswersTheIdentityId()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyNameResolverTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeyNameResolverTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest]
+    - line: 47
+      method: lambda$identityId$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/Optional;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyNameResolverTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyNameResolverTest]/[method:identityIdResolverAlwaysAnswersTheIdentityId()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyNameResolverTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyNameResolverTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest]
+    - line: 66
+      method: preferring
+      methodDesc: (Ljava/util/function/Function;Ljava/util/function/Function;)Lorg/jwcarman/who/passkey/PasskeyNameResolver;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyNameResolverTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyNameResolverTest]/[method:nameIsTheSessionsEmailThenTheOldestThenTheIdentityId()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyNameResolverTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyNameResolverTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 69
+      method: lambda$preferring$1
+      methodDesc: (Ljava/util/function/Function;Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyNameResolverTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyNameResolverTest]/[method:nameIsTheSessionsEmailThenTheOldestThenTheIdentityId()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyNameResolverTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyNameResolverTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 70
+      method: lambda$preferring$0
+      methodDesc: (Ljava/util/function/Function;Ljava/util/function/Function;Ljava/util/UUID;Ljava/util/Optional;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyNameResolverTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyNameResolverTest]/[method:nameIsTheSessionsEmailThenTheOldestThenTheIdentityId()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyNameResolverTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyNameResolverTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+- name: PasskeyNotFoundException.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyNotFoundException
+    mutants:
+    - line: 41
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:an_unknown_id_is_not_found_just_the_same()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeysControllerTest]
+- name: PasskeyRegistrationGuardFilter.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilter
+    mutants:
+    - line: 133
+      method: shouldNotFilter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardIgnoresEverythingElse(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 133
+      method: shouldNotFilter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffNotSignedInWhenSignedOut(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 133
+      method: shouldNotFilter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardIgnoresEverythingElse(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 133
+      method: shouldNotFilter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffNotSignedInWhenSignedOut(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 133
+      method: shouldNotFilter
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffNotSignedInWhenSignedOut(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest]
+    - line: 142
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffNotSignedInWhenSignedOut(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 142
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:an_api_key_is_not_a_browser_session(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 143
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffNotSignedInWhenSignedOut(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 146
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardLetsRecentSessionsThrough(java.lang.String,
+        long)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 146
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:an_api_key_is_not_a_browser_session(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 148
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [54]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:an_api_key_is_not_a_browser_session(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 156
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [72]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffReauthenticationRequiredOutsideTheWindow(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 156
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [72]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardLetsRecentSessionsThrough(java.lang.String,
+        long)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 160
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [95]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Registering_late]/[method:a_stale_session_adding_a_passkey_publishes_registration_refused()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 163
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [106]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardHandsOffReauthenticationRequiredOutsideTheWindow(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 167
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [117]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[method:guardDoesNotCatchErrorsFromCreationOptions()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 167
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [117]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[method:guardHandsOffServletExceptionsFromRegistration()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 168
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [123]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardLetsRecentSessionsThrough(java.lang.String,
+        long)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 172
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [133]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[test-template:guardLetsRecentSessionsThrough(java.lang.String,
+        long)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 177
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [153]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[method:guardLeavesCommittedResponsesAlone()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 177
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [153]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[method:guardHandsOffServletExceptionsFromRegistration()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 182
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [170]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+    - line: 183
+      method: doFilterInternal
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;Ljakarta/servlet/http/HttpServletResponse;Ljakarta/servlet/FilterChain;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [181]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]/[method:guardHandsOffServletExceptionsFromRegistration()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyRegistrationGuardFilterTest]
+- name: PasskeyRuntimeHints.java
+  classes:
+  - name: org.jwcarman.who.passkey.aot.PasskeyRuntimeHints
+    mutants:
+    - line: 103
+      method: registerHints
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:nestedClassesAreIncluded()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 106
+      method: registerHints
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [56]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:creationAndRequestOptionsAreSerializable()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 107
+      method: lambda$registerHints$0
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:namedTypesFromTheFindingsAreRegistered()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 107
+      method: registerHints
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [62]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:namedTypesFromTheFindingsAreRegistered()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 108
+      method: registerHints
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [68]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:parametersArrayFromTheFindingsIsRegistered()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 119
+      method: registerSerialization
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Lorg/springframework/core/io/support/ResourcePatternResolver;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:creationAndRequestOptionsAreSerializable()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 119
+      method: registerSerialization
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Lorg/springframework/core/io/support/ResourcePatternResolver;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:nonSerializableTypesGetNoSerializationHint()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 125
+      method: registerSerialization
+      methodDesc: (Lorg/springframework/aot/hint/RuntimeHints;Lorg/springframework/core/io/support/ResourcePatternResolver;Ljava/lang/ClassLoader;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:jdkTypesForOptionsAreSerializable()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 132
+      method: isSerializable
+      methodDesc: (Ljava/lang/String;Ljava/lang/ClassLoader;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:creationAndRequestOptionsAreSerializable()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 132
+      method: isSerializable
+      methodDesc: (Ljava/lang/String;Ljava/lang/ClassLoader;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:nonSerializableTypesGetNoSerializationHint()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 134
+      method: isSerializable
+      methodDesc: (Ljava/lang/String;Ljava/lang/ClassLoader;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:aTypeThatFailsToLoadIsSkipped()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 145
+      method: classesIn
+      methodDesc: (Lorg/springframework/core/io/support/ResourcePatternResolver;Ljava/lang/String;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 147
+      method: lambda$classesIn$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 147
+      method: lambda$classesIn$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 147
+      method: lambda$classesIn$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 147
+      method: lambda$classesIn$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 147
+      method: lambda$classesIn$0
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 150
+      method: lambda$classesIn$1
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+    - line: 150
+      method: lambda$classesIn$1
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]/[method:scanSkipsPackageInfoAndResourcesWithoutAFileName()]
+      killingTestClass: org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.aot.PasskeyRuntimeHintsTest]
+- name: PasskeyService.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeyService
+    mutants:
+    - line: 50
+      method: revoke
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyServiceTest]/[method:revokeUsesTheCredentialUuid()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 60
+      method: list
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyServiceTest]/[method:listReturnsIdsLabelsAndTimes()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyServiceTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyServiceTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 71
+      method: ownerOf
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+- name: PasskeySettings.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeySettings
+    mutants:
+    - line: 48
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:blankRpIdFails(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 48
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:blankRpNameFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 51
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:blankRpNameFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 51
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 54
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[method:noOriginsFails()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 54
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 57
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [72]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 58
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:absoluteHttpOriginsAreAccepted(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 58
+      method: <init>
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Set;Ljava/time/Duration;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [80]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 67
+      method: requireOrigin
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 67
+      method: requireOrigin
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 82
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySettingsTest]
+    - line: 85
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#7]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 85
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 85
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:absoluteHttpOriginsAreAccepted(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySettingsTest]
+    - line: 85
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#7]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySettingsTest]
+    - line: 85
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [71]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#9]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 86
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 86
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [41]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#9]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 87
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 87
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 88
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 88
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 89
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [57]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 89
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [57]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 90
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [62]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:aWindowThatIsNotPositiveFails(java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 90
+      method: isOrigin
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [62]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeySettingsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeySettingsTest]/[test-template:anythingButAnAbsoluteHttpOriginFails(java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.passkey.PasskeySettingsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySettingsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+- name: PasskeySignInCredentialCounter.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeySignInCredentialCounter
+    mutants:
+    - line: 41
+      method: kind
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 46
+      method: count
+      methodDesc: (Ljava/util/UUID;)J
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+- name: PasskeysController.java
+  classes:
+  - name: org.jwcarman.who.passkey.PasskeysController
+    mutants:
+    - line: 97
+      method: list
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:lists_the_callers_passkeys_oldest_first()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 112
+      method: remove
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:stale_sign_in_must_reauthenticate()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 112
+      method: remove
+      methodDesc: (Ljava/lang/String;Ljakarta/servlet/http/HttpServletRequest;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:an_unknown_id_is_not_found_just_the_same()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 126
+      method: lambda$remove$1
+      methodDesc: (Ljava/util/UUID;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 127
+      method: lambda$remove$1
+      methodDesc: (Ljava/util/UUID;)Ljava/lang/Boolean;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [10]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 134
+      method: browser
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/spring/security/WhoCaller$Session;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:signed_out_is_unauthorized()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 134
+      method: browser
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/spring/security/WhoCaller$Session;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:a_bearer_token_is_refused()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 138
+      method: browser
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/spring/security/WhoCaller$Session;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:lists_the_callers_passkeys_oldest_first()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 138
+      method: browser
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/spring/security/WhoCaller$Session;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:a_bearer_token_is_refused()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 141
+      method: browser
+      methodDesc: (Ljakarta/servlet/http/HttpServletRequest;)Lorg/jwcarman/who/spring/security/WhoCaller$Session;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:lists_the_callers_passkeys_oldest_first()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 145
+      method: identityOf
+      methodDesc: (Lorg/jwcarman/who/spring/security/WhoCaller$Session;)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:lists_the_callers_passkeys_oldest_first()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 150
+      method: view
+      methodDesc: (Lorg/jwcarman/who/passkey/PasskeySummary;)Lorg/jwcarman/who/passkey/PasskeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Listing]/[method:lists_the_callers_passkeys_oldest_first()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 154
+      method: view
+      methodDesc: (Lorg/jwcarman/who/passkey/PasskeySummary;)Lorg/jwcarman/who/passkey/PasskeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [22]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 154
+      method: view
+      methodDesc: (Lorg/jwcarman/who/passkey/PasskeySummary;)Lorg/jwcarman/who/passkey/PasskeyView;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [22]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 159
+      method: internalId
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 160
+      method: lambda$internalId$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/passkey/PasskeySummary;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+    - line: 160
+      method: lambda$internalId$0
+      methodDesc: (Ljava/lang/String;Lorg/jwcarman/who/passkey/PasskeySummary;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeysControllerTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeysControllerTest]/[nested-class:Removing]/[method:removes_a_passkey()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeysControllerTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.PasskeysControllerTest]
+- name: WhoPasskeyAuthenticationProvider.java
+  classes:
+  - name: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProvider
+    mutants:
+    - line: 122
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:unknownCredentialIsInvalid()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 122
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [45]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:aFaultResolvingTheCredentialIsTheUniformAnswerAndReportsNoReason()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 128
+      method: lambda$authenticate$0
+      methodDesc: (Ljava/util/UUID;)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:validAssertionGivesWhoTokenWithCredentialUuid()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 133
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [103]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:inactiveIdentityIsInvalid()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 133
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Lorg/springframework/security/core/Authentication;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [192]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:a_passkey_sign_in_is_stamped_with_its_time()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 154
+      method: failed
+      methodDesc: (Lorg/jwcarman/who/core/event/SignInFailureReason;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:aMissingResolutionIsTreatedAsNotLinked()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 157
+      method: failed
+      methodDesc: (Lorg/jwcarman/who/core/event/SignInFailureReason;Ljava/util/UUID;Ljava/util/UUID;)Lorg/springframework/security/authentication/BadCredentialsException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [50]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:failureCarriesNoCause()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 162
+      method: supports
+      methodDesc: (Ljava/lang/Class;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:supportsOnlyWebAuthnRequests()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+    - line: 162
+      method: supports
+      methodDesc: (Ljava/lang/Class;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]/[method:supportsOnlyWebAuthnRequests()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderTest]
+- name: WhoRelyingPartyOperations.java
+  classes:
+  - name: org.jwcarman.who.passkey.WhoRelyingPartyOperations
+    mutants:
+    - line: 147
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/passkey/PasskeySettings;Lorg/jwcarman/who/passkey/JdbcWhoPasskeyUserRepository;Lorg/jwcarman/who/passkey/JdbcWhoPasskeyCredentialRepository;Lorg/jwcarman/who/passkey/PasskeyNameResolver;Lorg/jwcarman/who/passkey/PasskeyAddedNotifier;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [102]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsRequireUserVerificationAndResidentKey()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 154
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/passkey/PasskeySettings;Lorg/jwcarman/who/passkey/JdbcWhoPasskeyUserRepository;Lorg/jwcarman/who/passkey/JdbcWhoPasskeyCredentialRepository;Lorg/jwcarman/who/passkey/PasskeyNameResolver;Lorg/jwcarman/who/passkey/PasskeyAddedNotifier;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [108]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:requestOptionsRequireUserVerification()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 170
+      method: createPublicKeyCredentialCreationOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialCreationOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [18]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 170
+      method: createPublicKeyCredentialCreationOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialCreationOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsRequireAnIdentityIdAsTheName()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 175
+      method: createPublicKeyCredentialCreationOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialCreationOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsCarryWhosUserEntity()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 175
+      method: createPublicKeyCredentialCreationOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialCreationOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsRefreshThePickerNameOnceTheIdentityHasAnAddress()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 179
+      method: createPublicKeyCredentialCreationOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialCreationOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsRefreshThePickerNameOnceTheIdentityHasAnAddress()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 181
+      method: createPublicKeyCredentialCreationOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialCreationOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [73]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsForAnotherAuthenticationHaveNoSessionCredential()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 196
+      method: registerCredential
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/RelyingPartyRegistrationRequest;)Lorg/springframework/security/web/webauthn/api/CredentialRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWhileSignedOutFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 197
+      method: registerCredential
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/RelyingPartyRegistrationRequest;)Lorg/springframework/security/web/webauthn/api/CredentialRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 199
+      method: lambda$registerCredential$0
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/RelyingPartyRegistrationRequest;)Lorg/springframework/security/web/webauthn/api/CredentialRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:notifierIsCalledWithNoTransactionOpen()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 202
+      method: registerCredential
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/RelyingPartyRegistrationRequest;)Lorg/springframework/security/web/webauthn/api/CredentialRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:notifierIsCalledWithNoTransactionOpen()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 204
+      method: lambda$registerCredential$1
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:registering_publishes_credential_added_with_the_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 205
+      method: lambda$registerCredential$1
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:notifierIsCalledWithNoTransactionOpen()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 207
+      method: registerCredential
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/RelyingPartyRegistrationRequest;)Lorg/springframework/security/web/webauthn/api/CredentialRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:notifierFailureDoesNotFailRegistration()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 213
+      method: createCredentialRequestOptions
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/PublicKeyCredentialRequestOptionsRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialRequestOptions;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:requestOptionsRequireUserVerification()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeyLoginMethodTest,
+        org.jwcarman.who.passkey.PasskeySignInChainTest, org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest,
+        org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 218
+      method: authenticate
+      methodDesc: (Lorg/springframework/security/web/webauthn/management/RelyingPartyAuthenticationRequest;)Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialUserEntity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest]/[method:relyingPartyAnswersAVerifiedAssertionWithTheIdentitysUserEntity()]
+      killingTestClass: org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest]
+    - line: 223
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 223
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [4]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 224
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 224
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithABlankLabelFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 225
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithA64CharacterLabelSucceeds()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 225
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 226
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALineBreakInTheLabelFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 226
+      method: requireValidLabel
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALineBreakInTheLabelFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [11]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 236
+      method: isControl
+      methodDesc: (I)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithoutUserVerificationFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 243
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWhileSignedOutFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 243
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 248
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 248
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [40]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 248
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 248
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [43]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 248
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithAnotherIdentitysOptionsFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 248
+      method: requireOptionsOfCurrentIdentity
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/PublicKeyCredentialCreationOptions;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 257
+      method: lambda$publishAdded$0
+      methodDesc: (Lorg/springframework/security/web/webauthn/api/CredentialRecord;Ljava/util/UUID;)Lorg/jwcarman/who/passkey/PasskeyCredential;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:registering_publishes_credential_added_with_the_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 258
+      method: publishAdded
+      methodDesc: (Ljava/util/UUID;Lorg/springframework/security/web/webauthn/api/CredentialRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:registering_publishes_credential_added_with_the_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 260
+      method: lambda$publishAdded$1
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/passkey/PasskeyCredential;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.PasskeyEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.PasskeyEventsTest]/[nested-class:Credentials]/[method:registering_publishes_credential_added_with_the_label()]
+      killingTestClass: org.jwcarman.who.passkey.PasskeyEventsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 271
+      method: notify
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:notifierIsCalledWithNoTransactionOpen()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 280
+      method: identityId
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsForAnotherAuthenticationHaveNoSessionCredential()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 288
+      method: parseUuid
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:registrationWithALabelLongerThan64CharactersFails()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 295
+      method: credentialId
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsCarryWhosUserEntity()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]
+    - line: 295
+      method: credentialId
+      methodDesc: (Lorg/springframework/security/core/Authentication;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]/[method:creationOptionsForAnotherAuthenticationHaveNoSessionCredential()]
+      killingTestClass: org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest
+      coveringTestClasses: [org.jwcarman.who.passkey.PasskeyEventsTest, org.jwcarman.who.passkey.PasskeySignInChainTest,
+        org.jwcarman.who.passkey.WhoPasskeyAuthenticationProviderSignInTest, org.jwcarman.who.passkey.WhoRelyingPartyOperationsTest]

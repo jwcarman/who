@@ -1,0 +1,1972 @@
+classPath:
+- {name: org.jwcarman.who.core.crypto.Hmacs, hash: 3025694149, hierarchicalHash: b4586dc5}
+- {name: org.jwcarman.who.core.crypto.HmacsTest, hash: 3329091985, hierarchicalHash: c66de991}
+- {name: org.jwcarman.who.core.crypto.HmacsTest$HmacSha256Hex, hash: 1952925259, hierarchicalHash: 13ad52fdc}
+- {name: org.jwcarman.who.core.crypto.MessageDigests, hash: 291891949, hierarchicalHash: 1165eaed}
+- {name: org.jwcarman.who.core.crypto.MessageDigestsTest, hash: 2323128592, hierarchicalHash: 8a782110}
+- {name: org.jwcarman.who.core.crypto.Secrets, hash: 3530418962, hierarchicalHash: d26deb12}
+- {name: org.jwcarman.who.core.crypto.SecretsTest, hash: 63305454, hierarchicalHash: 3c5f6ee}
+- {name: org.jwcarman.who.core.domain.Identity, hash: 3772949490, hierarchicalHash: e0e2a3f2}
+- {name: org.jwcarman.who.core.domain.IdentityStatus, hash: 849874811, hierarchicalHash: 32a80f7b}
+- {name: org.jwcarman.who.core.domain.IdentityTest, hash: 3583948054, hierarchicalHash: d59eb516}
+- {name: org.jwcarman.who.core.domain.SessionRecord, hash: 1194439321, hierarchicalHash: 4731b299}
+- {name: org.jwcarman.who.core.domain.WhoPrincipal, hash: 147144291, hierarchicalHash: 8c53e63}
+- {name: org.jwcarman.who.core.email.OutgoingEmail, hash: 3911239224, hierarchicalHash: e920c638}
+- {name: org.jwcarman.who.core.email.OutgoingEmailTest, hash: 3776723169, hierarchicalHash: e11c38e1}
+- {name: org.jwcarman.who.core.email.OutgoingEmailTest$Construction, hash: 4026218382,
+  hierarchicalHash: 1d117706f}
+- {name: org.jwcarman.who.core.email.OutgoingEmailTest$Hello, hash: 3548091669, hierarchicalHash: 1b497cdf6}
+- {name: org.jwcarman.who.core.email.OutgoingEmailTest$ToString, hash: 2009811452, hierarchicalHash: 158e782dd}
+- {name: org.jwcarman.who.core.email.WhoEmail, hash: 4112526842, hierarchicalHash: f5202dfa}
+- {name: org.jwcarman.who.core.email.WhoEmailRenderer, hash: 2634442146, hierarchicalHash: 9d0665a2}
+- {name: org.jwcarman.who.core.email.WhoEmailSender, hash: 2231258754, hierarchicalHash: 84fe4e82}
+- {name: org.jwcarman.who.core.email.WhoEmails, hash: 1772486484, hierarchicalHash: 69a5ff54}
+- {name: org.jwcarman.who.core.email.WhoEmailsTest, hash: 2375826415, hierarchicalHash: 8d9c3bef}
+- {name: org.jwcarman.who.core.email.WhoEmailsTest$Hello, hash: 3459090794, hierarchicalHash: 15bc9c559}
+- {name: org.jwcarman.who.core.email.WhoEmailsTest$Send, hash: 1667252113, hierarchicalHash: f0fc7b80}
+- {name: org.jwcarman.who.core.event.CredentialAdded, hash: 146824555, hierarchicalHash: 8c05d6b}
+- {name: org.jwcarman.who.core.event.CredentialKind, hash: 1126374342, hierarchicalHash: 43231bc6}
+- {name: org.jwcarman.who.core.event.CredentialRevoked, hash: 2881315691, hierarchicalHash: abbd636b}
+- {name: org.jwcarman.who.core.event.EndedSessionsPurged, hash: 2499918574, hierarchicalHash: 9501baee}
+- {name: org.jwcarman.who.core.event.IdentityCreated, hash: 760599233, hierarchicalHash: 2d55d2c1}
+- {name: org.jwcarman.who.core.event.IdentityDeactivated, hash: 3213286589, hierarchicalHash: bf86dcbd}
+- {name: org.jwcarman.who.core.event.IdentityDeleted, hash: 226611899, hierarchicalHash: d81d2bb}
+- {name: org.jwcarman.who.core.event.IdentityReactivated, hash: 2106645777, hierarchicalHash: 7d90dd11}
+- {name: org.jwcarman.who.core.event.OrphanedCredentialsPurged, hash: 804833666, hierarchicalHash: 2ff8c982}
+- {name: org.jwcarman.who.core.event.SessionEndReason, hash: 2779977589, hierarchicalHash: a5b31775}
+- {name: org.jwcarman.who.core.event.SessionEnded, hash: 4006363388, hierarchicalHash: eecc40fc}
+- {name: org.jwcarman.who.core.event.SignInFailed, hash: 230002768, hierarchicalHash: db59050}
+- {name: org.jwcarman.who.core.event.SignInFailureReason, hash: 556703560, hierarchicalHash: 212e9f48}
+- {name: org.jwcarman.who.core.event.SignInMethod, hash: 291905371, hierarchicalHash: 11661f5b}
+- {name: org.jwcarman.who.core.event.SignInSucceeded, hash: 260719150, hierarchicalHash: f8a422e}
+- {name: org.jwcarman.who.core.event.SignedOut, hash: 1691150753, hierarchicalHash: 64cce9a1}
+- {name: org.jwcarman.who.core.event.WhoEvent, hash: 1259875438, hierarchicalHash: 4b182c6e}
+- {name: org.jwcarman.who.core.event.WhoEventPublisher, hash: 1573793356, hierarchicalHash: 5dce2e4c}
+- {name: org.jwcarman.who.core.event.WhoEventsTest, hash: 1853247779, hierarchicalHash: '6e765123'}
+- {name: org.jwcarman.who.core.event.WhoEventsTest$Credentials, hash: 887141507, hierarchicalHash: a35705a6}
+- {name: org.jwcarman.who.core.event.WhoEventsTest$Publisher, hash: 2647236267, hierarchicalHash: 10c3fefce}
+- {name: org.jwcarman.who.core.event.WhoEventsTest$Records, hash: 2376121408, hierarchicalHash: fc170d63}
+- {name: org.jwcarman.who.core.exception.LastCredentialException, hash: 1033681596,
+  hierarchicalHash: 12ad060fa}
+- {name: org.jwcarman.who.core.exception.WhoException, hash: 3979585086, hierarchicalHash: ed33a63e}
+- {name: org.jwcarman.who.core.exception.WhoExceptionTest, hash: 3856064523, hierarchicalHash: e5d6e00b}
+- {name: org.jwcarman.who.core.id.Identifiers, hash: 3045190660, hierarchicalHash: b581ec04}
+- {name: org.jwcarman.who.core.id.IdentifiersTest, hash: 2609810355, hierarchicalHash: 9b8e8bb3}
+- {name: org.jwcarman.who.core.observation.WhoObservations, hash: 272122580, hierarchicalHash: 103842d4}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest, hash: 2172948021, hierarchicalHash: '81848e35'}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest$A_failing_handler, hash: 2329227572,
+  hierarchicalHash: 10c59bf69}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest$A_failing_handler$1,
+  hash: 3932511913, hierarchicalHash: 1753a8fdd}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest$A_failing_handler$2,
+  hash: 60748104, hierarchicalHash: 8e74227c}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest$Observing, hash: 1329159363,
+  hierarchicalHash: d0bdeaf8}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest$Phase, hash: 1429499431,
+  hierarchicalHash: d6b8fc5c}
+- {name: org.jwcarman.who.core.observation.WhoObservationsTest$Tag_values, hash: 328644538,
+  hierarchicalHash: 951b45ef}
+- {name: org.jwcarman.who.core.repository.CredentialIdentityRepository, hash: 671065056,
+  hierarchicalHash: 27ffa3e0}
+- {name: org.jwcarman.who.core.repository.IdentityRepository, hash: 3279608110, hierarchicalHash: c37ad92e}
+- {name: org.jwcarman.who.core.repository.SessionRecordRepository, hash: 4268091454,
+  hierarchicalHash: fe65e83e}
+- {name: org.jwcarman.who.core.service.LastCredentialGuard, hash: 2461545455, hierarchicalHash: 92b833ef}
+- {name: org.jwcarman.who.core.service.LastCredentialGuardTest, hash: 1412774497, hierarchicalHash: 54353a61}
+- {name: org.jwcarman.who.core.service.LastCredentialGuardTest$1, hash: 294973411, hierarchicalHash: 65ca2a44}
+- {name: org.jwcarman.who.core.service.LastCredentialGuardTest$Counting, hash: 809166943,
+  hierarchicalHash: 847022c0}
+- {name: org.jwcarman.who.core.service.LastCredentialGuardTest$Isolation, hash: 194441451,
+  hierarchicalHash: 5fcc2b4c}
+- {name: org.jwcarman.who.core.service.LastCredentialGuardTest$Removing, hash: 233287054,
+  hierarchicalHash: 621ce7ef}
+- {name: org.jwcarman.who.core.service.Resolution, hash: 2778982715, hierarchicalHash: a5a3e93b}
+- {name: org.jwcarman.who.core.service.Resolution$Inactive, hash: 4291211372, hierarchicalHash: 1a56a99a7}
+- {name: org.jwcarman.who.core.service.Resolution$NoIdentity, hash: 3634738440, hierarchicalHash: 17e499e43}
+- {name: org.jwcarman.who.core.service.Resolution$NotLinked, hash: 683498919, hierarchicalHash: ce6146e2}
+- {name: org.jwcarman.who.core.service.Resolution$Resolved, hash: 346428115, hierarchicalHash: ba49fc0e}
+- {name: org.jwcarman.who.core.service.SignInCredentialCounter, hash: 754794196, hierarchicalHash: 2cfd3ed4}
+- {name: org.jwcarman.who.core.service.WhoService, hash: 1301738026, hierarchicalHash: 4d96f22a}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest, hash: 1024730247, hierarchicalHash: 3d142487}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest$1, hash: 3907094834, hierarchicalHash: 125f5adb9}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest$2, hash: 2589351272, hierarchicalHash: d76a81ef}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest$InMemoryIdentities, hash: 4242694460,
+  hierarchicalHash: 139f685c3}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest$InMemoryLinks, hash: 1897750076,
+  hierarchicalHash: ae3182c3}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest$Lifecycle, hash: 2411329820,
+  hierarchicalHash: ccce1da3}
+- {name: org.jwcarman.who.core.service.WhoServiceEventsTest$Resolving, hash: 3154375572,
+  hierarchicalHash: f918181b}
+- {name: org.jwcarman.who.core.service.WhoServiceObservationTest, hash: 4100614423,
+  hierarchicalHash: f46a6917}
+- {name: org.jwcarman.who.core.service.WhoServiceObservationTest$Failing_observation_handlers,
+  hash: 2199335982, hierarchicalHash: 177819d45}
+- {name: org.jwcarman.who.core.service.WhoServiceObservationTest$Failing_observation_handlers$1,
+  hash: 3755610356, hierarchicalHash: 162f14522}
+- {name: org.jwcarman.who.core.service.WhoServiceObservationTest$Resolving, hash: 3326442873,
+  hierarchicalHash: 1baafe690}
+- {name: org.jwcarman.who.core.service.WhoServiceObservationTest$Resolving$1, hash: 309062433,
+  hierarchicalHash: d8b1689a}
+- {name: org.jwcarman.who.core.service.WhoServiceObservationTest$Without_a_registry,
+  hash: 1590957174, hierarchicalHash: 1533e7d8d}
+- {name: org.jwcarman.who.core.service.WhoServiceStatusTest, hash: 1003937210, hierarchicalHash: 3bd6ddba}
+- {name: org.jwcarman.who.core.service.WhoServiceStatusTest$InMemoryIdentities, hash: 244146806,
+  hierarchicalHash: 4a644030}
+- {name: org.jwcarman.who.core.service.WhoServiceTest, hash: 4289763049, hierarchicalHash: ffb096e9}
+- {name: org.jwcarman.who.core.service.WhoSessions, hash: 2030803993, hierarchicalHash: 790b9c19}
+- {name: org.jwcarman.who.core.service.WhoSessionsTest, hash: 3811678703, hierarchicalHash: e33199ef}
+- {name: org.jwcarman.who.core.signup.ClosedSignUpPolicy, hash: 498983615, hierarchicalHash: 1dbde2bf}
+- {name: org.jwcarman.who.core.signup.SignUpDecision, hash: 283509248, hierarchicalHash: '10e60200'}
+- {name: org.jwcarman.who.core.signup.SignUpDecision$Allow, hash: 3509984488, hierarchicalHash: e21c1ee8}
+- {name: org.jwcarman.who.core.signup.SignUpDecision$Refuse, hash: 2197118485, hierarchicalHash: 93db6015}
+- {name: org.jwcarman.who.core.signup.SignUpPolicyTest, hash: 3647476280, hierarchicalHash: d9681238}
+- {name: org.jwcarman.who.core.signup.SignUpPolicyTest$Closed_policy, hash: 3742497214,
+  hierarchicalHash: 1b87a0bf6}
+- {name: org.jwcarman.who.core.signup.SignUpPolicyTest$Decision, hash: 4054803508, hierarchicalHash: 1cb17766c}
+- {name: org.jwcarman.who.core.signup.SignUpPolicyTest$Request, hash: 2642924249, hierarchicalHash: 176efe511}
+- {name: org.jwcarman.who.core.signup.SignUpRequest, hash: 2840603648, hierarchicalHash: a9502c00}
+- {name: org.jwcarman.who.core.signup.WhoSignUpPolicy, hash: 769221201, hierarchicalHash: 2dd96251}
+- {name: org.jwcarman.who.core.spi.Credential, hash: 608086225, hierarchicalHash: 243ea8d1}
+- {name: org.jwcarman.who.core.spi.CredentialRemover, hash: 1756276419, hierarchicalHash: 68aea6c3}
+- {name: org.jwcarman.who.core.spi.CredentialRemoverTest, hash: 751832336, hierarchicalHash: 2cd00d10}
+- {name: org.jwcarman.who.core.spi.CredentialRemoverTest$1, hash: 4008616802, hierarchicalHash: 11bbeb072}
+- {name: org.jwcarman.who.core.spi.CredentialRemoverTest$Defaults, hash: 3702953578,
+  hierarchicalHash: 10986a37a}
+- {name: org.jwcarman.who.core.spi.PermissionsResolver, hash: 641425695, hierarchicalHash: 263b611f}
+files:
+- name: ClosedSignUpPolicy.java
+  classes:
+  - name: org.jwcarman.who.core.signup.ClosedSignUpPolicy
+    mutants:
+    - line: 37
+      method: decide
+      methodDesc: (Lorg/jwcarman/who/core/signup/SignUpRequest;)Lorg/jwcarman/who/core/signup/SignUpDecision;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.signup.SignUpPolicyTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.signup.SignUpPolicyTest]/[nested-class:Closed_policy]/[method:refuses_every_request()]
+      killingTestClass: org.jwcarman.who.core.signup.SignUpPolicyTest
+      coveringTestClasses: [org.jwcarman.who.core.signup.SignUpPolicyTest]
+- name: Credential.java
+  classes:
+  - name: org.jwcarman.who.core.spi.Credential
+    mutants:
+    - line: 42
+      method: kind
+      methodDesc: ()Lorg/jwcarman/who/core/event/CredentialKind;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.event.WhoEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.event.WhoEventsTest]/[nested-class:Credentials]/[method:a_lambda_credential_is_of_kind_other_with_no_label()]
+      killingTestClass: org.jwcarman.who.core.event.WhoEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.event.WhoEventsTest]
+- name: Hmacs.java
+  classes:
+  - name: org.jwcarman.who.core.crypto.Hmacs
+    mutants:
+    - line: 47
+      method: hmacSha256Hex
+      methodDesc: ([BLjava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.HmacsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.HmacsTest]/[nested-class:HmacSha256Hex]/[method:matches_rfc_4231_test_case_2()]
+      killingTestClass: org.jwcarman.who.core.crypto.HmacsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.HmacsTest]
+    - line: 48
+      method: hmacSha256Hex
+      methodDesc: ([BLjava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.HmacsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.HmacsTest]/[nested-class:HmacSha256Hex]/[method:matches_rfc_4231_test_case_2()]
+      killingTestClass: org.jwcarman.who.core.crypto.HmacsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.HmacsTest]
+- name: Identifiers.java
+  classes:
+  - name: org.jwcarman.who.core.id.Identifiers
+    mutants:
+    - line: 41
+      method: uuid
+      methodDesc: ()Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.id.IdentifiersTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.id.IdentifiersTest]/[method:uuidReturnsNonNullValue()]
+      killingTestClass: org.jwcarman.who.core.id.IdentifiersTest
+      coveringTestClasses: [org.jwcarman.who.core.domain.IdentityTest, org.jwcarman.who.core.id.IdentifiersTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest,
+        org.jwcarman.who.core.signup.SignUpPolicyTest]
+    - line: 52
+      method: createdAt
+      methodDesc: (Ljava/util/UUID;)Ljava/time/Instant;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.id.IdentifiersTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.id.IdentifiersTest]/[method:createdAtIsReadFromTheTimeOrderedId()]
+      killingTestClass: org.jwcarman.who.core.id.IdentifiersTest
+      coveringTestClasses: [org.jwcarman.who.core.id.IdentifiersTest]
+    - line: 52
+      method: createdAt
+      methodDesc: (Ljava/util/UUID;)Ljava/time/Instant;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.id.IdentifiersTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.id.IdentifiersTest]/[method:createdAtIsReadFromTheTimeOrderedId()]
+      killingTestClass: org.jwcarman.who.core.id.IdentifiersTest
+      coveringTestClasses: [org.jwcarman.who.core.id.IdentifiersTest]
+- name: Identity.java
+  classes:
+  - name: org.jwcarman.who.core.domain.Identity
+    mutants:
+    - line: 50
+      method: create
+      methodDesc: ()Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.domain.IdentityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.domain.IdentityTest]/[method:withStatusReturnsNewIdentityWithUpdatedStatus()]
+      killingTestClass: org.jwcarman.who.core.domain.IdentityTest
+      coveringTestClasses: [org.jwcarman.who.core.domain.IdentityTest, org.jwcarman.who.core.service.WhoServiceEventsTest,
+        org.jwcarman.who.core.service.WhoServiceObservationTest, org.jwcarman.who.core.service.WhoServiceStatusTest,
+        org.jwcarman.who.core.service.WhoServiceTest, org.jwcarman.who.core.signup.SignUpPolicyTest]
+    - line: 61
+      method: create
+      methodDesc: (Lorg/jwcarman/who/core/domain/IdentityStatus;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.domain.IdentityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.domain.IdentityTest]/[method:withStatusReturnsNewIdentityWithUpdatedStatus()]
+      killingTestClass: org.jwcarman.who.core.domain.IdentityTest
+      coveringTestClasses: [org.jwcarman.who.core.domain.IdentityTest, org.jwcarman.who.core.service.WhoServiceEventsTest,
+        org.jwcarman.who.core.service.WhoServiceObservationTest, org.jwcarman.who.core.service.WhoServiceStatusTest,
+        org.jwcarman.who.core.service.WhoServiceTest, org.jwcarman.who.core.signup.SignUpPolicyTest]
+    - line: 72
+      method: withStatus
+      methodDesc: (Lorg/jwcarman/who/core/domain/IdentityStatus;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.domain.IdentityTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.domain.IdentityTest]/[method:withStatusReturnsNewIdentityWithUpdatedStatus()]
+      killingTestClass: org.jwcarman.who.core.domain.IdentityTest
+      coveringTestClasses: [org.jwcarman.who.core.domain.IdentityTest, org.jwcarman.who.core.service.WhoServiceEventsTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest]
+- name: IdentityRepository.java
+  classes:
+  - name: org.jwcarman.who.core.repository.IdentityRepository
+    mutants:
+    - line: 109
+      method: changeStatus
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/IdentityStatus;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 109
+      method: changeStatus
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/IdentityStatus;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceStatusTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceStatusTest]/[method:deactivateAnUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceStatusTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 110
+      method: lambda$changeStatus$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/IdentityStatus;Lorg/jwcarman/who/core/domain/Identity;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 110
+      method: lambda$changeStatus$0
+      methodDesc: (Lorg/jwcarman/who/core/domain/IdentityStatus;Lorg/jwcarman/who/core/domain/Identity;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 111
+      method: lambda$changeStatus$1
+      methodDesc: (Lorg/jwcarman/who/core/domain/IdentityStatus;Lorg/jwcarman/who/core/domain/Identity;)Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+- name: LastCredentialException.java
+  classes:
+  - name: org.jwcarman.who.core.exception.LastCredentialException
+    mutants:
+    - line: 45
+      method: errorCode
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.exception.WhoExceptionTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.exception.WhoExceptionTest]/[method:lastCredentialIsNamedToTheWebLayerByItsPublicCode()]
+      killingTestClass: org.jwcarman.who.core.exception.WhoExceptionTest
+      coveringTestClasses: [org.jwcarman.who.core.exception.WhoExceptionTest]
+- name: LastCredentialGuard.java
+  classes:
+  - name: org.jwcarman.who.core.service.LastCredentialGuard
+    mutants:
+    - line: 70
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/core/repository/IdentityRepository;Ljava/util/List;Lorg/springframework/transaction/PlatformTransactionManager;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.LastCredentialGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.LastCredentialGuardTest]/[nested-class:Isolation]/[method:counts_and_removes_at_read_committed_whatever_the_database_default()]
+      killingTestClass: org.jwcarman.who.core.service.LastCredentialGuardTest
+      coveringTestClasses: [org.jwcarman.who.core.service.LastCredentialGuardTest]
+    - line: 86
+      method: removeIfNotLast
+      methodDesc: (Ljava/util/UUID;Ljava/util/function/Supplier;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.LastCredentialGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.LastCredentialGuardTest]/[nested-class:Removing]/[method:runs_the_removal_when_two_remain()]
+      killingTestClass: org.jwcarman.who.core.service.LastCredentialGuardTest
+      coveringTestClasses: [org.jwcarman.who.core.service.LastCredentialGuardTest]
+    - line: 90
+      method: lambda$removeIfNotLast$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.LastCredentialGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.LastCredentialGuardTest]/[nested-class:Removing]/[method:throws_when_one_credential_remains()]
+      killingTestClass: org.jwcarman.who.core.service.LastCredentialGuardTest
+      coveringTestClasses: [org.jwcarman.who.core.service.LastCredentialGuardTest]
+    - line: 90
+      method: lambda$removeIfNotLast$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_IF
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.LastCredentialGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.LastCredentialGuardTest]/[nested-class:Removing]/[method:runs_the_removal_when_two_remain()]
+      killingTestClass: org.jwcarman.who.core.service.LastCredentialGuardTest
+      coveringTestClasses: [org.jwcarman.who.core.service.LastCredentialGuardTest]
+    - line: 93
+      method: lambda$removeIfNotLast$0
+      methodDesc: (Ljava/util/UUID;Ljava/util/function/Supplier;Lorg/springframework/transaction/TransactionStatus;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.LastCredentialGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.LastCredentialGuardTest]/[nested-class:Removing]/[method:runs_the_removal_when_two_remain()]
+      killingTestClass: org.jwcarman.who.core.service.LastCredentialGuardTest
+      coveringTestClasses: [org.jwcarman.who.core.service.LastCredentialGuardTest]
+    - line: 109
+      method: counts
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.LastCredentialGuardTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.LastCredentialGuardTest]/[nested-class:Removing]/[method:runs_the_removal_when_two_remain()]
+      killingTestClass: org.jwcarman.who.core.service.LastCredentialGuardTest
+      coveringTestClasses: [org.jwcarman.who.core.service.LastCredentialGuardTest]
+- name: MessageDigests.java
+  classes:
+  - name: org.jwcarman.who.core.crypto.MessageDigests
+    mutants:
+    - line: 41
+      method: sha256Hex
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.MessageDigestsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.MessageDigestsTest]/[method:sha256HexProducesSixtyFourCharacterString()]
+      killingTestClass: org.jwcarman.who.core.crypto.MessageDigestsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.MessageDigestsTest]
+    - line: 54
+      method: messageDigest
+      methodDesc: (Ljava/lang/String;[B)[B
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.MessageDigestsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.MessageDigestsTest]/[method:sha256HexProducesSixtyFourCharacterString()]
+      killingTestClass: org.jwcarman.who.core.crypto.MessageDigestsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.MessageDigestsTest]
+- name: OutgoingEmail.java
+  classes:
+  - name: org.jwcarman.who.core.email.OutgoingEmail
+    mutants:
+    - line: 49
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.email.OutgoingEmailTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.email.OutgoingEmailTest]/[nested-class:ToString]/[method:to_string_says_whether_there_is_html()]
+      killingTestClass: org.jwcarman.who.core.email.OutgoingEmailTest
+      coveringTestClasses: [org.jwcarman.who.core.email.OutgoingEmailTest]
+    - line: 54
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.email.OutgoingEmailTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.email.OutgoingEmailTest]/[nested-class:ToString]/[method:to_string_says_whether_there_is_html()]
+      killingTestClass: org.jwcarman.who.core.email.OutgoingEmailTest
+      coveringTestClasses: [org.jwcarman.who.core.email.OutgoingEmailTest]
+    - line: 54
+      method: toString
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.email.OutgoingEmailTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.email.OutgoingEmailTest]/[nested-class:ToString]/[method:to_string_says_whether_there_is_html()]
+      killingTestClass: org.jwcarman.who.core.email.OutgoingEmailTest
+      coveringTestClasses: [org.jwcarman.who.core.email.OutgoingEmailTest]
+- name: Resolution.java
+  classes:
+  - name: org.jwcarman.who.core.service.Resolution$Resolved
+    mutants:
+    - line: 61
+      method: principal
+      methodDesc: ()Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Resolving]/[method:resolution_exposes_the_principal_only_when_resolved()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+- name: Secrets.java
+  classes:
+  - name: org.jwcarman.who.core.crypto.Secrets
+    mutants:
+    - line: 41
+      method: token
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:tokensAreDistinct()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+    - line: 42
+      method: token
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:tokenIs43UrlSafeCharacters()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+    - line: 54
+      method: code
+      methodDesc: (I)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:codeOfLengthOneHasOneCharacter()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+    - line: 54
+      method: code
+      methodDesc: (I)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:codeRejectsALengthBelowOne()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+    - line: 58
+      method: code
+      methodDesc: (I)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:codeOfLengthOneHasOneCharacter()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+    - line: 58
+      method: code
+      methodDesc: (I)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:codeOfLengthOneHasOneCharacter()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+    - line: 61
+      method: code
+      methodDesc: (I)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [51]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.crypto.SecretsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.crypto.SecretsTest]/[method:codeOfLengthOneHasOneCharacter()]
+      killingTestClass: org.jwcarman.who.core.crypto.SecretsTest
+      coveringTestClasses: [org.jwcarman.who.core.crypto.SecretsTest]
+- name: SignUpDecision.java
+  classes:
+  - name: org.jwcarman.who.core.signup.SignUpDecision
+    mutants:
+    - line: 33
+      method: allow
+      methodDesc: ()Lorg/jwcarman/who/core/signup/SignUpDecision$Allow;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.signup.SignUpPolicyTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.signup.SignUpPolicyTest]/[nested-class:Decision]/[method:allow_without_setup_has_a_no_op_setup()]
+      killingTestClass: org.jwcarman.who.core.signup.SignUpPolicyTest
+      coveringTestClasses: [org.jwcarman.who.core.signup.SignUpPolicyTest]
+    - line: 44
+      method: allow
+      methodDesc: (Ljava/util/function/Consumer;)Lorg/jwcarman/who/core/signup/SignUpDecision$Allow;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.signup.SignUpPolicyTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.signup.SignUpPolicyTest]/[nested-class:Decision]/[method:allow_keeps_its_setup()]
+      killingTestClass: org.jwcarman.who.core.signup.SignUpPolicyTest
+      coveringTestClasses: [org.jwcarman.who.core.signup.SignUpPolicyTest]
+    - line: 53
+      method: refuse
+      methodDesc: ()Lorg/jwcarman/who/core/signup/SignUpDecision$Refuse;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.signup.SignUpPolicyTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.signup.SignUpPolicyTest]/[nested-class:Decision]/[method:refuse_is_a_refusal()]
+      killingTestClass: org.jwcarman.who.core.signup.SignUpPolicyTest
+      coveringTestClasses: [org.jwcarman.who.core.signup.SignUpPolicyTest]
+- name: WhoEmails.java
+  classes:
+  - name: org.jwcarman.who.core.email.WhoEmails
+    mutants:
+    - line: 60
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/WhoEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.email.WhoEmailsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.email.WhoEmailsTest]/[nested-class:Send]/[method:refuses_inside_a_transaction()]
+      killingTestClass: org.jwcarman.who.core.email.WhoEmailsTest
+      coveringTestClasses: [org.jwcarman.who.core.email.WhoEmailsTest]
+    - line: 60
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/WhoEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.email.WhoEmailsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.email.WhoEmailsTest]/[nested-class:Send]/[method:a_send_failure_is_thrown_as_is()]
+      killingTestClass: org.jwcarman.who.core.email.WhoEmailsTest
+      coveringTestClasses: [org.jwcarman.who.core.email.WhoEmailsTest]
+    - line: 64
+      method: send
+      methodDesc: (Lorg/jwcarman/who/core/email/WhoEmail;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.email.WhoEmailsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.email.WhoEmailsTest]/[nested-class:Send]/[method:a_send_failure_is_thrown_as_is()]
+      killingTestClass: org.jwcarman.who.core.email.WhoEmailsTest
+      coveringTestClasses: [org.jwcarman.who.core.email.WhoEmailsTest]
+- name: WhoObservations.java
+  classes:
+  - name: org.jwcarman.who.core.observation.WhoObservations
+    mutants:
+    - line: 75
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:Observing]/[method:a_failing_work_propagates_and_is_recorded()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 80
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [68]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:A_failing_handler]/[test-template:never_changes_the_result(org.jwcarman.who.core.observation.WhoObservationsTest$Phase)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 84
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [85]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:Observing]/[method:a_failing_work_propagates_and_is_recorded()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceObservationTest]
+    - line: 87
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [96, 47]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:A_failing_handler]/[method:failing_on_scope_open_leaves_no_scope_behind()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 87
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [96, 47]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:A_failing_handler]/[test-template:never_changes_the_result(org.jwcarman.who.core.observation.WhoObservationsTest$Phase)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 88
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [55, 104]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 90
+      method: observe
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Ljava/lang/String;Ljava/lang/String;Ljava/util/function/Supplier;Ljava/util/function/Function;)Ljava/lang/Object;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [64, 113]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:Observing]/[method:a_failing_work_propagates_and_is_recorded()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 102
+      method: tagValue
+      methodDesc: (Ljava/lang/Enum;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:Tag_values]/[method:are_the_constant_in_lower_case_with_hyphens()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest]
+    - line: 113
+      method: openScope
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Lio/micrometer/observation/Observation;)Lio/micrometer/observation/Observation$Scope;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 115
+      method: openScope
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Lio/micrometer/observation/Observation;)Lio/micrometer/observation/Observation$Scope;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:A_failing_handler]/[method:failing_on_scope_open_leaves_no_scope_behind()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest]
+    - line: 116
+      method: openScope
+      methodDesc: (Lio/micrometer/observation/ObservationRegistry;Lio/micrometer/observation/Observation;)Lio/micrometer/observation/Observation$Scope;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:A_failing_handler]/[method:failing_on_scope_open_leaves_no_scope_behind()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest]
+    - line: 123
+      method: attempt
+      methodDesc: (Ljava/lang/Runnable;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:Observing]/[method:a_failing_work_propagates_and_is_recorded()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 125
+      method: attempt
+      methodDesc: (Ljava/lang/Runnable;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [15]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceObservationTest]
+    - line: 131
+      method: handlerFailed
+      methodDesc: (Ljava/lang/RuntimeException;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.observation.WhoObservationsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.observation.WhoObservationsTest]/[nested-class:A_failing_handler]/[method:failing_on_scope_open_leaves_no_scope_behind()]
+      killingTestClass: org.jwcarman.who.core.observation.WhoObservationsTest
+      coveringTestClasses: [org.jwcarman.who.core.observation.WhoObservationsTest,
+        org.jwcarman.who.core.service.WhoServiceObservationTest]
+- name: WhoService.java
+  classes:
+  - name: org.jwcarman.who.core.service.WhoService
+    mutants:
+    - line: 188
+      method: createIdentity
+      methodDesc: ()Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:create_identity_publishes_identity_created()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest,
+        org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 189
+      method: createIdentity
+      methodDesc: ()Lorg/jwcarman/who/core/domain/Identity;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:createIdentityPersistsActiveIdentityAndReturnsIt()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest,
+        org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 199
+      method: resolve
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsPrincipalWithPermissionsFromResolver()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest,
+        org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 209
+      method: resolveDetailed
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenCredentialNotLinked()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 218
+      method: outcomeOf
+      methodDesc: (Lorg/jwcarman/who/core/service/Resolution;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.experimental.SwitchMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenCredentialNotLinked()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 218
+      method: outcomeOf
+      methodDesc: (Lorg/jwcarman/who/core/service/Resolution;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceObservationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceObservationTest]/[nested-class:Resolving]/[test-template:each_resolution_is_one_observation_tagged_with_its_outcome(java.lang.String,
+        org.jwcarman.who.core.domain.IdentityStatus, boolean, boolean)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceObservationTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 229
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenCredentialNotLinked()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 229
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenIdentityNotFound()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 230
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenCredentialNotLinked()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 234
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenIdentityNotFound()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 234
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [40]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsPrincipalWithPermissionsFromResolver()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 235
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenIdentityNotFound()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 238
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenIdentitySuspended()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 238
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [60]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsPrincipalWithPermissionsFromResolver()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 239
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [67]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsEmptyWhenIdentitySuspended()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 241
+      method: resolveUnobserved
+      methodDesc: (Lorg/jwcarman/who/core/spi/Credential;)Lorg/jwcarman/who/core/service/Resolution;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [86]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:returnsPrincipalWithPermissionsFromResolver()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceObservationTest,
+        org.jwcarman.who.core.service.WhoServiceStatusTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 255
+      method: permissionsOf
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:permissionsOfAnIdentityAreResolvedWhateverItsStatus()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 271
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 271
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceStatusTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceStatusTest]/[method:deactivateAnUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceStatusTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 272
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 273
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 275
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:deactivate_publishes_once_and_not_for_an_already_disabled_identity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 275
+      method: deactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceStatusTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceStatusTest]/[method:deactivateAnUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceStatusTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 288
+      method: reactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:reactivate_publishes_identity_reactivated_only_when_status_changes()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 288
+      method: reactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceStatusTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceStatusTest]/[method:deactivateAnUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceStatusTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 289
+      method: reactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:reactivate_publishes_identity_reactivated_only_when_status_changes()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 290
+      method: reactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceStatusTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceStatusTest]/[method:reactivateRestoresResolution()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceStatusTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 292
+      method: reactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [38]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 292
+      method: reactivate
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceStatusTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceStatusTest]/[method:deactivateAnUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceStatusTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceStatusTest]
+    - line: 310
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 310
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityUnlinksACredentialNoRemoverOwns()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 311
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteUnknownIdentityReturnsFalse()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 316
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityRemovesEachLinkedCredentialThenTheIdentity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 317
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [52]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityUnlinksACredentialNoRemoverOwns()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 318
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [85]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:delete_identity_publishes_credential_revoked_per_credential_then_identity_deleted()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 326
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [95]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityUnlinksACredentialNoRemoverOwns()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 327
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [107]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:delete_identity_publishes_credential_revoked_per_credential_then_identity_deleted()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 328
+      method: deleteIdentity
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [111]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityUnlinksACredentialNoRemoverOwns()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 344
+      method: purgeOrphanedCredentials
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:purge_publishes_count_only_when_nonzero()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 344
+      method: purgeOrphanedCredentials
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:purge_publishes_count_only_when_nonzero()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 345
+      method: purgeOrphanedCredentials
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:purge_publishes_count_only_when_nonzero()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 347
+      method: purgeOrphanedCredentials
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:purgeOrphanedCredentialsAddsUpEveryRemover()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 353
+      method: findCredential
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:delete_identity_publishes_credential_revoked_per_credential_then_identity_deleted()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 353
+      method: findCredential
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [26]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 354
+      method: findCredential
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceEventsTest]/[nested-class:Lifecycle]/[method:delete_identity_publishes_credential_revoked_per_credential_then_identity_deleted()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceEventsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest]
+    - line: 362
+      method: removeCredential
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityRemovesEachLinkedCredentialThenTheIdentity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+    - line: 362
+      method: removeCredential
+      methodDesc: (Ljava/util/UUID;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoServiceTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoServiceTest]/[method:deleteIdentityRemovesEachLinkedCredentialThenTheIdentity()]
+      killingTestClass: org.jwcarman.who.core.service.WhoServiceTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoServiceEventsTest, org.jwcarman.who.core.service.WhoServiceTest]
+- name: WhoSessions.java
+  classes:
+  - name: org.jwcarman.who.core.service.WhoSessions
+    mutants:
+    - line: 86
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/core/repository/SessionRecordRepository;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;Ljava/time/Duration;Ljava/time/Duration;IZ)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [47]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 86
+      method: <init>
+      methodDesc: (Lorg/jwcarman/who/core/repository/SessionRecordRepository;Lorg/jwcarman/who/core/event/WhoEventPublisher;Ljava/time/Clock;Ljava/time/Duration;Ljava/time/Duration;IZ)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:settings_must_be_positive()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 99
+      method: idleTimeout
+      methodDesc: ()Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:exposes_its_settings()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 108
+      method: lastSeenInterval
+      methodDesc: ()Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:exposes_its_settings()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 117
+      method: purgeBatchSize
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:exposes_its_settings()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 126
+      method: autoPurge
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:exposes_its_settings()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 126
+      method: autoPurge
+      methodDesc: ()Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:exposes_its_settings()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 131
+      method: positive
+      methodDesc: (Ljava/time/Duration;Ljava/lang/String;)Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:device_label_without_a_user_agent_is_unknown()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 131
+      method: positive
+      methodDesc: (Ljava/time/Duration;Ljava/lang/String;)Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:settings_must_be_positive()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 134
+      method: positive
+      methodDesc: (Ljava/time/Duration;Ljava/lang/String;)Ljava/time/Duration;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:list_reads_live_sessions()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 149
+      method: start
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Lorg/jwcarman/who/core/event/SignInMethod;Ljava/lang/String;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_keeps_no_blank_user_agent()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 179
+      method: start
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Lorg/jwcarman/who/core/event/SignInMethod;Ljava/lang/String;Ljava/time/Instant;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_records_the_sign_in_before_purging()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 180
+      method: start
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Lorg/jwcarman/who/core/event/SignInMethod;Ljava/lang/String;Ljava/time/Instant;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_purges_one_batch_when_auto_purge_is_on()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 180
+      method: start
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Lorg/jwcarman/who/core/event/SignInMethod;Ljava/lang/String;Ljava/time/Instant;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_does_not_purge_when_auto_purge_is_off()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 181
+      method: start
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Lorg/jwcarman/who/core/event/SignInMethod;Ljava/lang/String;Ljava/time/Instant;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_purges_one_batch_when_auto_purge_is_on()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 183
+      method: start
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;Lorg/jwcarman/who/core/event/SignInMethod;Ljava/lang/String;Ljava/time/Instant;)Lorg/jwcarman/who/core/domain/SessionRecord;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_can_record_an_earlier_sign_in()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 191
+      method: purgeQuietly
+      methodDesc: ()V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 201
+      method: liveSince
+      methodDesc: ()Ljava/time/Instant;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:list_reads_live_sessions()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 205
+      method: trimmed
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_truncates_a_long_user_agent()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 205
+      method: trimmed
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_keeps_no_blank_user_agent()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 206
+      method: trimmed
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_keeps_no_blank_user_agent()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 208
+      method: trimmed
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [19]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 208
+      method: trimmed
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_truncates_a_long_user_agent()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 208
+      method: trimmed
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [34]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:start_truncates_a_long_user_agent()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 222
+      method: findLive
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:an_idle_session_is_not_live()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 224
+      method: lambda$findLive$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:an_idle_session_is_not_live()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 224
+      method: lambda$findLive$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:an_ended_or_unknown_session_is_not_live()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 224
+      method: lambda$findLive$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:an_idle_session_is_not_live()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 224
+      method: lambda$findLive$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:an_idle_session_is_not_live()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 224
+      method: lambda$findLive$0
+      methodDesc: (Ljava/time/Instant;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:an_ended_or_unknown_session_is_not_live()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 235
+      method: seen
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:seen_writes_after_the_interval()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 235
+      method: seen
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:seen_does_not_write_within_the_interval()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 247
+      method: list
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:list_reads_live_sessions()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 258
+      method: end
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_publishes_revoked()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 258
+      method: end
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:a_session_ended_by_a_concurrent_call_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 263
+      method: end
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:a_session_ended_by_a_concurrent_call_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 263
+      method: end
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_ends_every_live_session()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 264
+      method: end
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:a_session_ended_by_a_concurrent_call_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 266
+      method: end
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_ends_every_live_session()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 269
+      method: end
+      methodDesc: (Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_ends_every_live_session()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 279
+      method: endAll
+      methodDesc: (Ljava/util/UUID;)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_ends_every_live_session()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 290
+      method: endAllExcept
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_except_keeps_one()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 292
+      method: lambda$endAllExcept$0
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_except_keeps_one()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 292
+      method: lambda$endAllExcept$0
+      methodDesc: (Ljava/util/UUID;Lorg/jwcarman/who/core/domain/SessionRecord;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:end_all_except_keeps_one()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 315
+      method: purgeEndedSessions
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:purge_reports_the_count()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 315
+      method: purgeEndedSessions
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:purge_reports_the_count()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 316
+      method: purgeEndedSessions
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [30]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:purge_reports_the_count()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 318
+      method: purgeEndedSessions
+      methodDesc: ()I
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.PrimitiveReturnsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:purge_reports_the_count()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 329
+      method: deviceLabel
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#12]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 329
+      method: deviceLabel
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:device_label_without_a_user_agent_is_unknown()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 330
+      method: deviceLabel
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[method:device_label_without_a_user_agent_is_unknown()]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 332
+      method: deviceLabel
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#12]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 337
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 337
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#12]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 338
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 340
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 340
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#12]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 341
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#7]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 343
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 343
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#10]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 344
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#10]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 346
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [49]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 346
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [53]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#11]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 347
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [58]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 349
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 349
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [65]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#13]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 350
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [69]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 352
+      method: browser
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [74]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#13]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 357
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 357
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#12]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 358
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#8]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 360
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 360
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [17]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 361
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#6]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 363
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 363
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#10]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 364
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [37]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#11]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 366
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 366
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 367
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#5]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 369
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [55]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 369
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#13]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 370
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [64]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#2]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 372
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [71]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 372
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [71]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#9]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 373
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [75]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#4]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]
+    - line: 375
+      method: system
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [80]
+      status: KILLED
+      killingTest: org.jwcarman.who.core.service.WhoSessionsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.core.service.WhoSessionsTest]/[test-template:device_label_reads_common_browsers(java.lang.String,
+        java.lang.String)]/[test-template-invocation:#9]
+      killingTestClass: org.jwcarman.who.core.service.WhoSessionsTest
+      coveringTestClasses: [org.jwcarman.who.core.service.WhoSessionsTest]

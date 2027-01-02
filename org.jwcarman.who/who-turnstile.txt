@@ -1,0 +1,350 @@
+classPath:
+- {name: org.jwcarman.who.turnstile.TurnstileAnswer, hash: 3396146083, hierarchicalHash: ca6d13a3}
+- {name: org.jwcarman.who.turnstile.TurnstileHumanCheck, hash: 1471615026, hierarchicalHash: 57b71032}
+- {name: org.jwcarman.who.turnstile.TurnstileHumanCheck$1, hash: 1112846192, hierarchicalHash: '172587747'}
+- {name: org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest, hash: 1805849179, hierarchicalHash: 6ba3125b}
+- {name: org.jwcarman.who.turnstile.TurnstileHumanCheckTest, hash: 1740582837, hierarchicalHash: 67bf2fb5}
+- {name: org.jwcarman.who.turnstile.TurnstileVerifier, hash: 1061438234, hierarchicalHash: 3f44431a}
+- {name: org.jwcarman.who.turnstile.TurnstileVerifierTest, hash: 3479402772, hierarchicalHash: cf637914}
+files:
+- name: TurnstileAnswer.java
+  classes:
+  - name: org.jwcarman.who.turnstile.TurnstileAnswer
+    mutants:
+    - line: 61
+      method: of
+      methodDesc: (Ljava/util/Map;)Lorg/jwcarman/who/turnstile/TurnstileAnswer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [77]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:a_success_that_is_not_true_is_no_success()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 67
+      method: of
+      methodDesc: (Ljava/util/Map;)Lorg/jwcarman/who/turnstile/TurnstileAnswer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:an_answer_is_read_from_cloudflares_json()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 67
+      method: of
+      methodDesc: (Ljava/util/Map;)Lorg/jwcarman/who/turnstile/TurnstileAnswer;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [46]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:a_success_that_is_not_true_is_no_success()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 74
+      method: instant
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:an_answer_is_read_from_cloudflares_json()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 81
+      method: text
+      methodDesc: (Ljava/lang/Object;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:an_answer_is_read_from_cloudflares_json()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 81
+      method: text
+      methodDesc: (Ljava/lang/Object;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:a_success_that_is_not_true_is_no_success()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+- name: TurnstileHumanCheck.java
+  classes:
+  - name: org.jwcarman.who.turnstile.TurnstileHumanCheck
+    mutants:
+    - line: 91
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:a_missing_token_fails_without_calling_cloudflare()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 91
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:fail_open_lets_a_timeout_through()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 92
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:a_missing_token_fails_without_calling_cloudflare()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 95
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:a_timeout_fails()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 95
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:fail_open_still_honours_a_refusal()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 96
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:fail_open_lets_a_timeout_through()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 96
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:a_timeout_fails()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 98
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:asks_the_verify_url_it_is_given()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 98
+      method: passes
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:fails_with_no_action_in_the_answer()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 110
+      method: verify
+      methodDesc: (Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [59]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:fail_open_still_honours_a_refusal()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 117
+      method: lambda$verify$0
+      methodDesc: (Ljava/lang/String;Ljava/io/OutputStream;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:passes_when_cloudflare_says_success_for_the_action()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 127
+      method: field
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:passes_when_cloudflare_says_success_for_the_action()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+    - line: 132
+      method: name
+      methodDesc: ()Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileHumanCheckTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileHumanCheckTest]/[method:is_named_turnstile()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileHumanCheckTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckTest]
+- name: TurnstileVerifier.java
+  classes:
+  - name: org.jwcarman.who.turnstile.TurnstileVerifier
+    mutants:
+    - line: 56
+      method: strict
+      methodDesc: (Ljava/util/Set;)Lorg/jwcarman/who/turnstile/TurnstileVerifier;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [24]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_fails_without_success()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 57
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_passes_success_for_the_action()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 57
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [54]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_fails_without_success()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 58
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_passes_success_for_the_action()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 58
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_fails_another_or_no_action()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 59
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_checks_listed_hostnames_ignoring_case()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 59
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_passes_success_for_the_action()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckHttpTest,
+        org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 64
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_checks_listed_hostnames_ignoring_case()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 64
+      method: lambda$strict$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_checks_listed_hostnames_ignoring_case()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 74
+      method: lambda$successOnly$0
+      methodDesc: (Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:success_only_ignores_action_and_hostname()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 74
+      method: lambda$successOnly$0
+      methodDesc: (Lorg/jwcarman/who/turnstile/TurnstileAnswer;Lorg/jwcarman/who/spring/security/HumanCheckRequest;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:success_only_ignores_action_and_hostname()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 74
+      method: successOnly
+      methodDesc: ()Lorg/jwcarman/who/turnstile/TurnstileVerifier;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [4]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:success_only_ignores_action_and_hostname()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 85
+      method: isTestSecret
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[test-template:knows_cloudflares_test_secrets(java.lang.String)]/[test-template-invocation:#3]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 85
+      method: isTestSecret
+      methodDesc: (Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[test-template:any_other_secret_is_real(java.lang.String)]/[test-template-invocation:#1]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileVerifierTest]
+    - line: 93
+      method: normalized
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.turnstile.TurnstileVerifierTest.[engine:junit-jupiter]/[class:org.jwcarman.who.turnstile.TurnstileVerifierTest]/[method:strict_checks_listed_hostnames_ignoring_case()]
+      killingTestClass: org.jwcarman.who.turnstile.TurnstileVerifierTest
+      coveringTestClasses: [org.jwcarman.who.turnstile.TurnstileHumanCheckTest, org.jwcarman.who.turnstile.TurnstileVerifierTest]

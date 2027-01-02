@@ -1,0 +1,410 @@
+classPath:
+- {name: org.jwcarman.who.email.MustacheWhoEmailRenderer, hash: 3454022713, hierarchicalHash: cde03439}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest, hash: 31885200, hierarchicalHash: '1e68790'}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Extra, hash: 814065542,
+  hierarchicalHash: 326c2f16}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Locations, hash: 2598803136,
+  hierarchicalHash: 9ccd1e50}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Subjects, hash: 215986989,
+  hierarchicalHash: ec63abd}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Templates, hash: 1521361612,
+  hierarchicalHash: 5c94aa5c}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$TestEmail, hash: 1884487487,
+  hierarchicalHash: 723986cf}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Unreadable_templates, hash: 4292521625,
+  hierarchicalHash: 101c13629}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Unreadable_templates$1,
+  hash: 3239489927, hierarchicalHash: 2124c37a1}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Unreadable_templates$2,
+  hash: 4213348542, hierarchicalHash: 28160ca7e}
+- {name: org.jwcarman.who.email.MustacheWhoEmailRendererTest$Unreadable_templates$3,
+  hash: 1628496089, hierarchicalHash: 1b24666f3}
+- {name: org.jwcarman.who.email.WhoEmailMessagesContributor, hash: 3058014996, hierarchicalHash: b6459b14}
+- {name: org.jwcarman.who.email.WhoEmailMessagesContributorTest, hash: 1637673774, hierarchicalHash: 619ceb2e}
+- {name: org.jwcarman.who.email.WhoEmailMessagesContributorTest$Basename, hash: 884014925,
+  hierarchicalHash: 964dea7b}
+- {name: org.jwcarman.who.email.WhoEmailModelContributor, hash: 3552607784, hierarchicalHash: d3c07e28}
+- {name: org.jwcarman.who.email.WhoEmailTemplatesContributor, hash: 2923221707, hierarchicalHash: ae3cd2cb}
+- {name: org.jwcarman.who.email.WhoEmailTemplatesContributorTest, hash: 1590631244,
+  hierarchicalHash: 5ecf1b4c}
+- {name: org.jwcarman.who.email.aot.WhoEmailRuntimeHints, hash: 3537046329, hierarchicalHash: d2d30b39}
+- {name: org.jwcarman.who.email.aot.WhoEmailRuntimeHintsTest, hash: 3370866105, hierarchicalHash: c8eb55b9}
+files:
+- name: MustacheWhoEmailRenderer.java
+  classes:
+  - name: org.jwcarman.who.email.MustacheWhoEmailRenderer
+    mutants:
+    - line: 116
+      method: lambda$new$0
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 116
+      method: lambda$new$0
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Locations]/[method:a_location_without_a_trailing_slash_is_found()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 116
+      method: lambda$new$0
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Unreadable_templates]/[method:a_location_that_cannot_be_listed_fails_creation_and_is_named()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 127
+      method: <init>
+      methodDesc: (Lorg/springframework/core/io/support/ResourcePatternResolver;Ljava/util/List;Lorg/springframework/context/MessageSource;Ljava/util/Map;Ljava/util/List;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [111]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Unreadable_templates]/[method:a_location_that_cannot_be_listed_fails_creation_and_is_named()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 129
+      method: <init>
+      methodDesc: (Lorg/springframework/core/io/support/ResourcePatternResolver;Ljava/util/List;Lorg/springframework/context/MessageSource;Ljava/util/Map;Ljava/util/List;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [125]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 138
+      method: lambda$render$0
+      methodDesc: (Ljava/lang/String;)Ljava/lang/IllegalStateException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Templates]/[method:a_missing_text_template_fails_with_its_name()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 140
+      method: lambda$render$1
+      methodDesc: (Ljava/util/Map;Lcom/samskivert/mustache/Template;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Templates]/[method:an_html_override_keeps_the_built_in_text()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 143
+      method: render
+      methodDesc: (Lorg/jwcarman/who/core/email/WhoEmail;Ljava/util/Locale;)Lorg/jwcarman/who/core/email/OutgoingEmail;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [73]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 148
+      method: lambda$model$0
+      methodDesc: (Ljava/util/Map;Lorg/jwcarman/who/core/email/WhoEmail;Lorg/jwcarman/who/email/WhoEmailModelContributor;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Extra]/[method:contributors_fill_extra()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 148
+      method: model
+      methodDesc: (Lorg/jwcarman/who/core/email/WhoEmail;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Extra]/[method:contributors_fill_extra()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 149
+      method: model
+      methodDesc: (Lorg/jwcarman/who/core/email/WhoEmail;)Ljava/util/Map;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 153
+      method: subjectKey
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 157
+      method: subject
+      methodDesc: (Ljava/lang/String;)Lcom/samskivert/mustache/Template;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [14]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_naming_a_missing_value_fails_the_render()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 163
+      method: renderSubject
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Locale;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 178
+      method: verifySubject
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 178
+      method: verifySubject
+      methodDesc: (Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [15]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 191
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 191
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [22]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 193
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 193
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [33]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_line_break_in_a_value_becomes_a_space()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 193
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 193
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [36]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_unicode_line_or_paragraph_separator_becomes_a_space()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 193
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_unicode_line_or_paragraph_separator_becomes_a_space()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 193
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [39]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 194
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_unicode_line_or_paragraph_separator_becomes_a_space()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 194
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [44]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_unicode_line_or_paragraph_separator_becomes_a_space()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 203
+      method: oneLine
+      methodDesc: (Ljava/lang/String;)Ljava/lang/String;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [79]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_names_the_app()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 207
+      method: template
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_naming_a_missing_value_fails_the_render()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 208
+      method: lambda$template$0
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_naming_a_missing_value_fails_the_render()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 212
+      method: compiler
+      methodDesc: (Ljava/lang/String;)Lcom/samskivert/mustache/Mustache$Compiler;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Unreadable_templates]/[method:a_location_that_cannot_be_listed_fails_creation_and_is_named()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 218
+      method: lambda$compiler$0
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/io/Reader;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Locations]/[method:a_partial_comes_from_a_library_when_the_application_lacks_it()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 220
+      method: lambda$compiler$1
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Ljava/lang/IllegalStateException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Templates]/[method:a_partial_found_nowhere_fails_with_its_file_name()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 225
+      method: find
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [21]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_naming_a_missing_value_fails_the_render()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 226
+      method: lambda$find$0
+      methodDesc: (Ljava/lang/String;Ljava/lang/String;)Lorg/springframework/core/io/Resource;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Templates]/[method:a_missing_text_template_fails_with_its_name()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 232
+      method: compile
+      methodDesc: (Lorg/springframework/core/io/Resource;Ljava/lang/String;)Lcom/samskivert/mustache/Template;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Templates]/[method:an_html_override_keeps_the_built_in_text()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 232
+      method: compile
+      methodDesc: (Lorg/springframework/core/io/Resource;Ljava/lang/String;)Lcom/samskivert/mustache/Template;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Locations]/[method:a_missing_library_location_is_skipped()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 234
+      method: compile
+      methodDesc: (Lorg/springframework/core/io/Resource;Ljava/lang/String;)Lcom/samskivert/mustache/Template;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_naming_a_missing_value_fails_the_render()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 248
+      method: verify
+      methodDesc: (Ljava/lang/String;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [66]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 248
+      method: verify
+      methodDesc: (Ljava/lang/String;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [66]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 249
+      method: verify
+      methodDesc: (Ljava/lang/String;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.MathMutator
+      indexes: [76]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 258
+      method: verify
+      methodDesc: (Ljava/lang/String;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [117]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Subjects]/[method:a_subject_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]
+    - line: 263
+      method: reader
+      methodDesc: (Lorg/springframework/core/io/Resource;)Ljava/io/Reader;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.email.MustacheWhoEmailRendererTest.[engine:junit-jupiter]/[class:org.jwcarman.who.email.MustacheWhoEmailRendererTest]/[nested-class:Locations]/[method:a_library_template_that_does_not_compile_fails_creation()]
+      killingTestClass: org.jwcarman.who.email.MustacheWhoEmailRendererTest
+      coveringTestClasses: [org.jwcarman.who.email.MustacheWhoEmailRendererTest]

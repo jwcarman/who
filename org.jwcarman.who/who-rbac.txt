@@ -1,0 +1,1034 @@
+classPath:
+- {name: org.jwcarman.who.rbac.AbstractRbacTest, hash: 488217488, hierarchicalHash: 1d199b90}
+- {name: org.jwcarman.who.rbac.IdentityRoleRepository, hash: 4230346437, hierarchicalHash: fc25f6c5}
+- {name: org.jwcarman.who.rbac.JdbcIdentityRoleRepository, hash: 2378295521, hierarchicalHash: 8dc1e8e1}
+- {name: org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest, hash: 2087137823, hierarchicalHash: 9980cdaf}
+- {name: org.jwcarman.who.rbac.JdbcRolePermissionRepository, hash: 236478971, hierarchicalHash: e1861fb}
+- {name: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest, hash: 1653766016, hierarchicalHash: 7fac1310}
+- {name: org.jwcarman.who.rbac.JdbcRoleRepository, hash: 229951621, hierarchicalHash: db4c885}
+- {name: org.jwcarman.who.rbac.JdbcRoleRepositoryTest, hash: 3576704985, hierarchicalHash: f249cb69}
+- {name: org.jwcarman.who.rbac.RbacEventsTest, hash: 782276803, hierarchicalHash: 4bba3453}
+- {name: org.jwcarman.who.rbac.RbacEventsTest$Assignments, hash: 3016841857, hierarchicalHash: e271f344}
+- {name: org.jwcarman.who.rbac.RbacEventsTest$Permissions, hash: 918907432, hierarchicalHash: 656602eb}
+- {name: org.jwcarman.who.rbac.RbacEventsTest$Roles, hash: 1575573069, hierarchicalHash: 8c89ef10}
+- {name: org.jwcarman.who.rbac.RbacIntegrationTest, hash: 1518093955, hierarchicalHash: '7795e213'}
+- {name: org.jwcarman.who.rbac.RbacIntegrationTest$AppRole, hash: 3775542363, hierarchicalHash: 13b867ade}
+- {name: org.jwcarman.who.rbac.RbacPermissionsResolver, hash: 1705107648, hierarchicalHash: 65a1e0c0}
+- {name: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest, hash: 2117096759, hierarchicalHash: '7e305537'}
+- {name: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest$IdentityRoles, hash: 2011263036,
+  hierarchicalHash: f611c573}
+- {name: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest$RolePermissions, hash: 2205323338,
+  hierarchicalHash: 101a2e581}
+- {name: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest$Roles, hash: 2362484534, hierarchicalHash: 10b00fc6d}
+- {name: org.jwcarman.who.rbac.RbacService, hash: 2751843399, hierarchicalHash: a405cc47}
+- {name: org.jwcarman.who.rbac.RbacServiceLookupTest, hash: 1190702539, hierarchicalHash: 6412495b}
+- {name: org.jwcarman.who.rbac.RbacServiceLookupTest$1, hash: 3237887885, hierarchicalHash: 107f6ed58}
+- {name: org.jwcarman.who.rbac.RbacServiceLookupTest$Tier, hash: 3264163872, hierarchicalHash: 10987ddeb}
+- {name: org.jwcarman.who.rbac.Role, hash: 3458445301, hierarchicalHash: ce23aff5}
+- {name: org.jwcarman.who.rbac.RoleAlreadyExistsException, hash: 4260799812, hierarchicalHash: fdf6a544}
+- {name: org.jwcarman.who.rbac.RoleAssigned, hash: 1348339575, hierarchicalHash: '505e0777'}
+- {name: org.jwcarman.who.rbac.RoleCreated, hash: 2542133312, hierarchicalHash: '9785e040'}
+- {name: org.jwcarman.who.rbac.RoleDeleted, hash: 1963188282, hierarchicalHash: 7503e03a}
+- {name: org.jwcarman.who.rbac.RoleNotFoundException, hash: 246977629, hierarchicalHash: fbec3a9b}
+- {name: org.jwcarman.who.rbac.RolePermissionAdded, hash: 374413875, hierarchicalHash: 16511a33}
+- {name: org.jwcarman.who.rbac.RolePermissionRemoved, hash: 1281302591, hierarchicalHash: 4c5f203f}
+- {name: org.jwcarman.who.rbac.RolePermissionRepository, hash: 3304666560, hierarchicalHash: c4f935c0}
+- {name: org.jwcarman.who.rbac.RoleRepository, hash: 1298791818, hierarchicalHash: 4d69fd8a}
+- {name: org.jwcarman.who.rbac.RoleUnassigned, hash: 1400310997, hierarchicalHash: 53770cd5}
+files:
+- name: IdentityRoleRepository.java
+  classes:
+  - name: org.jwcarman.who.rbac.IdentityRoleRepository
+    mutants:
+    - line: 81
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:assigning_a_role_already_held_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 81
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:assigning_a_new_role_assigns_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 82
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:assigning_a_role_already_held_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 84
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:assigning_a_new_role_assigns_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 85
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:assigning_a_new_role_assigns_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 99
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:removing_a_role_not_held_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 99
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:removing_a_held_role_removes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 100
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:removing_a_role_not_held_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 102
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:removing_a_held_role_removes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 103
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:IdentityRoles]/[method:removing_a_held_role_removes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+- name: JdbcIdentityRoleRepository.java
+  classes:
+  - name: org.jwcarman.who.rbac.JdbcIdentityRoleRepository
+    mutants:
+    - line: 45
+      method: findRoleIdsByIdentityId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest]/[method:assignsRoleToIdentityAndRetrievesIt()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest, org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 54
+      method: findIdentityIdsByRoleId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findIdentityIdsWithRole()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 91
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assigning_an_assigned_role_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 96
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assign_role_by_name_publishes_role_assigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 96
+      method: assignRoleIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assigning_an_assigned_role_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 102
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:removeRoleFromIdentityThrowsWhenNotAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 107
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:unassign_role_publishes_role_unassigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 107
+      method: removeRoleIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:removeRoleFromIdentityThrowsWhenNotAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+- name: JdbcRolePermissionRepository.java
+  classes:
+  - name: org.jwcarman.who.rbac.JdbcRolePermissionRepository
+    mutants:
+    - line: 47
+      method: findPermissionsByRoleId
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [26]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest]/[method:addsAndRetrievesPermissionsByRoleId()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 57
+      method: findPermissionsByRoleIds
+      methodDesc: (Ljava/util/Collection;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [5]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 57
+      method: findPermissionsByRoleIds
+      methodDesc: (Ljava/util/Collection;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest]/[method:findPermissionsByRoleIdsReturnsUnion()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 60
+      method: findPermissionsByRoleIds
+      methodDesc: (Ljava/util/Collection;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest]/[method:findPermissionsByRoleIdsReturnsUnion()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 64
+      method: lambda$findPermissionsByRoleIds$0
+      methodDesc: (I)[Ljava/util/UUID;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [5]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest]/[method:findPermissionsByRoleIdsReturnsUnion()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 98
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:adding_a_permission_the_role_already_has_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 103
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:add_permission_publishes_role_permission_added()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 103
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:adding_a_permission_the_role_already_has_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 109
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [32]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:removePermissionFromRoleThrowsWhenNotAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 114
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:remove_permission_publishes_role_permission_removed()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 114
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:removePermissionFromRoleThrowsWhenNotAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+- name: JdbcRoleRepository.java
+  classes:
+  - name: org.jwcarman.who.rbac.JdbcRoleRepository
+    mutants:
+    - line: 47
+      method: findById
+      methodDesc: (Ljava/util/UUID;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:upsertUpdatesNameOnConflict()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest]
+    - line: 56
+      method: findByName
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:savesNewRoleAndRetrievesItByName()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest, org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 65
+      method: findAll
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [18]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:listRolesIsSortedByName()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 83
+      method: save
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest]/[method:findPermissionsByRoleIdReturnsEmptyWhenNoneAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest,
+        org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest, org.jwcarman.who.rbac.JdbcRoleRepositoryTest,
+        org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 94
+      method: existsById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:existsByIdReturnsFalseWhenRoleAbsent()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest, org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 94
+      method: existsById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:existsByIdReturnsTrueWhenRoleExists()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest, org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 94
+      method: existsById
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [35]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:existsByIdReturnsFalseWhenRoleAbsent()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest, org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 104
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.ConditionalsBoundaryMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:deleteByIdIfPresentReportsFalseForAnUnknownId()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 104
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_ORDER_ELSE
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:deleteByIdIfPresentRemovesTheRoleAndReportsIt()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 104
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.JdbcRoleRepositoryTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.JdbcRoleRepositoryTest]/[method:deleteByIdIfPresentReportsFalseForAnUnknownId()]
+      killingTestClass: org.jwcarman.who.rbac.JdbcRoleRepositoryTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcRoleRepositoryTest, org.jwcarman.who.rbac.RbacEventsTest,
+        org.jwcarman.who.rbac.RbacIntegrationTest]
+- name: RbacPermissionsResolver.java
+  classes:
+  - name: org.jwcarman.who.rbac.RbacPermissionsResolver
+    mutants:
+    - line: 52
+      method: resolve
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 52
+      method: resolve
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:assignRoleByNameAssignsRole()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 55
+      method: resolve
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:assignRoleByNameAssignsRole()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+- name: RbacService.java
+  classes:
+  - name: org.jwcarman.who.rbac.RbacService
+    mutants:
+    - line: 95
+      method: findRequiredRole
+      methodDesc: (Ljava/lang/Enum;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:enumOverloadsCreateFindAndAssignRole()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 105
+      method: findRole
+      methodDesc: (Ljava/lang/String;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findRoleByName()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 116
+      method: findRole
+      methodDesc: (Ljava/lang/Enum;)Ljava/util/Optional;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findRoleByEnum()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 125
+      method: listRoles
+      methodDesc: ()Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:listRolesIsSortedByName()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 136
+      method: findIdentityIdsWithRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findIdentityIdsWithRole()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 147
+      method: findRolesForIdentity
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [13]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 147
+      method: findRolesForIdentity
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [13]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:find_roles_for_identity_sorted_by_name()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 150
+      method: findRolesForIdentity
+      methodDesc: (Ljava/util/UUID;)Ljava/util/List;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [29]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:find_roles_for_identity_sorted_by_name()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 150
+      method: lambda$findRolesForIdentity$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/rbac/Role;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:find_roles_for_identity_sorted_by_name()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 150
+      method: lambda$findRolesForIdentity$0
+      methodDesc: (Ljava/util/Set;Lorg/jwcarman/who/rbac/Role;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:find_roles_for_identity_sorted_by_name()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 160
+      method: findPermissions
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)Ljava/util/Set;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.EmptyObjectReturnValsMutator
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:find_permissions_of_a_role()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 171
+      method: findRequiredRole
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [11]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:findRequiredRoleReturnsRoleByName()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 171
+      method: lambda$findRequiredRole$0
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/RoleNotFoundException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:findRequiredRoleThrowsWhenNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 185
+      method: createRole
+      methodDesc: (Ljava/lang/Enum;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findRoleByEnum()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest, org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 198
+      method: createRole
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findRoleByName()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 202
+      method: createRoleByName
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: SURVIVED
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 202
+      method: createRoleByName
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:createRoleThrowsWhenNameAlreadyExists()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 207
+      method: createRoleByName
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [38]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Roles]/[method:create_role_publishes_role_created()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 208
+      method: createRoleByName
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacServiceLookupTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacServiceLookupTest]/[method:findRoleByName()]
+      killingTestClass: org.jwcarman.who.rbac.RbacServiceLookupTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 223
+      method: deleteRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:deleteRoleThrowsWhenNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 223
+      method: deleteRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Roles]/[method:delete_role_publishes_role_deleted()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 226
+      method: deleteRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Roles]/[method:delete_role_publishes_role_deleted()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 226
+      method: deleteRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [27]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Roles]/[method:losing_a_concurrent_delete_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 227
+      method: deleteRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [42]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Roles]/[method:delete_role_publishes_role_deleted()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 240
+      method: addPermissionToRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:addPermissionToRoleThrowsWhenRoleNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 240
+      method: addPermissionToRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:add_permission_publishes_role_permission_added()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 243
+      method: addPermissionToRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:add_permission_publishes_role_permission_added()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 243
+      method: addPermissionToRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [28]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:adding_a_permission_the_role_already_has_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 244
+      method: addPermissionToRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [48]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:add_permission_publishes_role_permission_added()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 258
+      method: removePermissionFromRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:removePermissionFromRoleThrowsWhenNotAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 258
+      method: removePermissionFromRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [9]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:remove_permission_publishes_role_permission_removed()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 262
+      method: removePermissionFromRole
+      methodDesc: (Lorg/jwcarman/who/rbac/Role;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [43]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Permissions]/[method:remove_permission_publishes_role_permission_removed()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 275
+      method: assignRoleToIdentity
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:assignRoleToIdentityThrowsWhenRoleNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 275
+      method: assignRoleToIdentity
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assign_role_publishes_role_assigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 278
+      method: assignRoleToIdentity
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [25]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assign_role_publishes_role_assigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 282
+      method: assign
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assign_role_by_name_publishes_role_assigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 282
+      method: assign
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assigning_an_assigned_role_publishes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 283
+      method: assign
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [31]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assign_role_by_name_publishes_role_assigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+    - line: 298
+      method: assignRoleByName
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/Enum;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:enumOverloadsCreateFindAndAssignRole()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 310
+      method: assignRoleByName
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:assignRoleByNameThrowsWhenRoleNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 315
+      method: lambda$assignRoleByNameInternal$0
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/RoleNotFoundException;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [7]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:assignRoleByNameThrowsWhenRoleNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 316
+      method: assignRoleByNameInternal
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Ljava/lang/String;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:assign_role_by_name_publishes_role_assigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 328
+      method: removeRoleFromIdentity
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:removeRoleFromIdentityThrowsWhenNotAssigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 328
+      method: removeRoleFromIdentity
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:unassign_role_publishes_role_unassigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+    - line: 332
+      method: removeRoleFromIdentity
+      methodDesc: (Lorg/jwcarman/who/core/domain/Identity;Lorg/jwcarman/who/rbac/Role;)V
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [47]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacEventsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacEventsTest]/[nested-class:Assignments]/[method:unassign_role_publishes_role_unassigned()]
+      killingTestClass: org.jwcarman.who.rbac.RbacEventsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest]
+- name: Role.java
+  classes:
+  - name: org.jwcarman.who.rbac.Role
+    mutants:
+    - line: 45
+      method: create
+      methodDesc: (Ljava/lang/String;)Lorg/jwcarman/who/rbac/Role;
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.NullReturnValsMutator
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacIntegrationTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacIntegrationTest]/[method:addPermissionToRoleThrowsWhenRoleNotFound()]
+      killingTestClass: org.jwcarman.who.rbac.RbacIntegrationTest
+      coveringTestClasses: [org.jwcarman.who.rbac.JdbcIdentityRoleRepositoryTest,
+        org.jwcarman.who.rbac.JdbcRolePermissionRepositoryTest, org.jwcarman.who.rbac.JdbcRoleRepositoryTest,
+        org.jwcarman.who.rbac.RbacEventsTest, org.jwcarman.who.rbac.RbacIntegrationTest,
+        org.jwcarman.who.rbac.RbacServiceLookupTest]
+- name: RolePermissionRepository.java
+  classes:
+  - name: org.jwcarman.who.rbac.RolePermissionRepository
+    mutants:
+    - line: 75
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:adding_a_permission_already_granted_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 75
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:adding_a_new_permission_adds_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 76
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:adding_a_permission_already_granted_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 78
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:adding_a_new_permission_adds_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 79
+      method: addPermissionIfAbsent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:adding_a_new_permission_adds_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 93
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:removing_a_permission_not_granted_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 93
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [8]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:removing_a_granted_permission_removes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 94
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [12]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:removing_a_permission_not_granted_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 96
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [19]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:removing_a_granted_permission_removes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 97
+      method: removePermissionIfPresent
+      methodDesc: (Ljava/util/UUID;Ljava/lang/String;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [23]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:RolePermissions]/[method:removing_a_granted_permission_removes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+- name: RoleRepository.java
+  classes:
+  - name: org.jwcarman.who.rbac.RoleRepository
+    mutants:
+    - line: 83
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_ELSE
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:Roles]/[method:deleting_a_missing_role_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 83
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.RemoveConditionalMutator_EQUAL_IF
+      indexes: [6]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:Roles]/[method:deleting_an_existing_role_deletes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 84
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator
+      indexes: [10]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:Roles]/[method:deleting_a_missing_role_changes_nothing()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 86
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.VoidMethodCallMutator
+      indexes: [16]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:Roles]/[method:deleting_an_existing_role_deletes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
+    - line: 87
+      method: deleteByIdIfPresent
+      methodDesc: (Ljava/util/UUID;)Z
+      mutator: org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanFalseReturnValsMutator
+      indexes: [20]
+      status: KILLED
+      killingTest: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest.[engine:junit-jupiter]/[class:org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]/[nested-class:Roles]/[method:deleting_an_existing_role_deletes_it_and_reports_a_change()]
+      killingTestClass: org.jwcarman.who.rbac.RbacRepositoryDefaultsTest
+      coveringTestClasses: [org.jwcarman.who.rbac.RbacRepositoryDefaultsTest]
