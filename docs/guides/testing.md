@@ -50,9 +50,51 @@ For a test without a database, `InMemorySessionRecordRepository.whoSessions(cloc
 A test session carries ids only, and every request re-resolves the principal from the database,
 permissions included. Grant them as production does: create a role, add its permission strings,
 and assign it to the identity. The signed-in session then holds those permissions on each request,
-so a controller guarded by [`@RequiresPermission`](rbac.md#method-security) sees them:
+so a controller guarded by [`@RequiresPermission`](rbac.md#method-security) sees them.
+
+Take a controller that guards reading and writing separately:
 
 ```java
+import org.jwcarman.who.spring.security.RequiresPermission;
+
+@RestController
+class TasksController {
+
+    @GetMapping("/tasks")
+    @RequiresPermission("task.read")
+    List<String> list() {
+        return List.of("hello");
+    }
+
+    @PostMapping("/tasks")
+    @RequiresPermission("task.write")
+    void add(@RequestBody Map<String, String> task) {
+        // save the task
+    }
+}
+```
+
+An identity whose role grants only `task.read` may list tasks but not add one:
+
+```java
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
+import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.status;
+
+import org.jwcarman.who.core.domain.Identity;
+import org.jwcarman.who.core.service.WhoService;
+import org.jwcarman.who.core.service.WhoSessions;
+import org.jwcarman.who.emaillink.EmailCredential;
+import org.jwcarman.who.emaillink.EmailCredentialService;
+import org.jwcarman.who.rbac.RbacService;
+import org.jwcarman.who.rbac.Role;
+import org.jwcarman.who.test.WhoMockMvcBrowser;
+import org.jwcarman.who.test.WhoTestSessions;
+
+@Autowired MockMvc mockMvc;
+@Autowired WhoService whoService;
+@Autowired WhoSessions whoSessions;
+@Autowired EmailCredentialService emailCredentialService;
 @Autowired RbacService rbacService;
 
 Identity identity = whoService.createIdentity();
@@ -75,15 +117,22 @@ browser.perform(post("/tasks")
         .andExpect(status().isForbidden());
 ```
 
+`createRole` throws `RoleAlreadyExistsException` when the name is taken. If your tests share a
+database, create the role once, or look it up first with `findRole`.
+
 Permissions are read from the identity's roles on every request, so a test that changes them takes
 effect at once, with no new session. An identity holding no roles holds no permissions, and every
-guarded request answers `403`. The `403` is who's `AccessDeniedException` under the app's error
-handler; see [Errors](errors.md).
+guarded request answers `403`. The exception behind it is Spring Security's `AccessDeniedException`,
+which your application's own error handling can answer; see [Errors](errors.md).
 
-A `WhoPrincipal`'s permission strings are the ones you granted through `RbacService`, the union of
-the identity's roles. To assert on them, read `GET /who/me`, which reports them for the request:
+In a signed-in session, a `WhoPrincipal`'s permission strings are the ones you granted through
+`RbacService`, the union of the identity's roles. An [API key](api-keys.md) is limited to its scopes
+as well. To assert on the permissions, read `GET /who/me`, which reports them for the request:
 
 ```java
+import static org.hamcrest.Matchers.hasItem;
+import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
+
 mockMvc.perform(get("/who/me")
                 .session(WhoTestSessions.signedIn(whoSessions, identity.id(), credential.id())))
         .andExpect(status().isOk())
