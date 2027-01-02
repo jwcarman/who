@@ -24,6 +24,7 @@ import jakarta.servlet.http.HttpServletRequest;
 
 import tools.jackson.databind.JsonNode;
 import tools.jackson.databind.json.JsonMapper;
+import tools.jackson.databind.node.JsonNodeFactory;
 
 /**
  * Reads string fields from a JSON request body without ever throwing. A body larger than {@value
@@ -62,33 +63,48 @@ final class JsonBodies {
    */
   static Map<String, String> readStrings(
       JsonMapper jsonMapper, HttpServletRequest request, String... fields) {
+    JsonNode body = readObject(jsonMapper, request);
+    Map<String, String> values = new HashMap<>();
+    for (String field : fields) {
+      JsonNode value = body.get(field);
+      if (value != null && value.isString()) {
+        values.put(field, value.asString());
+      }
+    }
+    return Map.copyOf(values);
+  }
+
+  /**
+   * Reads the request's JSON object body, for a caller that must tell a field of the wrong type
+   * from a missing one.
+   *
+   * @param jsonMapper the JSON mapper
+   * @param request the request; its body is read once
+   * @return the body; an empty object if it is not a JSON object or is larger than {@value
+   *     #MAX_BODY_BYTES} bytes
+   */
+  static JsonNode readObject(JsonMapper jsonMapper, HttpServletRequest request) {
     // The servlet container owns the request stream and closes it; who must not.
     try {
       if (request.getContentLengthLong() > MAX_BODY_BYTES) {
-        return Map.of();
+        return noFields();
       }
       InputStream body = request.getInputStream();
       if (body == null) {
-        return Map.of();
+        return noFields();
       }
       byte[] bytes = body.readNBytes(MAX_BODY_BYTES + 1);
       if (bytes.length > MAX_BODY_BYTES) {
-        return Map.of();
+        return noFields();
       }
       JsonNode node = jsonMapper.readTree(bytes);
-      if (node == null || !node.isObject()) {
-        return Map.of();
-      }
-      Map<String, String> values = new HashMap<>();
-      for (String field : fields) {
-        JsonNode value = node.get(field);
-        if (value != null && value.isString()) {
-          values.put(field, value.asString());
-        }
-      }
-      return Map.copyOf(values);
+      return node == null || !node.isObject() ? noFields() : node;
     } catch (IOException | RuntimeException _) {
-      return Map.of();
+      return noFields();
     }
+  }
+
+  private static JsonNode noFields() {
+    return JsonNodeFactory.instance.objectNode();
   }
 }
